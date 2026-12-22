@@ -3,108 +3,157 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Brief actualité</title>
-<meta name="claude:search" content="Un brief quotidien d'actualité économique, financière et géopolitique, lisible sur téléphone. On lit l'essentiel du jour en quelques points, puis chaque rubrique avec un résumé court et une analyse détaillée dépliable avec ses sources. Mise en page sobre noir et blanc avec un accent rouge, bascule français / anglais. Revue de presse, newsletter, tableau de bord matinal.">
+<title>Brief</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Brief">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="format-detection" content="telephone=no">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#666,#9a9a9a);--line:light-dark(#111,#f2f2f2);--soft:light-dark(#e6e6e6,#2a2a2a);--red:#e4002b}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:calc(64px + env(safe-area-inset-top));-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
-body{overscroll-behavior-y:none}
-nav,button,summary{-webkit-user-select:none;user-select:none}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
-.w{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
-header{border-top:8px solid var(--line);padding-top:calc(18px + env(safe-area-inset-top))}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.date{font-size:15px;color:var(--mute)}
-#lang{font:600 15px Archivo,sans-serif;min-height:44px;min-width:64px;border:2px solid var(--line);background:none;color:var(--ink);border-radius:0;cursor:pointer}
-#lang:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-h1{font:800 clamp(40px,11vw,64px)/1 Archivo,sans-serif;font-stretch:112%;margin:14px 0 6px;letter-spacing:-.01em}
-.sub{margin:0 0 18px;color:var(--mute)}
-nav{position:sticky;top:0;padding-top:env(safe-area-inset-top);z-index:2;background:var(--bg);border-bottom:2px solid var(--line)}
-nav .scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:12px 10px;min-height:44px;white-space:nowrap}
-nav a:hover{color:var(--red)}
-.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--soft)}
-.fig{padding:14px 10px 14px 0;border-top:1px solid var(--soft)}
-.fig b{display:block;font:800 clamp(20px,5.5vw,30px)/1.1 Archivo,sans-serif;font-stretch:112%;white-space:nowrap}
-.fig span{display:block;font-size:13px;color:var(--mute)}
-.fig i{font-style:normal;font-size:13px}
-.fig i.up{color:var(--red)}
-h2{font:800 26px/1.1 Archivo,sans-serif;font-stretch:112%;margin:34px 0 10px;padding-top:12px;border-top:4px solid var(--line)}
-#ess ol{list-style:none;padding:0;margin:0}
-#ess li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:12px 0;border-bottom:1px solid var(--soft)}
-#ess li::before{content:"";width:10px;height:10px;background:var(--red);margin-top:8px}
-#ess a{color:var(--ink);text-decoration:none}
-#ess a:hover{text-decoration:underline}
-article{padding:14px 0;border-bottom:1px solid var(--soft)}
-h3{font:700 19px/1.25 Archivo,sans-serif;margin:0 0 6px}
-article p{margin:0 0 8px}
-details summary{list-style:none;cursor:pointer;color:var(--red);font-weight:600;min-height:44px;display:flex;align-items:center}
-details summary::-webkit-details-marker{display:none}
-details summary::after{content:"+";margin-left:8px;font-size:20px}
-details[open] summary::after{content:"–"}
-.det p{margin:0 0 12px;white-space:pre-line}
-.src{font-size:14px;color:var(--mute)}
-.src a{color:var(--ink)}
-footer{padding:28px 0 max(28px,env(safe-area-inset-bottom));color:var(--mute);font-size:14px}
-#err{color:var(--red)}
-@media(max-width:380px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+:root{color-scheme:light dark;
+--bg:light-dark(#f2f2f7,#000);--card:light-dark(#fff,#1c1c1e);--card2:light-dark(#e9e9ee,#2c2c2e);
+--ink:light-dark(#000,#fff);--sub:light-dark(#6c6c70,#8e8e93);--sep:light-dark(rgba(60,60,67,.18),rgba(84,84,88,.5));
+--blue:light-dark(#007aff,#0a84ff);--up:light-dark(#248a3d,#30d158);--down:light-dark(#d70015,#ff453a);
+--bar:light-dark(rgba(242,242,247,.82),rgba(0,0,0,.78))}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;overflow-x:clip;overscroll-behavior-y:none;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:8px}
+.pad{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.wrap{max-width:680px;margin:0 auto}
+/* top bar */
+#bar{position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top);background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid transparent;transition:border-color .2s}
+#bar.sc{border-bottom-color:var(--sep)}
+#bar .in{height:44px;display:flex;align-items:center;justify-content:space-between}
+#mini{font-weight:600;font-size:17px;opacity:0;transition:opacity .2s}
+#bar.sc #mini{opacity:1}
+.seg{display:flex;background:var(--card2);border-radius:9px;padding:2px}
+.seg button{font-size:13px;font-weight:600;padding:5px 12px;border-radius:7px;color:var(--sub)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+/* large title */
+header{padding-top:4px;padding-bottom:12px}
+#date{font-size:15px;color:var(--sub);font-weight:500}
+h1{font-size:34px;line-height:1.1;font-weight:700;letter-spacing:.01em;margin:2px 0 0}
+/* figures */
+.figs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;scroll-padding-left:max(16px,env(safe-area-inset-left))}
+.figs::-webkit-scrollbar{display:none}
+.fig{flex:none;width:44%;max-width:170px;scroll-snap-align:start;background:var(--card);border-radius:14px;padding:12px 14px}
+.fig .k{font-size:13px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fig .v{font-size:24px;font-weight:700;letter-spacing:-.01em;margin:2px 0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fig .d{font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--sub)}
+.fig .d.up{color:var(--up)}.fig .d.dn{color:var(--down)}
+/* lists */
+h2{font-size:22px;font-weight:700;margin:28px 0 8px}
+.group{background:var(--card);border-radius:14px;overflow:hidden}
+.row{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:13px 14px;position:relative}
+.row+.row::before{content:"";position:absolute;top:0;left:14px;right:0;border-top:.5px solid var(--sep)}
+.row:active{background:var(--card2)}
+.dot{flex:none;width:7px;height:7px;border-radius:50%;background:var(--blue);margin-top:8px}
+.row .tx{flex:1;font-size:16px;line-height:1.38}
+.chev{flex:none;width:8px;height:13px;margin-top:5px;color:var(--sub);opacity:.6}
+/* chips */
+#chips{position:sticky;z-index:4;top:calc(44px + env(safe-area-inset-top));background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);margin-top:20px}
+#chips .in{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}
+#chips .in::-webkit-scrollbar{display:none}
+.chip{flex:none;font-size:15px;font-weight:500;padding:7px 14px;border-radius:18px;background:var(--card);white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+/* story cards */
+.sec h2{margin-top:22px}
+.story{display:block;width:100%;text-align:left;background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.story:active{transform:scale(.985);transition:transform .1s}
+.story .t{font-size:17px;font-weight:600;line-height:1.3;margin-bottom:6px}
+.story .s{font-size:15px;line-height:1.42;color:var(--sub)}
+.story .m{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-size:13px;color:var(--sub)}
+.story .m b{color:var(--blue);font-weight:600;font-size:15px}
+footer{font-size:13px;color:var(--sub);text-align:center;padding:24px 0 calc(32px + env(safe-area-inset-bottom))}
+/* detail sheet */
+#sheet{position:fixed;inset:0;z-index:20;background:var(--bg);transform:translateY(100%);transition:transform .32s cubic-bezier(.32,.72,0,1);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;visibility:hidden}
+#sheet.on{transform:none;visibility:visible}
+#sheet .top{position:sticky;top:0;z-index:2;padding-top:env(safe-area-inset-top);background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid var(--sep)}
+#sheet .top .in{height:44px;display:flex;align-items:center;justify-content:space-between}
+#back{color:var(--blue);font-size:17px;display:flex;align-items:center;gap:4px;min-height:44px}
+#scat{font-size:15px;color:var(--sub);font-weight:500;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:60%}
+#sbody{padding-top:16px;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+#sbody h3{font-size:28px;line-height:1.15;font-weight:700;margin:0 0 12px}
+#sbody .lead{font-size:18px;line-height:1.45;font-weight:500;margin:0 0 18px}
+#sbody .body p{font-size:17px;line-height:1.55;margin:0 0 14px}
+#sbody .src{margin-top:22px}
+#sbody .src h4{font-size:13px;font-weight:500;color:var(--sub);margin:0 0 6px 14px}
+#sbody .src a{display:flex;justify-content:space-between;align-items:center;padding:13px 14px;color:var(--blue);text-decoration:none;position:relative}
+#sbody .src a+a::before{content:"";position:absolute;top:0;left:14px;right:0;border-top:.5px solid var(--sep)}
+#err{color:var(--down);text-align:center;padding:40px 0}
+@media(prefers-reduced-motion:reduce){#sheet{transition:none}.story:active{transform:none}}
 </style>
 </head>
 <body>
-<header class="w">
-  <div class="top"><span class="date" id="date">Chargement du brief…</span><button id="lang" type="button" aria-label="Changer de langue">EN</button></div>
-  <h1 id="title">Brief du jour</h1>
-  <p class="sub" id="sub">Économie, marchés et géopolitique</p>
-</header>
-<nav><div class="w scroll" id="nav"></div></nav>
-<main class="w">
-  <div class="figs" id="figs"></div>
-  <section id="ess"><h2 id="essh">L'essentiel</h2><ol id="esslist"></ol></section>
-  <div id="secs"></div>
-  <p id="err"></p>
+<div id="bar"><div class="in pad wrap"><span id="mini">Brief</span><div class="seg" role="group" aria-label="Langue"><button id="fr" type="button" aria-pressed="true">FR</button><button id="en" type="button" aria-pressed="false">EN</button></div></div></div>
+<main>
+<header class="pad wrap"><div id="date"></div><h1 id="title">Brief du jour</h1></header>
+<div class="wrap"><div class="figs pad" id="figs"></div></div>
+<section class="pad wrap"><h2 id="essh">L'essentiel</h2><div class="group" id="ess"></div></section>
+<div id="chips"><div class="in pad wrap" id="chipin"></div></div>
+<div class="pad wrap" id="secs"></div>
+<p id="err" class="pad"></p>
+<footer class="pad wrap" id="foot"></footer>
 </main>
-<footer class="w" id="foot"></footer>
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="stitle">
+  <div class="top"><div class="in pad wrap"><button id="back" type="button"><svg width="12" height="20" viewBox="0 0 12 20" aria-hidden="true"><path d="M10 2 2 10l8 8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="backt">Brief</span></button><span id="scat"></span></div></div>
+  <div id="sbody" class="pad wrap"></div>
+</div>
 <script>
 {
-const T={fr:{title:"Brief du jour",sub:"Économie, marchés et géopolitique",ess:"L'essentiel",more:"Lire en détail",src:"Sources",upd:"Mis à jour le",nl:"newsletter dans votre boîte mail",btn:"EN",foot:"Résumés rédigés par Claude à partir des sources citées. Ce n'est pas un conseil en investissement."},
-en:{title:"Today's brief",sub:"Economy, markets and geopolitics",ess:"Key points",more:"Read more",src:"Sources",upd:"Updated",nl:"newsletter in your inbox",btn:"FR",foot:"Summaries written by Claude from the cited sources. Not investment advice."}};
+const T={fr:{title:"Brief du jour",ess:"L'essentiel",all:"Tout",read:"Lire",src:"Sources",upd:"Mis à jour le",foot:"Résumés rédigés par Claude à partir des sources citées. Pas un conseil en investissement.",err:"Le brief n'a pas pu être chargé. Vérifiez votre connexion.",min:"min"},
+en:{title:"Today's brief",ess:"Key points",all:"All",read:"Read",src:"Sources",upd:"Updated",foot:"Summaries written by Claude from the cited sources. Not investment advice.",err:"The brief could not be loaded. Check your connection.",min:"min"}};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=i=>document.getElementById(i);
-let lang="fr",data=null;
+const chev='<svg class="chev" viewBox="0 0 8 13" aria-hidden="true"><path d="M1.5 1.5 6.5 6.5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+let lang="fr",data=null,filter="all",open=null;
 try{lang=localStorage.getItem("lang")||"fr"}catch(e){}
-function fmtDate(iso){const[y,m,d]=iso.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(lang==="fr"?"fr-FR":"en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}
+const L=o=>o&&(o[lang]??o.fr??"");
+const mins=t=>Math.max(1,Math.round(String(t).split(/\s+/).length/220));
+function dateStr(iso){const[y,m,d]=iso.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(lang==="fr"?"fr-FR":"en-GB",{weekday:"long",day:"numeric",month:"long"})}
 function render(){
   const t=T[lang];document.documentElement.lang=lang;
-  $("title").textContent=t.title;$("sub").textContent=t.sub;$("essh").textContent=t.ess;$("lang").textContent=t.btn;
-  $("lang").setAttribute("aria-label",lang==="fr"?"Switch to English":"Passer en français");
+  $("fr").setAttribute("aria-pressed",lang==="fr");$("en").setAttribute("aria-pressed",lang==="en");
+  $("title").textContent=t.title;$("essh").textContent=t.ess;$("backt").textContent="Brief";
   if(!data)return;
-  const d=fmtDate(data.date);$("date").textContent=d.charAt(0).toUpperCase()+d.slice(1);
-  $("nav").innerHTML=[`<a href="#ess">${esc(t.ess)}</a>`,...data.sections.map(s=>`<a href="#${esc(s.id)}">${esc(s.t[lang])}</a>`)].join("");
-  $("figs").innerHTML=data.figures.map(f=>`<div class="fig"><span>${esc(f.k[lang])}</span><b>${esc(f.v)}</b><i class="${f.up?"up":""}">${esc(f.d[lang])}</i></div>`).join("");
-  $("esslist").innerHTML=data.essentials.map(e=>`<li><a href="#${esc(e.s)}">${esc(e[lang])}</a></li>`).join("");
-  $("secs").innerHTML=data.sections.map(s=>`<section id="${esc(s.id)}"><h2>${esc(s.t[lang])}</h2>${s.items.map(it=>`<article><h3>${esc(it.h[lang])}</h3><p>${esc(it.s[lang])}</p><details><summary>${esc(t.more)}</summary><div class="det"><p>${esc(it.d[lang])}</p><p class="src">${esc(t.src)} : ${it.src.map(x=>x.u&&/^https:\/\//.test(x.u)?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n)}</a>`:`${esc(x.n)}`).join(", ")}</p></div></details></article>`).join("")}</section>`).join("");
+  {const d=dateStr(data.date);$("date").textContent=d.charAt(0).toUpperCase()+d.slice(1)}
+  $("figs").innerHTML=data.figures.map(f=>{const c=f.up===true?"up":f.up===false?"dn":"";const a=f.up===true?"▲ ":f.up===false?"▼ ":"";return `<div class="fig"><div class="k">${esc(L(f.k))}</div><div class="v">${esc(f.v)}</div><div class="d ${c}">${a}${esc(L(f.d))}</div></div>`}).join("");
+  $("ess").innerHTML=data.essentials.map(e=>`<button class="row" type="button" data-s="${esc(e.s)}"><span class="dot"></span><span class="tx">${esc(L(e))}</span>${chev}</button>`).join("");
+  $("chipin").innerHTML=[`<button class="chip" type="button" data-f="all" aria-pressed="${filter==="all"}">${esc(t.all)}</button>`,...data.sections.map(s=>`<button class="chip" type="button" data-f="${esc(s.id)}" aria-pressed="${filter===s.id}">${esc(L(s.t))}</button>`)].join("");
+  $("secs").innerHTML=data.sections.filter(s=>filter==="all"||s.id===filter).map(s=>`<section class="sec" id="s-${esc(s.id)}"><h2>${esc(L(s.t))}</h2>${s.items.map((it,i)=>`<button class="story" type="button" data-o="${esc(s.id)}:${i}"><div class="t">${esc(L(it.h))}</div><div class="s">${esc(L(it.s))}</div><div class="m"><span>${mins(L(it.d))} ${t.min}</span><b>${esc(t.read)}</b></div></button>`).join("")}</section>`).join("");
   $("foot").textContent=`${t.upd} ${data.updated}. ${t.foot}`;
+  if(open)show(open,false);
 }
-$("lang").addEventListener("click",()=>{lang=lang==="fr"?"en":"fr";try{localStorage.setItem("lang",lang)}catch(e){}render()});
-addEventListener("claude:export",e=>{if(!data)return;e.detail.setRows("#secs",data.sections.flatMap(s=>s.items.map(it=>({Rubrique:s.t[lang],Titre:it.h[lang],Résumé:it.s[lang],Détail:it.d[lang],Sources:it.src.map(x=>x.n+(x.u?" "+x.u:"")).join("; ")}))))});
-render();
-function load(){return fetch("brief.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{data=j;render();if(location.hash){const el=document.querySelector(location.hash);el&&el.scrollIntoView()}}).catch(()=>{$("date").textContent="";$("err").textContent=lang==="fr"?"Le brief n'a pas pu être chargé. Réessayez dans un instant.":"The brief could not be loaded. Try again shortly."})}
-load();
+function show(key,anim=true){
+  const[sid,i]=key.split(":");const s=data&&data.sections.find(x=>x.id===sid);const it=s&&s.items[+i];if(!it)return;
+  open=key;const t=T[lang];
+  $("scat").textContent=L(s.t);
+  $("sbody").innerHTML=`<h3 id="stitle">${esc(L(it.h))}</h3><p class="lead">${esc(L(it.s))}</p><div class="body">${L(it.d).split(/\n+/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join("")}</div>${it.src&&it.src.some(x=>/^https:\/\//.test(x.u))?`<div class="src"><h4>${esc(t.src)}</h4><div class="group">${it.src.filter(x=>/^https:\/\//.test(x.u)).map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n)}${chev}</a>`).join("")}</div></div>`:""}`;
+  const sh=$("sheet");if(anim){sh.scrollTop=0;sh.classList.add("on");document.body.style.overflow="hidden";setTimeout(()=>$("back").focus({preventScroll:true}),340)}
+}
+function hide(){open=null;$("sheet").classList.remove("on");document.body.style.overflow=""}
+$("back").addEventListener("click",hide);
+addEventListener("keydown",e=>{if(e.key==="Escape"&&open)hide()});
+for(const l of["fr","en"])$(l).addEventListener("click",()=>{lang=l;try{localStorage.setItem("lang",l)}catch(e){}render()});
+document.addEventListener("click",e=>{
+  const st=e.target.closest(".story");if(st)return show(st.dataset.o);
+  const ch=e.target.closest(".chip");if(ch){filter=ch.dataset.f;render();$("chips").scrollIntoView({block:"start"});ch.scrollIntoView({inline:"center",block:"nearest"});return}
+  const r=e.target.closest(".row[data-s]");if(r){const s=data.sections.find(x=>x.id===r.dataset.s);if(s&&s.items.length===1)return show(s.id+":0");filter=r.dataset.s;render();$("chips").scrollIntoView({block:"start",behavior:"smooth"})}
+});
+/* swipe right to close the sheet */
+{let x0=null,y0=0;const sh=$("sheet");sh.addEventListener("touchstart",e=>{const t=e.touches[0];if(t.clientX<40){x0=t.clientX;y0=t.clientY}},{passive:true});sh.addEventListener("touchend",e=>{if(x0===null)return;const t=e.changedTouches[0];if(t.clientX-x0>80&&Math.abs(t.clientY-y0)<60)hide();x0=null},{passive:true})}
+const bar=$("bar");addEventListener("scroll",()=>bar.classList.toggle("sc",scrollY>40),{passive:true});
+addEventListener("claude:export",e=>{if(!data)return;e.detail.setRows("#secs",data.sections.flatMap(s=>s.items.map(it=>({Rubrique:L(s.t),Titre:L(it.h),Résumé:L(it.s),Détail:L(it.d),Sources:(it.src||[]).map(x=>x.n+(x.u?" "+x.u:"")).join("; ")}))))});
+function load(){return fetch("brief.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{data=j;$("err").textContent="";render()}).catch(()=>{if(!data)$("err").textContent=T[lang].err})}
+render();load();
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load()});
-if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
 </body>
