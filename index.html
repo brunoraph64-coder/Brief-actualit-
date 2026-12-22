@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Brief actualité</title>
+<meta name="claude:search" content="Un brief quotidien d'actualité économique, financière et géopolitique, lisible sur téléphone. On lit l'essentiel du jour en quelques points, puis chaque rubrique avec un résumé court et une analyse détaillée dépliable avec ses sources. Mise en page sobre noir et blanc avec un accent rouge, bascule français / anglais. Revue de presse, newsletter, tableau de bord matinal.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Brief">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e0e" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#666,#9a9a9a);--line:light-dark(#111,#f2f2f2);--soft:light-dark(#e6e6e6,#2a2a2a);--red:#e4002b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top));-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+body{overscroll-behavior-y:none}
+nav,button,summary{-webkit-user-select:none;user-select:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+header{border-top:8px solid var(--line);padding-top:calc(18px + env(safe-area-inset-top))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.date{font-size:15px;color:var(--mute)}
+#lang{font:600 15px Archivo,sans-serif;min-height:44px;min-width:64px;border:2px solid var(--line);background:none;color:var(--ink);border-radius:0;cursor:pointer}
+#lang:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+h1{font:800 clamp(40px,11vw,64px)/1 Archivo,sans-serif;font-stretch:112%;margin:14px 0 6px;letter-spacing:-.01em}
+.sub{margin:0 0 18px;color:var(--mute)}
+nav{position:sticky;top:0;padding-top:env(safe-area-inset-top);z-index:2;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .scroll{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:12px 10px;min-height:44px;white-space:nowrap}
+nav a:hover{color:var(--red)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--soft)}
+.fig{padding:14px 10px 14px 0;border-top:1px solid var(--soft)}
+.fig b{display:block;font:800 clamp(20px,5.5vw,30px)/1.1 Archivo,sans-serif;font-stretch:112%;white-space:nowrap}
+.fig span{display:block;font-size:13px;color:var(--mute)}
+.fig i{font-style:normal;font-size:13px}
+.fig i.up{color:var(--red)}
+h2{font:800 26px/1.1 Archivo,sans-serif;font-stretch:112%;margin:34px 0 10px;padding-top:12px;border-top:4px solid var(--line)}
+#ess ol{list-style:none;padding:0;margin:0}
+#ess li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:12px 0;border-bottom:1px solid var(--soft)}
+#ess li::before{content:"";width:10px;height:10px;background:var(--red);margin-top:8px}
+#ess a{color:var(--ink);text-decoration:none}
+#ess a:hover{text-decoration:underline}
+article{padding:14px 0;border-bottom:1px solid var(--soft)}
+h3{font:700 19px/1.25 Archivo,sans-serif;margin:0 0 6px}
+article p{margin:0 0 8px}
+details summary{list-style:none;cursor:pointer;color:var(--red);font-weight:600;min-height:44px;display:flex;align-items:center}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";margin-left:8px;font-size:20px}
+details[open] summary::after{content:"–"}
+.det p{margin:0 0 12px;white-space:pre-line}
+.src{font-size:14px;color:var(--mute)}
+.src a{color:var(--ink)}
+footer{padding:28px 0 max(28px,env(safe-area-inset-bottom));color:var(--mute);font-size:14px}
+#err{color:var(--red)}
+@media(max-width:380px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="w">
+  <div class="top"><span class="date" id="date">Chargement du brief…</span><button id="lang" type="button" aria-label="Changer de langue">EN</button></div>
+  <h1 id="title">Brief du jour</h1>
+  <p class="sub" id="sub">Économie, marchés et géopolitique</p>
+</header>
+<nav><div class="w scroll" id="nav"></div></nav>
+<main class="w">
+  <div class="figs" id="figs"></div>
+  <section id="ess"><h2 id="essh">L'essentiel</h2><ol id="esslist"></ol></section>
+  <div id="secs"></div>
+  <p id="err"></p>
+</main>
+<footer class="w" id="foot"></footer>
+<script>
+{
+const T={fr:{title:"Brief du jour",sub:"Économie, marchés et géopolitique",ess:"L'essentiel",more:"Lire en détail",src:"Sources",upd:"Mis à jour le",nl:"newsletter dans votre boîte mail",btn:"EN",foot:"Résumés rédigés par Claude à partir des sources citées. Ce n'est pas un conseil en investissement."},
+en:{title:"Today's brief",sub:"Economy, markets and geopolitics",ess:"Key points",more:"Read more",src:"Sources",upd:"Updated",nl:"newsletter in your inbox",btn:"FR",foot:"Summaries written by Claude from the cited sources. Not investment advice."}};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=i=>document.getElementById(i);
+let lang="fr",data=null;
+try{lang=localStorage.getItem("lang")||"fr"}catch(e){}
+function fmtDate(iso){const[y,m,d]=iso.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(lang==="fr"?"fr-FR":"en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}
+function render(){
+  const t=T[lang];document.documentElement.lang=lang;
+  $("title").textContent=t.title;$("sub").textContent=t.sub;$("essh").textContent=t.ess;$("lang").textContent=t.btn;
+  $("lang").setAttribute("aria-label",lang==="fr"?"Switch to English":"Passer en français");
+  if(!data)return;
+  const d=fmtDate(data.date);$("date").textContent=d.charAt(0).toUpperCase()+d.slice(1);
+  $("nav").innerHTML=[`<a href="#ess">${esc(t.ess)}</a>`,...data.sections.map(s=>`<a href="#${esc(s.id)}">${esc(s.t[lang])}</a>`)].join("");
+  $("figs").innerHTML=data.figures.map(f=>`<div class="fig"><span>${esc(f.k[lang])}</span><b>${esc(f.v)}</b><i class="${f.up?"up":""}">${esc(f.d[lang])}</i></div>`).join("");
+  $("esslist").innerHTML=data.essentials.map(e=>`<li><a href="#${esc(e.s)}">${esc(e[lang])}</a></li>`).join("");
+  $("secs").innerHTML=data.sections.map(s=>`<section id="${esc(s.id)}"><h2>${esc(s.t[lang])}</h2>${s.items.map(it=>`<article><h3>${esc(it.h[lang])}</h3><p>${esc(it.s[lang])}</p><details><summary>${esc(t.more)}</summary><div class="det"><p>${esc(it.d[lang])}</p><p class="src">${esc(t.src)} : ${it.src.map(x=>x.u&&/^https:\/\//.test(x.u)?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.n)}</a>`:`${esc(x.n)}`).join(", ")}</p></div></details></article>`).join("")}</section>`).join("");
+  $("foot").textContent=`${t.upd} ${data.updated}. ${t.foot}`;
+}
+$("lang").addEventListener("click",()=>{lang=lang==="fr"?"en":"fr";try{localStorage.setItem("lang",lang)}catch(e){}render()});
+addEventListener("claude:export",e=>{if(!data)return;e.detail.setRows("#secs",data.sections.flatMap(s=>s.items.map(it=>({Rubrique:s.t[lang],Titre:it.h[lang],Résumé:it.s[lang],Détail:it.d[lang],Sources:it.src.map(x=>x.n+(x.u?" "+x.u:"")).join("; ")}))))});
+render();
+function load(){return fetch("brief.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{data=j;render();if(location.hash){const el=document.querySelector(location.hash);el&&el.scrollIntoView()}}).catch(()=>{$("date").textContent="";$("err").textContent=lang==="fr"?"Le brief n'a pas pu être chargé. Réessayez dans un instant.":"The brief could not be loaded. Try again shortly."})}
+load();
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")load()});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+}
+</script>
+</body>
+</html>
