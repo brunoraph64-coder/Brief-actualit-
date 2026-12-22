@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "updated": "21/12/2026 00:30",
+ "date": "2026-12-22",
+ "updated": "22/12/2026 17:50",
  "figures": [
   {
    "k": {
@@ -21,8 +21,8 @@
    },
    "v": "2,75 %",
    "d": {
-    "fr": "+0,25 pt le 17 déc.",
-    "en": "+25 bp on Dec 17"
+    "fr": "+0,25 pt, effectif le 23 déc.",
+    "en": "+25 bp, effective Dec 23"
    },
    "up": true
   },
@@ -31,10 +31,10 @@
     "fr": "Brent",
     "en": "Brent"
    },
-   "v": "87,5 $",
+   "v": "92,95 $",
    "d": {
-    "fr": "17 déc., +1,6 %",
-    "en": "Dec 17, +1.6%"
+    "fr": "22 déc. à 16 h, +2,6 %",
+    "en": "Dec 22, 4pm Paris, +2.6%"
    },
    "up": true
   },
@@ -43,10 +43,10 @@
     "fr": "S&P 500",
     "en": "S&P 500"
    },
-   "v": "7 301",
+   "v": "7 349",
    "d": {
-    "fr": "+1,5 % le 18 déc.",
-    "en": "+1.5% on Dec 18"
+    "fr": "+0,7 % le 21 déc.",
+    "en": "+0.7% on Dec 21"
    },
    "up": true
   },
@@ -55,12 +55,12 @@
     "fr": "OAT 10 ans",
     "en": "French 10Y"
    },
-   "v": "4,7–4,9 %",
+   "v": "4,54 %",
    "d": {
-    "fr": "fourchette des dernières semaines",
-    "en": "recent weeks' range"
+    "fr": "21 déc., +0,09 pt du 14 au 18",
+    "en": "Dec 21, +9 bp over Dec 14–18"
    },
-   "up": null
+   "up": true
   },
   {
    "k": {
@@ -77,44 +77,34 @@
  ],
  "essentials": [
   {
-   "fr": "La BCE remonte son taux de dépôt à 2,75 % et prévoit 3,1 % d'inflation en 2027 : le cycle de hausse n'est pas officiellement terminé.",
-   "en": "The ECB lifts its deposit rate to 2.75% and sees 2027 inflation at 3.1%: the hiking cycle is not officially over.",
-   "s": "taux"
-  },
-  {
-   "fr": "La Fed a relevé ses taux à 4–4,25 % à l'unanimité, et le marché voit 80 % de chances d'une nouvelle hausse fin janvier.",
-   "en": "The Fed raised rates to 4–4.25% unanimously, and markets price an 80% chance of another hike in late January.",
-   "s": "taux"
-  },
-  {
-   "fr": "Wall Street a fini la semaine en hausse (S&P 500 +1,5 % vendredi) après une semaine précédente à -3 % : forte volatilité sur les valeurs IA qui pèsent près d'un quart du MSCI World.",
-   "en": "Wall Street ended the week higher (S&P 500 +1.5% Friday) after a -3% week before: heavy swings in AI stocks, which are nearly a quarter of the MSCI World.",
+   "fr": "Le Congrès américain a voté lundi un durcissement des exportations de puces d'IA vers la Chine. Nvidia perdait 3,7 % et AMD 7,4 % mardi en début de séance.",
+   "en": "The US Congress voted on Monday to tighten AI chip exports to China. Nvidia was down 3.7% and AMD 7.4% in early trading on Tuesday.",
    "s": "marches"
   },
   {
-   "fr": "L'Iran passe à une « nouvelle phase » à Ormuz : contrôle et perturbation du trafic plutôt que fermeture. 22 attaques de navires depuis début décembre.",
-   "en": "Iran moves to a \"new phase\" in Hormuz: controlling and disrupting traffic rather than closing it. 22 ship attacks since early December.",
+   "fr": "Le Brent remonte à 92,95 $ mardi à 16 h (+2,6 %), soit environ 10 $ de plus que son point bas de la semaine dernière.",
+   "en": "Brent climbs to $92.95 at 4pm Paris time on Tuesday (+2.6%), roughly $10 above last week's low.",
+   "s": "mp"
+  },
+  {
+   "fr": "Deux navires, dont un méthanier, ont été touchés mardi dans le golfe d'Oman. Marco Rubio reconnaît que la fin de la guerre avec l'Iran n'est pas plus proche.",
+   "en": "Two ships, including an LNG carrier, were hit in the Gulf of Oman on Tuesday. Marco Rubio admits the end of the Iran war is no closer.",
    "s": "geo"
   },
   {
-   "fr": "L'UE s'accorde sur son 22e paquet de sanctions contre la Russie, prolongé sur 36 mois au lieu de 12.",
-   "en": "The EU agrees its 22nd sanctions package against Russia, extended for 36 months instead of 12.",
-   "s": "sanctions"
+   "fr": "Le taux américain à 10 ans repasse au-dessus de 5 %. Le marché voit environ 85 % de chances d'une hausse de la Fed en janvier.",
+   "en": "The US 10-year yield is back above 5%. Markets see about an 85% chance of a Fed hike in January.",
+   "s": "taux"
   },
   {
-   "fr": "Budgets 2027 adoptés le 18 décembre : déficit visé à 5 % du PIB, surtaxe des grandes entreprises reconduite.",
-   "en": "France's 2027 budgets passed on Dec 18: deficit target 5% of GDP, large-company surtax renewed.",
-   "s": "politique"
+   "fr": "La confiance des consommateurs américains chute de 10,2 points en décembre, à 92,2.",
+   "en": "US consumer confidence drops 10.2 points in December, to 92.2.",
+   "s": "eco"
   },
   {
-   "fr": "IASB : les amendements IAS 37 (provisions) seront finalisés sans nouvelle consultation, application au 1er janvier 2029.",
-   "en": "IASB: IAS 37 (provisions) amendments to be finalised without re-exposure, effective 1 January 2029.",
+   "fr": "IFRS 18 : l'IFRIC a publié en décembre des décisions utiles à lire avant le passage à la norme en 2027.",
+   "en": "IFRS 18: IFRIC published decisions in December that are worth reading before the 2027 switch.",
    "s": "compta"
-  },
-  {
-   "fr": "Crédit immobilier : les taux montent encore en décembre (3,91 % sur 25 ans), pas de détente attendue avant 2027.",
-   "en": "Mortgages: rates rose again in December (3.91% over 25 years), no relief expected before 2027.",
-   "s": "immo"
   }
  ],
  "sections": [
@@ -127,45 +117,29 @@
    "items": [
     {
      "h": {
-      "fr": "La BCE relève ses taux et revoit l'inflation en hausse",
-      "en": "ECB hikes and revises inflation up"
+      "fr": "Le taux américain à 10 ans dépasse 5 % avant l'inflation PCE",
+      "en": "US 10-year yield tops 5% ahead of PCE inflation"
      },
      "s": {
-      "fr": "Hausse de 0,25 pt le 17 décembre, taux de dépôt à 2,75 %. Inflation attendue à 3,1 % en 2027, retour à 2 % seulement en 2029.",
-      "en": "25 bp hike on Dec 17, deposit rate at 2.75%. Inflation seen at 3.1% in 2027, back to 2% only in 2029."
+      "fr": "Le rendement a atteint 5,02 % lundi, une première au-dessus de 5 % depuis le 8 décembre. L'indice PCE et le PIB du troisième trimestre sortent mercredi à 14 h 30, heure de Paris.",
+      "en": "The yield reached 5.02% on Monday, above 5% for the first time since December 8. PCE inflation and third-quarter GDP are due on Wednesday at 2:30pm Paris time."
      },
      "d": {
-      "fr": "La prévision d'inflation 2027 est relevée de 0,6 pt par rapport à septembre, celle de 2028 de 0,2 pt. La croissance 2027 reste inchangée malgré des données récentes décevantes. Christine Lagarde souligne que la faiblesse de l'euro alimente l'inflation importée et refuse de dire que le cycle est fini : décisions réunion par réunion. Desjardins estime que ce pourrait être la dernière hausse, avec un maintien en 2027 puis une baisse au second semestre. Prochaine réunion : 3 et 4 février 2027.\n\nPour vous : un euro faible et des taux plus hauts renchérissent la dette des entreprises clientes, à surveiller dans les tests de dépréciation et de continuité d'exploitation.",
-      "en": "The 2027 inflation forecast is up 0.6 pt from September, 2028 up 0.2 pt. 2027 growth is unchanged despite weak recent data. Christine Lagarde says the weak euro feeds imported inflation and won't call the end of the cycle: meeting by meeting. Desjardins thinks this may be the last hike, with a hold in 2027 then a cut in H2. Next meeting: 3–4 February 2027.\n\nFor you: a weak euro and higher rates raise client companies' debt costs, worth watching in impairment and going-concern work."
+      "fr": "Le taux à 2 ans est monté à 4,86 % lundi. Mardi vers 16 h, le 10 ans se repliait à peine, à 5,01 %. Selon le courtier ATFX, le marché estime à environ 85 % la probabilité d'une hausse de la Fed lors de la réunion des 26 et 27 janvier. Les taux directeurs sont aujourd'hui compris entre 4 et 4,25 %.\n\nLe rendez-vous important est mercredi. Le consensus cité par ATFX attend une hausse de 0,2 % sur un mois de l'inflation PCE hors énergie et alimentation, et une croissance annualisée de 4,3 % au troisième trimestre, en troisième estimation. Un chiffre d'inflation plus élevé renforcerait le scénario d'une hausse en janvier. Les échanges sont peu fournis avant Noël, ce qui peut amplifier les mouvements.\n\nPour vous : un taux sans risque plus élevé augmente les taux d'actualisation. C'est un point à vérifier dans les tests de dépréciation au 31 décembre, surtout pour les filiales en dollars. Pour votre PEA, il pèse d'abord sur les valeurs de croissance.",
+      "en": "The 2-year yield rose to 4.86% on Monday. Around 4pm Paris time on Tuesday, the 10-year was only slightly lower at 5.01%. According to broker ATFX, markets see about an 85% probability of a Fed hike at the January 26–27 meeting. The policy rate currently stands between 4% and 4.25%.\n\nThe key date is Wednesday. The consensus quoted by ATFX expects core PCE inflation to rise 0.2% month on month, and annualised third-quarter growth of 4.3% in the third estimate. A higher inflation reading would strengthen the case for a January hike. Trading is thin before Christmas, which can amplify moves.\n\nFor you: a higher risk-free rate raises discount rates. Check this in impairment tests at December 31, especially for dollar subsidiaries. For your PEA, it weighs on growth stocks first."
      },
      "src": [
       {
-       "n": "Desjardins",
-       "u": "https://www.desjardins.com/fr/epargne-placements/etudes-economiques/zone-euro-bce-17-decembre-2026.html"
+       "n": "Eurasia Business News",
+       "u": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
       },
       {
-       "n": "Banque de France",
-       "u": "https://www.banque-france.fr/system/files/2026-12/communique-de-presse-bce_2026-12-17_Decisions-de-politique-monetaire.pdf"
-      }
-     ]
-    },
-    {
-     "h": {
-      "fr": "La Fed monte à 4–4,25 % et en prévoit d'autres",
-      "en": "Fed goes to 4–4.25% and signals more"
-     },
-     "s": {
-      "fr": "Hausse votée 12 voix contre 0 le 9 décembre. La projection médiane fin 2027 passe à 4,6 %, soit deux hausses de plus.",
-      "en": "Hike voted 12–0 on Dec 9. The median end-2027 projection rises to 4.6%, implying two more hikes."
-     },
-     "d": {
-      "fr": "Le communiqué juge que « l'inflation reste élevée » et que le marché du travail est stable. En novembre, les prix à la consommation ont baissé de 0,1 % sur un mois grâce à l'essence (-8,6 %), mais l'alimentation a pris 0,5 % et les prix à la production hors énergie et alimentation ont grimpé de 0,4 %, le double du consensus. Le CME FedWatch donnait 80 % de probabilité d'une hausse les 26 et 27 janvier. L'indice PCE, la mesure préférée de la Fed, sort mercredi.\n\nPour votre PEA : des taux US plus hauts pèsent sur les valorisations des grandes valeurs tech, qui dominent le MSCI World.",
-      "en": "The statement says \"inflation remains elevated\" and the labour market is steady. In November, consumer prices fell 0.1% m/m thanks to gasoline (-8.6%), but food rose 0.5% and core producer prices jumped 0.4%, double the consensus. CME FedWatch priced an 80% chance of a hike on Jan 26–27. PCE, the Fed's preferred gauge, is out Wednesday.\n\nFor your PEA: higher US rates weigh on big tech valuations, which dominate the MSCI World."
-     },
-     "src": [
+       "n": "ATFX",
+       "u": "https://www.atfxcapital.com/en/analysis/market-news/20261222-daily-market-highlight"
+      },
       {
-       "n": "Federal Reserve",
-       "u": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+       "n": "AP / News-Gazette",
+       "u": "https://www.news-gazette.com/news/nation-world/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_d87be891-cf42-59be-bc4c-f51320b87528.html"
       }
      ]
     }
@@ -180,25 +154,61 @@
    "items": [
     {
      "h": {
-      "fr": "Rebond de fin d'année après une semaine rouge",
-      "en": "Year-end rebound after a red week"
+      "fr": "Quatre hausses de suite à Wall Street, puis les puces calent",
+      "en": "Four straight gains on Wall Street, then chips stall"
      },
      "s": {
-      "fr": "Vendredi 18 : S&P 500 +1,46 % à 7 301, Nasdaq 100 +1,53 %, Dow Jones +1,23 %. La semaine précédente avait coûté environ 3 %.",
-      "en": "Friday 18th: S&P 500 +1.46% to 7,301, Nasdaq 100 +1.53%, Dow +1.23%. The previous week had lost about 3%."
+      "fr": "Le S&P 500 a gagné 0,66 % lundi, à 7 349 points. Mardi vers 16 h, il reculait de 0,6 % et le Nasdaq de 1,2 %, pénalisés par les fabricants de puces.",
+      "en": "The S&P 500 gained 0.66% on Monday to 7,349. Around 4pm Paris time on Tuesday it was down 0.6% and the Nasdaq 1.2%, dragged by chipmakers."
      },
      "d": {
-      "fr": "Les onze secteurs du S&P 500 ont progressé, menés par l'énergie (+2,2 %) et la consommation discrétionnaire (+2,0 %). Micron a reculé d'environ 6 % malgré un chiffre d'affaires quasi quintuplé : le marché craint un pic de cycle sur les puces mémoire. Anthropic, entré en Bourse le mois dernier, gagne 13 % et rejoint le Nasdaq 100 ce lundi. Le moral des ménages américains (Michigan) remonte à 56,4.\n\nPour votre PEA MSCI World : au 30 novembre, les sept plus grosses capitalisations (Apple, Nvidia, Microsoft, Alphabet, Amazon, Broadcom, Meta) pèsent 23,7 % de l'indice. Votre épargne est donc très exposée au sentiment sur l'IA, à la hausse comme à la baisse.",
-      "en": "All eleven S&P 500 sectors rose, led by energy (+2.2%) and consumer discretionary (+2.0%). Micron fell about 6% despite revenue nearly quintupling: the market fears a memory-chip cycle peak. Anthropic, listed last month, gained 13% and joins the Nasdaq 100 on Monday. US consumer sentiment (Michigan) rose to 56.4.\n\nFor your MSCI World PEA: as of Nov 30, the seven largest stocks (Apple, Nvidia, Microsoft, Alphabet, Amazon, Broadcom, Meta) make up 23.7% of the index. Your savings are highly exposed to AI sentiment, both ways."
+      "fr": "Lundi, le Dow Jones a pris 0,45 % et le Nasdaq 0,52 %. Le S&P 500 est revenu à moins de 6 % de son record, alors qu'il en était à près de 12 % la semaine précédente. Les volumes sont faibles.\n\nMardi, le mouvement s'inverse. Nvidia perdait 3,7 %, Broadcom 4,4 % et AMD 7,4 % en début de séance, après le vote du Congrès sur les exportations de puces. La baisse de la confiance des ménages américains a aussi pesé. Ces niveaux sont provisoires : la séance n'est pas terminée au moment de la rédaction.\n\nÀ Paris, le CAC 40 a clôturé lundi à 8 221,56 points (+0,82 %), porté par Stellantis (+5,4 %), ArcelorMittal (+5,1 %) et Renault (+4,5 %). Mardi à 13 h, il gagnait encore 0,64 %, malgré la chute de Soitec (-7,2 %) et de STMicroelectronics (-2,6 %).\n\nPour votre PEA MSCI World : Nvidia et Broadcom comptent parmi les plus grosses lignes de l'indice. Une séance comme celle de mardi s'y voit donc directement, même si les autres secteurs résistent.",
+      "en": "On Monday, the Dow rose 0.45% and the Nasdaq 0.52%. The S&P 500 is back within 6% of its record, after being nearly 12% below it the previous week. Volumes are thin.\n\nOn Tuesday the move reversed. Nvidia was down 3.7%, Broadcom 4.4% and AMD 7.4% in early trading, after Congress voted on chip exports. Falling US consumer confidence also weighed. These levels are provisional: the session was still open at the time of writing.\n\nIn Paris, the CAC 40 closed on Monday at 8,221.56 (+0.82%), led by Stellantis (+5.4%), ArcelorMittal (+5.1%) and Renault (+4.5%). At 1pm on Tuesday it was up another 0.64%, despite falls in Soitec (-7.2%) and STMicroelectronics (-2.6%).\n\nFor your MSCI World PEA: Nvidia and Broadcom are among the index's largest holdings. A session like Tuesday's shows up directly, even when other sectors hold up."
      },
      "src": [
       {
-       "n": "Option Finance",
-       "u": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-18-wall-street-renoue-avec-loptimisme-avant-les-fetes.html"
+       "n": "Eurasia Business News",
+       "u": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+      },
+      {
+       "n": "AP / News-Gazette",
+       "u": "https://www.news-gazette.com/news/nation-world/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_d87be891-cf42-59be-bc4c-f51320b87528.html"
       },
       {
        "n": "Idéal Investisseur",
-       "u": "https://www.ideal-investisseur.fr/bourse-cryptos/wall-street-apres-une-semaine-de-lourdes-pertes-oracle-et-micron-attendus-au-tournant-34252.html"
+       "u": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-cloture-en-legere-hausse-lautomobile-et-la-defense-tirent-la-cote-parisienne-34309.html"
+      },
+      {
+       "n": "BFM Bourse",
+       "u": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-les-nouvelles-restrictions-americaines-sur-les-semi-conducteurs-ont-beau-inquieter-le-marche-le-cac-40-poursuit-sa-remontee-1176133.html"
+      }
+     ]
+    },
+    {
+     "h": {
+      "fr": "Puces d'IA : le Congrès resserre les exportations vers la Chine",
+      "en": "AI chips: Congress tightens exports to China"
+     },
+     "s": {
+      "fr": "Le Sénat à l'unanimité dimanche, puis la Chambre par 331 voix contre 0 lundi, ont adopté l'Export Controls Modernization Act. Le texte attend la décision de Donald Trump.",
+      "en": "The Senate unanimously on Sunday, then the House by 331 to 0 on Monday, passed the Export Controls Modernization Act. The bill now awaits Donald Trump's decision."
+     },
+     "d": {
+      "fr": "Le texte réunit trois propositions. Il crée deux catégories de puces selon leur puissance : les plus avancées, comme la gamme Blackwell de Nvidia, et les plus anciennes, comme la H200. Il oblige les fabricants à suivre la localisation de leurs puces pour lutter contre la contrebande, donne au Congrès plus de contrôle sur les exportations et pousse les alliés à limiter leurs ventes d'équipements à la Chine. Le néerlandais ASML serait concerné, d'où sa baisse de plus de 3 % mardi.\n\nOn ne sait pas encore si le président signera. Pékin promet des « mesures résolues » et la Commission européenne critique les contrôles à portée extraterritoriale. Le vote suit des auditions où le patron de Nvidia a reconnu que des puces avaient été détournées vers la Chine.\n\nPour vous : chez un client du secteur, les points d'attention sont l'exposition du chiffre d'affaires à la Chine, la dépréciation des stocks, les provisions pour non-conformité et l'information sur les événements postérieurs à la clôture.",
+      "en": "The bill merges three proposals. It creates two chip categories based on performance: the most advanced, such as Nvidia's Blackwell range, and older ones, such as the H200. It requires chipmakers to track where their chips are to fight smuggling, gives Congress more control over exports and pushes allies to limit equipment sales to China. Dutch group ASML would be affected, hence its fall of more than 3% on Tuesday.\n\nIt is not yet known whether the president will sign. Beijing promises \"resolute measures\" and the European Commission criticises controls with extraterritorial reach. The vote follows hearings where Nvidia's chief executive acknowledged that some chips had been diverted to China.\n\nFor you: at a client in this sector, points to watch are revenue exposure to China, inventory write-downs, compliance provisions and disclosure of events after the reporting period."
+     },
+     "src": [
+      {
+       "n": "ABC News",
+       "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      },
+      {
+       "n": "Engadget",
+       "u": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
+      },
+      {
+       "n": "BFM Bourse",
+       "u": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-les-nouvelles-restrictions-americaines-sur-les-semi-conducteurs-ont-beau-inquieter-le-marche-le-cac-40-poursuit-sa-remontee-1176133.html"
       }
      ]
     }
@@ -213,41 +223,25 @@
    "items": [
     {
      "h": {
-      "fr": "Ormuz : l'Iran change de stratégie",
-      "en": "Hormuz: Iran changes tack"
+      "fr": "Iran : les attaques de navires s'étendent, aucune issue en vue",
+      "en": "Iran: ship attacks spread, no way out in sight"
      },
      "s": {
-      "fr": "Les Gardiens de la révolution annoncent une « nouvelle phase » : réguler et perturber le trafic plutôt que fermer le détroit.",
-      "en": "The Revolutionary Guards announce a \"new phase\": regulating and disrupting traffic rather than closing the strait."
+      "fr": "Un cargo et un méthanier ont été touchés mardi près de Khor Fakkan, dans le golfe d'Oman. Deux autres navires avaient été frappés dimanche dans le détroit d'Ormuz.",
+      "en": "A cargo ship and an LNG carrier were hit on Tuesday near Khor Fakkan, in the Gulf of Oman. Two other ships had been struck on Sunday in the Strait of Hormuz."
      },
      "d": {
-      "fr": "La guerre a commencé fin février 2026 par des frappes israélo-américaines contre l'Iran. Mi-décembre, l'UKMTO a recensé 10 attaques de navires en quelques jours, dont 8 contre des pétroliers. Les exportations de pétrole du Golfe sont revenues à environ 80 % de leur niveau d'avant-guerre. Des analystes voient le port émirien de Fujairah comme prochaine cible possible. Aucune initiative de paix n'a abouti.",
-      "en": "The war began in late February 2026 with US-Israeli strikes on Iran. In mid-December, UKMTO logged 10 ship attacks in a few days, 8 on tankers. Gulf oil exports are back to about 80% of pre-war levels. Analysts see the UAE port of Fujairah as a possible next target. No peace initiative has succeeded."
+      "fr": "Les équipages touchés mardi sont saufs, selon l'agence maritime britannique UKMTO, et l'incendie du méthanier a été éteint. Les Gardiens de la révolution ont fait état de quatre navires frappés samedi et d'au moins huit jeudi, un record quotidien depuis le début de la guerre le 28 février. Ce chiffre vient d'une partie au conflit.\n\nLes États-Unis maintiennent leur blocus : 174 navires de commerce déroutés et sept immobilisés au 20 décembre. Marco Rubio reconnaît que Washington n'est pas plus proche d'une solution. Le ministre iranien des Affaires étrangères affirme que personne ne pliera, alors que le pays rationne son gaz.\n\nLe conflit déborde. Le Koweït a dit lundi repousser des missiles et des drones. Une frappe de drone américaine en Irak a tué trois Iraniens et un Irakien selon Téhéran, et Bagdad dénonce une violation de sa souveraineté.\n\nPour vous : pour les clients exposés au transport maritime ou au Golfe, vérifiez les assurances, les délais de livraison et les hypothèses de coûts d'énergie dans les budgets 2027.",
+      "en": "The crews hit on Tuesday are safe, according to the British maritime agency UKMTO, and the fire on the LNG carrier was put out. The Revolutionary Guards reported four ships struck on Saturday and at least eight on Thursday, a daily record since the war began on February 28. That figure comes from a party to the conflict.\n\nThe United States is keeping up its blockade: 174 commercial vessels redirected and seven disabled as of December 20. Marco Rubio admits Washington is no closer to a solution. Iran's foreign minister says no one will kneel, while the country is rationing gas.\n\nThe conflict is spilling over. Kuwait said on Monday it was repelling missiles and drones. A US drone strike in Iraq killed three Iranians and an Iraqi, according to Tehran, and Baghdad denounces a breach of its sovereignty.\n\nFor you: for clients exposed to shipping or the Gulf, check insurance, delivery times and energy cost assumptions in 2027 budgets."
      },
      "src": [
       {
        "n": "Al Jazeera",
-       "u": "https://www.aljazeera.com/news/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like"
-      }
-     ]
-    },
-    {
-     "h": {
-      "fr": "France : les budgets 2027 sont adoptés",
-      "en": "France: 2027 budgets passed"
-     },
-     "s": {
-      "fr": "Vote final le 18 décembre. Objectif de déficit à 5 % du PIB, avec 58 Md€ d'effort dont 47 Md€ d'économies.",
-      "en": "Final vote on Dec 18. Deficit target 5% of GDP, with €58bn of effort including €47bn of savings."
-     },
-     "d": {
-      "fr": "Entreprises : surtaxe sur les grandes entreprises reconduite (plus de 6 Md€), allègements de cotisations sur les bas salaires réduits (3,7 Md€), réforme de l'apport-cession largement vidée, contrats de soutien aux renouvelables résiliés progressivement. Ménages : abattement fiscal des retraités plafonné à 1 000 € (contre 4 439 €), exonération des indemnités de rupture plafonnée avec effet rétroactif sur 2026, gel du point d'indice et des APL. Des parlementaires menacent de saisir le Conseil constitutionnel. Contexte : présidentielle en avril-mai 2027, qui pèse sur le coût de la dette française.",
-      "en": "Companies: large-company surtax renewed (over €6bn), low-wage contribution relief cut (€3.7bn), contribution-sale reform largely gutted, renewable support contracts phased out. Households: pensioners' tax allowance capped at €1,000 (from €4,439), severance pay exemption capped retroactively for 2026, civil-service pay and housing aid frozen. Some MPs threaten a Constitutional Council challenge. Backdrop: presidential election in April–May 2027, weighing on French borrowing costs."
-     },
-     "src": [
+       "u": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+      },
       {
-       "n": "La Gazette France / AFP",
-       "u": "https://www.lagazettefrance.fr/article/budgets-2027-les-grandes-mesures-des-textes-adoptes"
+       "n": "ABC News",
+       "u": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
       }
      ]
     }
@@ -262,25 +256,74 @@
    "items": [
     {
      "h": {
-      "fr": "22e paquet de sanctions contre la Russie",
-      "en": "22nd Russia sanctions package"
+      "fr": "Le 22e paquet de l'UE contre la Russie est adopté",
+      "en": "The EU's 22nd package against Russia is adopted"
      },
      "s": {
-      "fr": "Accord des ambassadeurs le 11 décembre : flotte fantôme élargie et sanctions sectorielles prolongées sur 36 mois.",
-      "en": "Ambassadors agreed on Dec 11: shadow fleet list widened and sector sanctions extended for 36 months."
+      "fr": "Le Conseil l'a formellement adopté le 17 décembre : 163 nouvelles inscriptions, 64 banques et institutions russes de plus interdites de transactions, sanctions économiques prolongées jusqu'à fin décembre 2029.",
+      "en": "The Council formally adopted it on December 17: 163 new listings, 64 more Russian banks and institutions under a transaction ban, economic sanctions extended to the end of December 2029."
      },
      "d": {
-      "fr": "Le paquet ajoute de nouveaux navires de la flotte fantôme, qui permet à Moscou de contourner l'embargo sur les carburants, active l'interdiction de visa pour les (anciens) combattants russes et encadre la participation russe au sport et à la culture. La prolongation à 36 mois au lieu de 12 donne de la visibilité aux entreprises. En parallèle, l'Europe prépare un cadre de négociation avec un mécanisme de retour automatique des sanctions, et ne parle de levée qu'après un cessez-le-feu.\n\nPour vous : la durée de 36 mois facilite l'évaluation des actifs bloqués ou dépréciés liés à la Russie chez vos clients.",
-      "en": "The package adds new shadow-fleet vessels, which let Moscow bypass the fuel embargo, activates a visa ban for (former) Russian fighters and restricts Russian participation in sport and culture. Extending to 36 months instead of 12 gives companies visibility. Meanwhile Europe is preparing a negotiating framework with a sanctions snapback mechanism, and talks of lifting only after a ceasefire.\n\nFor you: the 36-month horizon helps assess frozen or impaired Russia-related assets at clients."
+      "fr": "La liste de la flotte fantôme compte désormais 735 navires, avec 74 ajouts et 11 retraits. Six banques russes supplémentaires voient leurs avoirs gelés. Des établissements de pays tiers, au Kirghizistan, en Serbie et au Vietnam, sont aussi visés, tout comme des plateformes de cryptomonnaies liées au réseau A7. Le Conseil active pour la première fois son outil contre le contournement par les cryptoactifs, à l'égard du Kirghizistan.\n\nCôté commerce, 19 entités s'ajoutent aux restrictions d'exportation et la liste des biens à double usage s'allonge. Les opérateurs européens doivent déclarer leurs ventes d'oxyde d'aluminium à la Russie. Les services aux pétroliers et méthaniers assurés en Russie sont interdits.\n\nPour vous : demandez aux clients concernés la mise à jour de leur filtrage des tiers, en particulier sur les banques et intermédiaires de pays tiers. La durée de trois ans doit aussi se refléter dans l'évaluation des actifs russes bloqués.",
+      "en": "The shadow-fleet list now has 735 vessels, with 74 additions and 11 removals. Six more Russian banks face asset freezes. Institutions in third countries, in Kyrgyzstan, Serbia and Vietnam, are also targeted, as are crypto platforms linked to the A7 network. The Council is using its crypto anti-circumvention tool for the first time, against Kyrgyzstan.\n\nOn trade, 19 entities join the export restrictions and the dual-use goods list grows. EU operators must report sales of aluminium oxide to Russia. Services to oil and LNG tankers insured in Russia are banned.\n\nFor you: ask affected clients for updated third-party screening, especially for banks and intermediaries in third countries. The three-year horizon should also be reflected in the valuation of frozen Russian assets."
      },
      "src": [
       {
-       "n": "DH / Belga",
-       "u": "https://www.dhnet.be/dernieres-depeches/2026/12/11/invasion-de-lukraine-les-vingt-sept-saccordent-sur-le-22e-train-de-sanctions-contre-la-russie-4KK4Z2RVJZBIRNFVBPSNJO4NS4/"
+       "n": "Conseil de l'UE",
+       "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+      }
+     ]
+    },
+    {
+     "h": {
+      "fr": "Ukraine : une trêve de Noël fragile à partir du 24 décembre",
+      "en": "Ukraine: a fragile Christmas truce from December 24"
+     },
+     "s": {
+      "fr": "Moscou annonce trois pauses de 48 heures dans ses frappes, à partir des 24 décembre, 31 décembre et 6 janvier. Volodymyr Zelensky avertit que la Russie prépare de nouveaux tirs de missiles.",
+      "en": "Moscow announces three 48-hour pauses in its strikes, starting on December 24, December 31 and January 6. Volodymyr Zelensky warns that Russia is preparing new missile attacks."
+     },
+     "d": {
+      "fr": "L'annonce du ministère russe de la Défense date du 14 décembre. Elle couvre l'artillerie, les missiles, l'aviation et les drones, avec une réserve : Moscou dit qu'il répondra si Kiev rompt la trêve ou frappe des régions russes. Kiev avait évoqué neuf jours de trêve, contre six dans la version russe. Le 18 décembre, Volodymyr Zelensky a indiqué que l'Ukraine respecterait l'accord en miroir du comportement russe.\n\nLe climat reste tendu. Le 21 décembre, après un échange avec le secrétaire général de l'OTAN Mark Rutte, le président ukrainien a dit avoir approuvé de nouvelles opérations à longue portée, sans préciser ni cible ni date. Le précédent de Pâques incite à la prudence : l'état-major ukrainien avait compté 2 299 violations en quinze heures, mais aucune frappe de missile, de bombe guidée ou de drone Shahed.\n\nCe qu'il faut suivre : le respect de la première pause, du 24 au 26 décembre. Une trêve tenue serait un signal positif, mais elle ne vaut pas accord de paix.",
+      "en": "The Russian defence ministry made the announcement on December 14. It covers artillery, missiles, aviation and drones, with a caveat: Moscow says it will respond if Kyiv breaks the truce or strikes Russian regions. Kyiv had mentioned nine truce days, against six in the Russian version. On December 18, Volodymyr Zelensky said Ukraine would honour the deal while mirroring Russia's behaviour.\n\nThe mood remains tense. On December 21, after a call with NATO Secretary General Mark Rutte, the Ukrainian president said he had approved new long-range operations, without giving targets or dates. The Easter precedent calls for caution: Ukraine's general staff counted 2,299 violations in fifteen hours, but no missile, guided bomb or Shahed drone strikes.\n\nWhat to watch: whether the first pause, from December 24 to 26, is respected. A truce that holds would be a positive signal, but it is not a peace agreement."
+     },
+     "src": [
+      {
+       "n": "Euromaidan Press",
+       "u": "https://euromaidanpress.com/2026/12/22/a-christmas-truce-is-meant-to-stop-the-missiles-zelenskyy-says-russia-is-preparing-new-strikes/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "t": {
+    "fr": "Économie",
+    "en": "Economy"
+   },
+   "items": [
+    {
+     "h": {
+      "fr": "États-Unis : la confiance des ménages décroche en décembre",
+      "en": "US: household confidence slumps in December"
+     },
+     "s": {
+      "fr": "L'indice du Conference Board tombe à 92,2, contre 102,4 en novembre. Les ménages citent la Bourse, les taux, l'inflation et un emploi moins solide.",
+      "en": "The Conference Board index falls to 92.2 from 102.4 in November. Households cite the stock market, interest rates, inflation and a weaker job market."
+     },
+     "d": {
+      "fr": "Publié mardi, l'indice perd 10,2 points. Le jugement sur la situation actuelle recule de 11,4 points à 119,9, et les anticipations de 9,2 points à 73,8. La part des ménages qui jugent les emplois abondants passe de 30,1 % à 26,3 %, et ceux qui envisagent des vacances dans les six mois de 45 % à 40,3 %.\n\nL'économiste du Conference Board nuance : le chiffre de novembre était sans doute gonflé par l'optimisme de l'après-élections. La baisse de l'essence a amorti le choc. Les ménages attendent encore 5,4 % d'inflation à douze mois, un niveau élevé mais en recul pour le troisième mois.\n\nLa Fed se retrouve face à un dilemme : l'inflation plaide pour des taux plus hauts, alors que la confiance se dégrade.\n\nPour votre PEA : la consommation américaine soutient une grande partie des bénéfices du MSCI World. Un seul mois ne fait pas une tendance, mais les ventes de fin d'année seront à surveiller en janvier.",
+      "en": "Published on Tuesday, the index lost 10.2 points. The view of current conditions fell 11.4 points to 119.9, and expectations 9.2 points to 73.8. The share of households who find jobs plentiful went from 30.1% to 26.3%, and those considering a holiday within six months from 45% to 40.3%.\n\nThe Conference Board's economist adds nuance: November's figure was probably inflated by post-election optimism. Cheaper petrol softened the blow. Households still expect 5.4% inflation over twelve months, which is high but down for a third month.\n\nThe Fed faces a dilemma: inflation argues for higher rates while confidence is deteriorating.\n\nFor your PEA: US consumption supports a large share of MSCI World earnings. One month does not make a trend, but holiday sales will be worth watching in January."
+     },
+     "src": [
+      {
+       "n": "Conference Board",
+       "u": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
       },
       {
-       "n": "Kyiv Independent",
-       "u": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+       "n": "AP / News-Gazette",
+       "u": "https://www.news-gazette.com/news/nation-world/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_d87be891-cf42-59be-bc4c-f51320b87528.html"
       }
      ]
     }
@@ -295,50 +338,33 @@
    "items": [
     {
      "h": {
-      "fr": "Le Brent remonte au-dessus de 87 $",
-      "en": "Brent back above $87"
+      "fr": "Le pétrole reprend environ 10 $ depuis son creux",
+      "en": "Oil regains about $10 from its low"
      },
      "s": {
-      "fr": "17 décembre : Brent à 87,54 $ (+1,6 %), WTI à 79,81 $, après de nouvelles attaques de pétroliers près d'Ormuz.",
-      "en": "Dec 17: Brent at $87.54 (+1.6%), WTI at $79.81, after new tanker attacks near Hormuz."
+      "fr": "Le Brent atteignait 92,95 $ mardi vers 16 h (+2,6 %). L'or recule, à environ 3 568 $ l'once au plus bas du jour.",
+      "en": "Brent reached $92.95 around 4pm Paris time on Tuesday (+2.6%). Gold is falling, to a day's low of about $3,568 an ounce."
      },
      "d": {
-      "fr": "Le 11 décembre, le pétrole avait chuté de plus de 5 % sur des espoirs d'apaisement. Le marché hésite entre le risque géopolitique et un excédent d'offre attendu en 2027 : l'EIA prévoit un Brent moyen de 85 $ l'an prochain. L'AIE voit la demande rebondir de 2,2 millions de barils par jour en 2027, portée par la pétrochimie. En Europe, la réforme du marché carbone est bloquée, ce qui laisse les industriels lourds dans l'incertitude sur le coût du CO₂.",
-      "en": "On Dec 11 oil had dropped over 5% on hopes of de-escalation. The market is torn between geopolitical risk and a supply surplus expected in 2027: the EIA sees Brent averaging $85 next year. The IEA sees demand rebounding by 2.2 million barrels a day in 2027, driven by petrochemicals. In Europe, carbon-market reform is stuck, leaving heavy industry uncertain about CO₂ costs."
+      "fr": "La semaine dernière, le Brent touchait son plus bas niveau en quatre mois. Les attaques de navires et les menaces contre le Koweït et le port saoudien de Jazan ont ramené la prime de risque. La réserve stratégique américaine est tombée à 259,4 millions de barils, son plus bas niveau depuis le début des relevés en 1982.\n\nD'autres éléments freinent la hausse. Les exportations saoudiennes ont atteint 6,27 millions de barils par jour en octobre, au plus haut depuis février, et l'Agence internationale de l'énergie attend un excédent mondial en 2027. Barclays maintient une prévision de 88 $ en moyenne pour l'an prochain, avec un risque plutôt orienté à la hausse.\n\nLe gaz européen remontait mardi autour de 70 € le mégawattheure en séance. L'or souffre de la hausse des taux : il a perdu environ 1 % lundi, et le métal se dirige vers sa pire année depuis 2013 selon USAGOLD. Le cuivre se négociait près de 11 844 $ la tonne à Londres.\n\nPour vous : l'Insee retient par convention un baril à 90 $. C'est une référence simple pour tester les hypothèses d'énergie de vos clients.",
+      "en": "Last week, Brent hit its lowest level in four months. Ship attacks and threats against Kuwait and the Saudi port of Jazan brought back the risk premium. The US strategic reserve has fallen to 259.4 million barrels, its lowest since records began in 1982.\n\nOther factors are limiting the rise. Saudi exports reached 6.27 million barrels a day in October, the highest since February, and the International Energy Agency expects a global surplus in 2027. Barclays keeps its forecast of $88 for next year, with risks tilted upwards.\n\nEuropean gas climbed back to around €70 per megawatt-hour during Tuesday's session. Gold is suffering from higher yields: it lost about 1% on Monday, and is heading for its worst year since 2013 according to USAGOLD. Copper traded near $11,844 a tonne in London.\n\nFor you: Insee uses a conventional assumption of $90 a barrel. It is a simple reference for testing clients' energy assumptions."
      },
      "src": [
       {
-       "n": "Connaissance des énergies / AFP",
-       "u": "https://www.connaissancedesenergies.org/afp/le-petrole-remonte-avec-de-nombreuses-attaques-au-moyen-orient-261217"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "immo",
-   "t": {
-    "fr": "Immobilier",
-    "en": "Real estate"
-   },
-   "items": [
-    {
-     "h": {
-      "fr": "Crédit immobilier : nouvelle hausse en décembre",
-      "en": "Mortgages: another rise in December"
-     },
-     "s": {
-      "fr": "Taux moyens : 3,59 % sur 15 ans, 3,80 % sur 20 ans, 3,91 % sur 25 ans. La hausse est lente mais continue depuis janvier.",
-      "en": "Average rates: 3.59% over 15 years, 3.80% over 20, 3.91% over 25. A slow but steady rise since January."
-     },
-     "d": {
-      "fr": "L'OAT 10 ans, qui avait dépassé 5 % en octobre, oscille entre 4,70 % et 4,90 %. Avec la hausse de la BCE et l'incertitude politique avant la présidentielle, Pretto n'attend pas de détente début 2027. Les taux réellement signés restent plus bas que les moyennes (environ 3,2 à 3,4 % selon la durée).",
-      "en": "The French 10-year yield, above 5% in October, swings between 4.70% and 4.90%. With the ECB hike and political uncertainty before the presidential election, Pretto expects no relief in early 2027. Rates actually signed stay below the averages (about 3.2–3.4% depending on term)."
-     },
-     "src": [
+       "n": "AP / News-Gazette",
+       "u": "https://www.news-gazette.com/news/nation-world/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/article_d87be891-cf42-59be-bc4c-f51320b87528.html"
+      },
       {
-       "n": "Pretto",
-       "u": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
+       "n": "Aktiencheck",
+       "u": "https://aktiencheck.de/en/artikel/oelpreis-brent-90-dollar-saudi-exporte-us-reserve-rekordtief-22-12-2026"
+      },
+      {
+       "n": "StockNow",
+       "u": "https://stocknow.ai/en/breaking-news/tojfr3joc9afpuvjlu57a1c6/european-market-wrap-22nd-december-2026"
+      },
+      {
+       "n": "Eurasia Business News",
+       "u": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
       }
      ]
     }
@@ -353,50 +379,49 @@
    "items": [
     {
      "h": {
-      "fr": "IASB de décembre : provisions, coût amorti, flux de trésorerie",
-      "en": "December IASB: provisions, amortised cost, cash flows"
+      "fr": "IFRS 18 : ce que disent les décisions de l'IFRIC de décembre",
+      "en": "IFRS 18: what IFRIC's December decisions say"
      },
      "s": {
-      "fr": "Amendements IAS 37 finalisés sans nouvelle consultation (application 2029), clarifications IFRS 9 sur les modifications de flux, huit décisions IFRIC surtout sur IFRS 18.",
-      "en": "IAS 37 amendments finalised without re-exposure (effective 2029), IFRS 9 clarifications on cash-flow modifications, eight IFRIC decisions mostly on IFRS 18."
+      "fr": "Rien de neuf ces dernières 24 heures. L'occasion de détailler les huit décisions publiées en décembre, dont sept portent sur IFRS 18, applicable en 2027.",
+      "en": "Nothing new in the last 24 hours. A chance to detail the eight decisions published in December, seven of them on IFRS 18, which applies in 2027."
      },
      "d": {
-      "fr": "Provisions (IAS 37) : application aux exercices ouverts à compter du 1er janvier 2029, application anticipée permise, publication prévue au T2 2027.\nCoût amorti (IFRS 9) : quand les flux changent, on ajuste d'abord la valeur brute comptable, puis on mesure les pertes de crédit attendues. Nouvelle information en IFRS 7 sur l'effet des modifications sans décomptabilisation.\nTableau des flux (IAS 7) : suppression proposée de certaines options de classement des impôts, ajout de sous-totaux en IFRS 18.\nInstruments avec caractéristiques de capitaux propres : informations IFRS 7 maintenues sur les passifs indexés sur la performance.\nIFRIC : huit décisions d'agenda, publiées en décembre, notamment sur les sous-totaux et les indicateurs de performance définis par la direction (IFRS 18).\n\nÀ retenir : IFRS 18 entre en vigueur en 2027, ces décisions IFRIC sont à lire avant la clôture.",
-      "en": "Provisions (IAS 37): effective for periods beginning on or after 1 January 2029, early application permitted, publication expected Q2 2027.\nAmortised cost (IFRS 9): when cash flows change, first adjust the gross carrying amount, then measure expected credit losses. New IFRS 7 disclosure on modifications without derecognition.\nCash flows (IAS 7): proposed removal of some tax classification options, subtotals added to IFRS 18.\nFinancial instruments with characteristics of equity: IFRS 7 disclosures kept on performance-linked liabilities.\nIFRIC: eight agenda decisions, published in December, notably on subtotals and management-defined performance measures (IFRS 18).\n\nKey point: IFRS 18 takes effect in 2027, read these IFRIC decisions before year-end."
+      "fr": "Aucune des huit questions ne donnera lieu à un projet de norme. Les points à retenir :\n• Un indicateur de performance peut inclure des produits et charges hypothétiques, et rester un sous-total qui représente fidèlement la vision de la direction.\n• Le libellé d'un indicateur n'a pas à citer chaque élément exclu, si le libellé et les notes respectent la norme.\n• Une présentation confidentielle à quelques actionnaires identifiables n'est pas une communication publique.\n• Pour les entités dont l'activité principale est d'investir dans certains actifs financiers, les produits de toute la trésorerie vont en exploitation.\n• Sur certains passifs de financement, le comité a constaté deux lectures raisonnables du paragraphe 66.\n• La norme précise déjà quand mélanger présentation par nature et par fonction.\n\nLa dernière décision concerne IFRS 10 : être seul investisseur d'un fonds ne signifie pas automatiquement que l'on a délégué son pouvoir au gérant. Deux autres décisions, provisoires, sont ouvertes aux commentaires jusqu'au 2 février 2027.\n\nPour vous : recensez dès maintenant les indicateurs que vos clients publient hors comptes, car ils devront être expliqués et rapprochés en annexe.",
+      "en": "None of the eight questions will lead to a standard-setting project. Key points:\n• A performance measure can include hypothetical income and expenses, and still be a subtotal that faithfully represents management's view.\n• A measure's label need not list every excluded item, if the label and notes comply with the standard.\n• A confidential presentation to a few identifiable shareholders is not a public communication.\n• For entities whose main business is investing in certain financial assets, income from all cash goes in operating.\n• On some financing liabilities, the committee found two reasonable readings of paragraph 66.\n• The standard already specifies when to mix presentation by nature and by function.\n\nThe last decision concerns IFRS 10: being a fund's only investor does not automatically mean having delegated power to the manager. Two other, tentative decisions are open for comment until February 2, 2027.\n\nFor you: list now the measures your clients publish outside the accounts, since they will need to be explained and reconciled in the notes."
      },
      "src": [
       {
-       "n": "IFRS Foundation",
-       "u": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+       "n": "IFRIC Update, nov. 2026",
+       "u": "https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-november-2026/"
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "secteurs",
-   "t": {
-    "fr": "Secteurs porteurs et en difficulté",
-    "en": "Sectors: strong and struggling"
-   },
-   "items": [
+    },
     {
      "h": {
-      "fr": "Synthèse de la semaine",
-      "en": "This week's summary"
+      "fr": "Clôture 2026 : les priorités de l'AMF en rappel",
+      "en": "2026 year-end: a reminder of the AMF's priorities"
      },
      "s": {
-      "fr": "Porteurs : cybersécurité, énergie, voyages. En difficulté : immobilier résidentiel, renouvelables en France, consommation en Chine, puces mémoire.",
-      "en": "Strong: cybersecurity, energy, travel. Struggling: residential property, French renewables, China consumption, memory chips."
+      "fr": "Les recommandations de l'AMF datent du 13 octobre. Elles visent les nouvelles normes, les risques géopolitiques et les restructurations, y compris de dette.",
+      "en": "The AMF's recommendations date from October 13. They cover new standards, geopolitical risks and restructurings, including debt."
      },
      "d": {
-      "fr": "Porteurs\n• Cybersécurité : CrowdStrike et Fortinet +6 % vendredi, sur fond de sinistres cyber en forte hausse aux États-Unis.\n• Énergie : meilleur secteur du S&P 500 vendredi (+2,2 %), soutenu par la prime de risque à Ormuz.\n• Croisières et voyages : Carnival +7 % sur des réservations record.\n\nEn difficulté\n• Immobilier et construction : taux de crédit proches de 4 % et OAT élevée.\n• Renouvelables en France : résiliation progressive des contrats de soutien dans le budget 2027.\n• Consommation en Chine : Nike -7 % après des ventes chinoises en baisse de 32 %.\n• Puces mémoire : Micron -6 %, crainte d'un pic de cycle.\n\nCette rubrique est une synthèse rédigée à partir des articles du jour, pas une recommandation d'investissement.",
-      "en": "Strong\n• Cybersecurity: CrowdStrike and Fortinet +6% Friday, as US cyber claims surge.\n• Energy: best S&P 500 sector on Friday (+2.2%), supported by the Hormuz risk premium.\n• Cruises and travel: Carnival +7% on record bookings.\n\nStruggling\n• Property and construction: mortgage rates near 4% and high French yields.\n• French renewables: support contracts phased out in the 2027 budget.\n• China consumption: Nike -7% after China sales fell 32%.\n• Memory chips: Micron -6%, fears of a cycle peak.\n\nThis section is a summary written from the day's articles, not investment advice."
+      "fr": "À quelques jours de la clôture, voici les points relevés par les analyses publiées depuis :\n• IFRS 18 : donner une information étoffée sur l'impact attendu et préparer son chiffrage.\n• IFRS 9 et IFRS 7 : appliquer les amendements en vigueur depuis le 1er janvier 2026, notamment sur les instruments à clauses contingentes.\n• Taxe carbone aux frontières : provisionner dès 2026 les certificats dus sur les importations concernées.\n• Liquidité : distinguer les financements confirmés des autres, et décrire les covenants et leurs tests.\n• Restructurations : détailler la nature et le montant des coûts, ainsi que les jugements sur les modifications de dettes.\n• Format ESEF : vérifier les balises du tableau de variation des capitaux propres.\n\nL'actualité donne un exemple concret de dépréciation : Kering a passé une charge de 1,2 Md€ sur sa participation de 30 % dans Valentino, sans sortie de trésorerie.\n\nPour vous : avec des taux longs plus élevés et une croissance faible, les analyses de sensibilité des tests de dépréciation seront particulièrement regardées. Le texte de l'AMF fait foi, les points ci-dessus viennent d'une synthèse de cabinet.",
+      "en": "A few days before year-end, here are the points highlighted in analyses published since:\n• IFRS 18: give detailed information on the expected impact and prepare its quantification.\n• IFRS 9 and IFRS 7: apply the amendments effective since January 1, 2026, notably on instruments with contingent features.\n• Carbon border tax: accrue in 2026 the certificates due on relevant imports.\n• Liquidity: separate committed funding from the rest, and describe covenants and their tests.\n• Restructurings: detail the nature and amount of costs, and the judgements on debt modifications.\n• ESEF format: check the tags in the statement of changes in equity.\n\nThe news offers a concrete impairment example: Kering booked a €1.2bn charge on its 30% stake in Valentino, with no cash outflow.\n\nFor you: with higher long-term rates and weak growth, sensitivity analyses in impairment tests will get particular attention. The AMF text is authoritative; the points above come from an advisory firm's summary."
      },
      "src": [
       {
        "n": "Option Finance",
-       "u": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-18-wall-street-renoue-avec-loptimisme-avant-les-fetes.html"
+       "u": "https://www.optionfinance.fr/entreprise-expertise/recommandations-de-lamf-relatives-a-larrete-des-comptes-2026-en-ifrs.html"
+      },
+      {
+       "n": "Alarys",
+       "u": "https://alarys.fr/cloture-ifrs-2026-les-recommandations-de-lamf"
+      },
+      {
+       "n": "MoneyVox",
+       "u": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026"
       }
      ]
     }
