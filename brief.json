@@ -105,6 +105,11 @@
    "fr": "IFRS 18 : l'IFRIC a publié en décembre des décisions utiles à lire avant le passage à la norme en 2027.",
    "en": "IFRS 18: IFRIC published decisions in December that are worth reading before the 2027 switch.",
    "s": "compta"
+  },
+  {
+   "fr": "France : le budget 2027 est contesté devant le Conseil constitutionnel, et l'Insee prévoit 0,1 % de croissance par trimestre début 2027.",
+   "en": "France: the 2027 budget is challenged at the Constitutional Council, and Insee expects 0.1% quarterly growth in early 2027.",
+   "s": "france"
   }
  ],
  "sections": [
@@ -242,6 +247,55 @@
       {
        "n": "ABC News",
        "u": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "france",
+   "t": {
+    "fr": "France",
+    "en": "France"
+   },
+   "items": [
+    {
+     "h": {
+      "fr": "Budget 2027 : le Conseil constitutionnel va trancher",
+      "en": "2027 budget: the Constitutional Council will rule"
+     },
+     "s": {
+      "fr": "La majorité sénatoriale de droite et du centre conteste plusieurs mesures du budget 2027 devant le Conseil constitutionnel, une première pour une loi de finances depuis décembre 2023.",
+      "en": "The Senate's centre-right majority is challenging several 2027 budget measures before the Constitutional Council, a first for a finance law since December 2023."
+     },
+     "d": {
+      "fr": "Les mesures visées citées par Public Sénat (17 décembre) : le plafonnement de l'exonération des indemnités de rupture du contrat de travail, la réforme des locations meublées (LMNP) et la résiliation anticipée de certains contrats de soutien au photovoltaïque signés entre 2006 et 2010. Les sénateurs visent aussi des « cavaliers », des articles sans lien suffisant avec le budget. Les socialistes envisageaient leur propre saisine, et une sénatrice écologiste veut voir censurer le délai de carence d'un an pour les prestations familiales des étrangers, dans le budget de la Sécurité sociale. La date limite de saisine était le 21 décembre ; le Conseil statue en principe sous un mois.\n\nPour vous : tant que la décision n'est pas rendue, les mesures fiscales contestées (indemnités de rupture, LMNP) restent incertaines pour les clôtures et les provisions de fin d'année.",
+      "en": "Measures targeted, per Public Sénat (Dec 17): the cap on the tax exemption for severance pay, the furnished-rental (LMNP) reform and early termination of some solar support contracts signed in 2006–2010. Senators also target riders, articles not sufficiently linked to the budget. The Socialists were weighing their own challenge, and a Green senator wants the one-year waiting period for foreigners' family benefits, in the social security budget, struck down. The filing deadline was Dec 21; the Council normally rules within a month.\n\nFor you: until the ruling, the contested tax measures (severance pay, LMNP) remain uncertain for year-end closings and provisions."
+     },
+     "src": [
+      {
+       "n": "Public Sénat",
+       "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-les-mesures-que-les-senateurs-sappretent-a-contester-devant-le-conseil-constitutionnel"
+      }
+     ]
+    },
+    {
+     "h": {
+      "fr": "L'Insee prévoit une « morosité persistante » début 2027",
+      "en": "Insee sees \"persistent gloom\" in early 2027"
+     },
+     "s": {
+      "fr": "Croissance 2026 ramenée à 0,2 %, puis 0,1 % par trimestre au premier semestre 2027. Chômage attendu à 8,5 % en juin 2027.",
+      "en": "2026 growth cut to 0.2%, then 0.1% a quarter in H1 2027. Unemployment seen at 8.5% in June 2027."
+     },
+     "d": {
+      "fr": "Dans sa note de conjoncture du 16 décembre, l'Insee abaisse sa prévision de croissance 2026 à 0,2 % (contre 0,4 % en septembre). Après un recul de 0,2 % au troisième trimestre, le PIB rebondirait de 0,3 % au quatrième, puis ne progresserait que de 0,1 % aux premier et deuxième trimestres 2027. L'inflation, qui a culminé à 3,4 % en octobre, resterait autour de 3 % jusqu'en février avant de revenir à 2,5 % en juin. Près de 120 000 emplois salariés privés seraient détruits sur un an à fin juin 2027.\n\nPour vous : une croissance quasi nulle et un chômage en hausse sont des indices à intégrer dans les hypothèses de plans d'affaires et les tests de dépréciation des clients français.",
+      "en": "In its Dec 16 economic outlook, Insee cut its 2026 growth forecast to 0.2% (from 0.4% in September). After a 0.2% fall in Q3, GDP would rebound 0.3% in Q4, then grow only 0.1% in Q1 and Q2 2027. Inflation, which peaked at 3.4% in October, would stay around 3% until February before easing to 2.5% in June. Nearly 120,000 private-sector jobs would be lost over the year to end-June 2027.\n\nFor you: near-zero growth and rising unemployment should feed into business-plan assumptions and impairment tests for French clients."
+     },
+     "src": [
+      {
+       "n": "MoneyVox",
+       "u": "https://www.moneyvox.fr/votre-argent/actualites/111755/insee-prevoit-une-morosite-persistante-de-economie-francaise-debut-2027"
       }
      ]
     }
