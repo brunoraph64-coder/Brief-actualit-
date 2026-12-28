@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "updated": "27/12/2026 06:40",
+ "date": "2026-12-28",
+ "updated": "28/12/2026 06:41",
  "figures": [
   {
    "k": {
@@ -21,8 +21,8 @@
    },
    "v": "2,75 %",
    "d": {
-    "fr": "+0,25 pt le 23 déc.",
-    "en": "+25 bp on Dec 23"
+    "fr": "+0,25 pt le 17 déc.",
+    "en": "+25 bp on Dec 17"
    },
    "up": true
   },
@@ -31,12 +31,12 @@
     "fr": "Brent",
     "en": "Brent"
    },
-   "v": "90,80 $",
+   "v": "90,64 $",
    "d": {
-    "fr": "+0,2 % le 24 déc.",
-    "en": "+0.2% on Dec 24"
+    "fr": "-0,2 % ce matin",
+    "en": "-0.2% this morning"
    },
-   "up": true
+   "up": false
   },
   {
    "k": {
@@ -55,12 +55,12 @@
     "fr": "OAT 10 ans",
     "en": "French 10Y"
    },
-   "v": "4,66 %",
+   "v": "4,70 %",
    "d": {
-    "fr": "+0,05 pt le 23 déc.",
-    "en": "+5 bp on Dec 23"
+    "fr": "stable le 27 déc.",
+    "en": "flat on Dec 27"
    },
-   "up": true
+   "up": null
   },
   {
    "k": {
@@ -77,48 +77,53 @@
  ],
  "essentials": [
   {
-   "fr": "Liban : le chef militaire du Hezbollah a été tué par une frappe israélienne près de Beyrouth. C'est la première dans ce secteur depuis juin.",
-   "en": "Lebanon: Hezbollah's military chief was killed by an Israeli strike near Beirut. It is the first in that area since June.",
+   "fr": "Puces : Donald Trump ne signera pas la loi contre la Chine, mais elle s'appliquera sans sa signature. Pékin menace de riposter.",
+   "en": "Chips: Donald Trump will not sign the law on China, but it will take effect without his signature. Beijing threatens to retaliate.",
+   "s": "marches"
+  },
+  {
+   "fr": "Iran : Washington a proposé des discussions directes, sans réponse pour l'instant. Donald Trump décidera de la suite début 2027.",
+   "en": "Iran: Washington has offered direct talks, with no reply so far. Donald Trump will decide what comes next in early 2027.",
    "s": "geo"
   },
   {
-   "fr": "Ukraine : Volodymyr Zelensky craint une frappe massive avant la trêve du 30 décembre. À Kiev, 3 000 immeubles étaient sans chauffage.",
-   "en": "Ukraine: Volodymyr Zelensky fears a massive strike before the December 30 truce. In Kyiv, 3,000 buildings were without heating.",
+   "fr": "Bourses : Séoul perd 1,6 % et Hong Kong 1 % ce matin. Les contrats sur le S&P 500 reculent de 0,3 %.",
+   "en": "Stock markets: Seoul loses 1.6% and Hong Kong 1% this morning. S&P 500 futures are down 0.3%.",
+   "s": "marches"
+  },
+  {
+   "fr": "Ukraine : au moins douze morts dans les attaques russes. Kiev dit avoir frappé la Russie avec ses propres missiles balistiques.",
+   "en": "Ukraine: at least twelve dead in Russian attacks. Kyiv says it struck Russia with its own ballistic missiles.",
    "s": "sanctions"
   },
   {
-   "fr": "Gaz russe : l'Europe interdit le GNL sous contrat long au 1er janvier. La Russie fournissait 17 % des importations françaises en 2025.",
-   "en": "Russian gas: Europe bans LNG under long-term contracts from January 1. Russia supplied 17% of French imports in 2025.",
-   "s": "sanctions"
+   "fr": "Liban : Israël a frappé la Bekaa dimanche. Il dément être à l'origine des explosions de cette nuit à Beyrouth.",
+   "en": "Lebanon: Israel struck the Bekaa on Sunday. It denies causing last night's blasts in Beirut.",
+   "s": "geo"
   },
   {
-   "fr": "Crédit immobilier : le taux maximum légal sur 20 ans et plus passe de 5,40 % à 5,53 % au 1er janvier.",
-   "en": "Mortgages: France's legal maximum rate for 20 years and more goes from 5.40% to 5.53% on January 1.",
-   "s": "immo"
-  },
-  {
-   "fr": "Chine : les profits industriels ne progressent plus que de 4,9 % en novembre, après 20,1 % en octobre.",
-   "en": "China: industrial profits rose only 4.9% in November, after 20.1% in October.",
-   "s": "eco"
-  },
-  {
-   "fr": "Fed : le compte rendu de décembre sort mercredi à 20 h. Les marchés attendent une hausse dès janvier.",
-   "en": "Fed: the December minutes come out on Wednesday at 8 pm Paris time. Markets expect a hike as early as January.",
+   "fr": "Fed : les marchés voient 85 % de chances d'une hausse en janvier. Le compte rendu de décembre sort mercredi à 20 h.",
+   "en": "Fed: markets see an 85% chance of a January hike. The December minutes come out on Wednesday at 8 pm Paris time.",
    "s": "taux"
   },
   {
-   "fr": "Budget 2027 : aucune décision du Conseil constitutionnel trouvée ce matin, à quatre jours de la fin de l'année.",
-   "en": "2027 budget: no Constitutional Council ruling found this morning, four days from year-end.",
+   "fr": "Budget 2027 : le Conseil constitutionnel n'a toujours pas rendu sa décision, à trois jours de la fin de l'année.",
+   "en": "2027 budget: the Constitutional Council has still not ruled, three days from year-end.",
    "s": "france"
   },
   {
-   "fr": "Cuba : Donald Trump veut décider dans les prochaines semaines d'une éventuelle action militaire.",
-   "en": "Cuba: Donald Trump wants to decide in the coming weeks on possible military action.",
-   "s": "geo"
+   "fr": "PEA : les ETF monde restent autorisés en 2027. Le gouvernement a renoncé à exclure les fonds synthétiques.",
+   "en": "PEA: world ETFs remain allowed in 2027. The government dropped its plan to exclude synthetic funds.",
+   "s": "marches"
   },
   {
-   "fr": "IFRS 18 s'applique dès vendredi. La réforme des provisions (IAS 37) est prévue pour 2029.",
-   "en": "IFRS 18 applies from Friday. The provisions reform (IAS 37) is planned for 2029.",
+   "fr": "Logement : environ 300 000 passoires thermiques changent de classe vendredi, grâce au nouveau calcul du DPE.",
+   "en": "Housing: about 300,000 poorly rated French homes move up a class on Friday, thanks to a new energy rating formula.",
+   "s": "immo"
+  },
+  {
+   "fr": "Clôture 2026 : l'AMF demande de provisionner la taxe carbone aux frontières sur les importations de l'année.",
+   "en": "2026 closing: the AMF wants a provision for the carbon border tax on this year's imports.",
    "s": "compta"
   }
  ],
@@ -132,61 +137,65 @@
    "items": [
     {
      "h": {
-      "fr": "Fed : le compte rendu de mercredi dira si une hausse en janvier se prépare",
-      "en": "Fed: Wednesday's minutes will show whether a January hike is coming"
+      "fr": "Fed : une hausse en janvier est jugée probable à 85 %",
+      "en": "Fed: a January hike is seen as 85% likely"
      },
      "s": {
-      "fr": "La Fed publie mercredi 30 décembre à 20 h, heure de Paris, le compte rendu de sa réunion des 8 et 9 décembre. Les marchés attendent au moins deux hausses de taux en 2027, dont une dès janvier.",
-      "en": "On Wednesday December 30 at 8 pm Paris time, the Fed publishes the minutes of its December 8-9 meeting. Markets expect at least two rate hikes in 2027, including one in January."
+      "fr": "Les marchés parient sur un quart de point de plus le mois prochain. Le compte rendu de la réunion de décembre, mercredi à 20 h, sera le grand rendez-vous de la semaine.",
+      "en": "Markets are betting on another quarter point next month. The minutes of the December meeting, on Wednesday at 8 pm Paris time, are the main event of the week."
      },
      "d": {
-      "fr": "C'est le principal rendez-vous d'une semaine raccourcie par le Nouvel An.\n\nLe 9 décembre, la Fed a relevé son taux à 4-4,25 % par 12 voix contre 0. Ses prévisions sont plus fermes qu'en septembre :\n• Taux fin 2027 : 4,6 % en médiane, contre 4,1 % auparavant. Cela correspond à deux hausses d'un quart de point.\n• 17 responsables sur 18 prévoient au moins deux hausses, et huit en voient trois.\n• Inflation hors énergie et alimentation : 2,7 % en 2027, contre 2,5 % prévu en septembre.\n• Croissance : 2,5 % en 2027.\n\nLe président de la Fed, Kevin Warsh, a dit que « d'autres mesures étaient nécessaires » contre l'inflation, mais il a refusé de se prononcer sur janvier. Le compte rendu montrera si le comité est aussi uni que le vote le laisse croire.\n\nAllianz Research attend une Fed à 4,75 % fin 2027, puis une baisse à 3,75 % en 2028.\n\nPour vous : un ton plus dur ferait monter les taux longs et pèserait sur les actions chères, surtout la technologie, très présente dans le MSCI World. Côté audit, le taux du 31 décembre servira à actualiser les engagements en dollars. Gardez la date et la source du taux retenu.",
-      "en": "This is the main event of a week shortened by New Year.\n\nOn December 9, the Fed raised its rate to 4-4.25% by 12 votes to 0. Its projections are firmer than in September:\n• Rate at the end of 2027: 4.6% median, up from 4.1%. That means two quarter-point hikes.\n• 17 of 18 officials expect at least two hikes, and eight see three.\n• Core inflation: 2.7% in 2027, against 2.5% projected in September.\n• Growth: 2.5% in 2027.\n\nFed Chair Kevin Warsh said \"further action was needed\" against inflation, but declined to comment on January. The minutes will show whether the committee is as united as the vote suggests.\n\nAllianz Research expects the Fed at 4.75% at the end of 2027, then a cut to 3.75% in 2028.\n\nFor you: a tougher tone would push up long-term rates and weigh on expensive shares, especially technology, which is a large part of the MSCI World. On the audit side, the December 31 rate will be used to discount dollar obligations. Keep the date and source of the rate used."
+      "fr": "La probabilité de 85 % est celle affichée ce matin par le site Trading Economics. Pour toute l'année 2027, les marchés attendent au moins deux hausses.\n\nLa raison tient en un chiffre : l'inflation hors énergie et alimentation était de 3,4 % sur un an en novembre, pour un objectif de 2 %. Les tensions au Moyen-Orient ajoutent un risque, car une énergie plus chère finit par toucher les autres prix.\n\nLes autres rendez-vous américains de la semaine :\n• Mardi à 16 h : confiance des consommateurs en décembre.\n• Mercredi à 20 h : compte rendu de la Fed.\n• Jeudi à 14 h 30 : inscriptions hebdomadaires au chômage. Le consensus est de 185 000, après 181 000.\n\nEn France, le taux à 10 ans est affiché à 4,70 %. Le 23 décembre, il était autour de 4,65 %, son plus haut depuis trois semaines. Les marchés donnaient alors environ 60 % de chances à une nouvelle hausse de la BCE en mars.\n\nPour vous : les taux du 31 décembre serviront à actualiser les engagements de retraite et à tester la valeur des écarts d'acquisition. Avec des taux en hausse, la valeur des engagements baisse, mais celle des actifs testés baisse aussi. Vérifiez que le client a mis à jour les deux, et pas seulement celui qui l'arrange.",
+      "en": "The 85% probability is the one shown this morning by the Trading Economics website. For 2027 as a whole, markets expect at least two hikes.\n\nOne figure explains it: inflation excluding energy and food was 3.4% year on year in November, against a 2% target. Tensions in the Middle East add a risk, because dearer energy eventually affects other prices.\n\nOther US events this week, Paris time:\n• Tuesday at 4 pm: December consumer confidence.\n• Wednesday at 8 pm: Fed minutes.\n• Thursday at 2:30 pm: weekly jobless claims. The consensus is 185,000, after 181,000.\n\nIn France, the 10-year yield is shown at 4.70%. On December 23 it was around 4.65%, its highest in three weeks. Markets then saw about a 60% chance of another ECB hike in March.\n\nFor you: December 31 rates will be used to discount pension obligations and to test goodwill. When rates rise, obligations fall in value, but so do the assets being tested. Check that the client updated both, and not only the one that suits them."
      },
      "src": [
       {
-       "n": "Reuters via Regional Media News",
-       "u": "https://www.regionalmedianews.com/news/national/business/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/"
-      },
-      {
-       "n": "Chase, réunion du 9 décembre",
-       "u": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+       "n": "Trading Economics, or et Fed",
+       "u": "https://tradingeconomics.com/commodity/gold"
       },
       {
        "n": "The Daily Letter",
        "u": "https://dailyletter.us/story/fed-minutes-land-december-30-markets-price-least-two-more-rate-hikes-2027"
       },
       {
-       "n": "Allianz Research, 16 décembre",
-       "u": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+       "n": "ABC Bourse, agenda",
+       "u": "https://www.abcbourse.com/marches/stats_eco"
+      },
+      {
+       "n": "Trading Economics, OAT",
+       "u": "https://tradingeconomics.com/france/government-bond-yield"
       }
      ]
     },
     {
      "h": {
-      "fr": "BCE : Christine Lagarde part en février, les taux pourraient monter encore une fois",
-      "en": "ECB: Christine Lagarde leaves in February, rates could rise once more"
+      "fr": "Japon : la banque centrale débat de la suite après sa hausse à 1,5 %",
+      "en": "Japan: the central bank debates what comes next after its hike to 1.5%"
      },
      "s": {
-      "fr": "L'Espagnol Pablo Hernández de Cos prendra la tête de la BCE le 8 février 2027. Allianz prévoit une dernière hausse, à 3 %, en mars.",
-      "en": "Spain's Pablo Hernández de Cos will take over the ECB on February 8, 2027. Allianz expects one last hike, to 3%, in March."
+      "fr": "Le résumé de la réunion de décembre, publié cette nuit, montre un comité divisé. La faiblesse du yen a pesé en faveur de la hausse.",
+      "en": "The summary of the December meeting, released overnight, shows a divided board. The weak yen strengthened the case for a hike."
      },
      "d": {
-      "fr": "Il n'y a pas de nouvelle décision ce week-end. Voici ce qu'il faut retenir pour le début de 2027.\n\nLes dirigeants européens ont confirmé cette nomination à la mi-décembre. Pablo Hernández de Cos a dirigé la Banque d'Espagne de 2018 à 2024, puis la Banque des règlements internationaux depuis juillet 2025. Son mandat dure huit ans et n'est pas renouvelable. Christine Lagarde part environ neuf mois avant la fin du sien. La Française Laurence Boone entre aussi au directoire.\n\nLe taux de dépôt est à 2,75 %. Selon Allianz Research, il monterait à 3 % en mars 2027, puis redescendrait à 2,25 % en 2028. L'inflation de la zone euro serait encore de 3 % en 2027.\n\nPour la France, Allianz voit l'écart de taux avec l'Allemagne se réduire : 1,30 point fin 2026, puis 1 point fin 2027. Avec un taux allemand prévu à 3,50 %, cela donnerait une OAT autour de 4,50 % fin 2027. C'est notre addition, pas un chiffre publié. Le 23 décembre, l'OAT était à 4,66 % et l'écart à 1,42 point.\n\nPour vous : ces prévisions décrivent un pic des taux courts en 2027, pas une baisse rapide. C'est un bon repère pour juger les hypothèses de financement d'un plan d'affaires.",
-      "en": "There is no new decision this weekend. Here is what to remember for early 2027.\n\nEuropean leaders confirmed the appointment in mid-December. Pablo Hernández de Cos ran the Bank of Spain from 2018 to 2024, then the Bank for International Settlements from July 2025. His eight-year term cannot be renewed. Christine Lagarde leaves about nine months before the end of hers. Laurence Boone, from France, also joins the Executive Board.\n\nThe deposit rate is 2.75%. Allianz Research expects it to rise to 3% in March 2027, then fall back to 2.25% in 2028. Euro area inflation would still be 3% in 2027.\n\nFor France, Allianz sees the rate gap with Germany narrowing: 1.30 points at the end of 2026, then 1 point at the end of 2027. With a German rate forecast at 3.50%, that would put the French 10-year yield around 4.50% at the end of 2027. This is our own addition, not a published figure. On December 23, the French yield was 4.66% and the gap 1.42 points.\n\nFor you: these forecasts describe a peak in short-term rates in 2027, not a quick fall. They are a useful benchmark for judging the financing assumptions in a business plan."
+      "fr": "La Banque du Japon a relevé son taux à 1,5 % le 18 décembre, par 7 voix contre 2. C'est le niveau le plus élevé depuis 31 ans, et la troisième hausse en sept mois, après juin et septembre.\n\nCeux qui veulent continuer avancent trois arguments :\n• Les mouvements du yen sont devenus « l'un des facteurs les plus importants » pour les prix au Japon.\n• La demande liée à l'intelligence artificielle pousse les prix à la hausse.\n• Le transport du pétrole du Moyen-Orient coûte plus cher.\n\nLes plus prudents s'inquiètent d'une consommation faible et de marchés instables. Les chiffres de ce matin vont dans leur sens : la production industrielle n'a progressé que de 0,2 % en novembre, contre 1,2 % attendu. Les ventes au détail ont augmenté de 2,2 % sur un an, contre 2,7 % attendu.\n\nLa prochaine réunion a lieu les 21 et 22 janvier. Selon un sondage de Reuters, le taux atteindrait 1,75 % d'ici fin mars. Ce matin, le dollar valait 162,24 yens.\n\nPour vous : le Japon est l'un des grands pays du MSCI World, donc le yen joue sur la valeur de votre ETF en euros. Pour un client qui achète ou vend en yens, contrôlez le cours utilisé au 31 décembre et les contrats de couverture.",
+      "en": "The Bank of Japan raised its rate to 1.5% on December 18, by 7 votes to 2. That is the highest level in 31 years, and the third hike in seven months, after June and September.\n\nThose who want to continue make three arguments:\n• Moves in the yen have become \"one of the most important factors\" for Japanese prices.\n• Demand linked to artificial intelligence is pushing prices up.\n• Shipping oil from the Middle East costs more.\n\nThe more cautious worry about weak consumption and unstable markets. This morning's data support them: industrial output rose only 0.2% in November, against 1.2% expected. Retail sales rose 2.2% year on year, against 2.7% expected.\n\nThe next meeting is on January 21-22. According to a Reuters poll, the rate would reach 1.75% by the end of March. This morning, the dollar was worth 162.24 yen.\n\nFor you: Japan is one of the larger countries in the MSCI World, so the yen affects the value of your ETF in euros. For a client buying or selling in yen, check the December 31 rate used and the hedging contracts."
      },
      "src": [
       {
-       "n": "Euronews",
-       "u": "https://www.euronews.com/2026/12/17/eu-leaders-confirm-pablo-hernandez-de-cos-as-next-ecb-president"
+       "n": "Reuters via KELO",
+       "u": "https://kelo.com/2026/12/27/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/"
       },
       {
-       "n": "Allianz Research, 16 décembre",
-       "u": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+       "n": "InvestingLive",
+       "u": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/"
       },
       {
-       "n": "CrossVol Research, OAT et Bund",
-       "u": "https://crossvolresearch.com/notes/the-oat-bund-spread-explained-france/"
+       "n": "Yahoo Finance, Japon",
+       "u": "https://finance.yahoo.com/economy/articles/japan-factory-output-retail-sales-005701687.html"
+      },
+      {
+       "n": "AP via ClickOrlando",
+       "u": "https://www.clickorlando.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
       }
      ]
     }
@@ -201,57 +210,85 @@
    "items": [
     {
      "h": {
-      "fr": "Wall Street : la dernière semaine teste un rebond de 7 %",
-      "en": "Wall Street: the final week tests a 7% rebound"
+      "fr": "Puces : Donald Trump ne signera pas la loi, mais elle s'appliquera quand même",
+      "en": "Chips: Donald Trump will not sign the law, but it will still apply"
      },
      "s": {
-      "fr": "Le S&P 500 a repris environ 7 % en une semaine, grâce à la technologie. Il reste à plus de 5 % sous son record du 6 octobre.",
-      "en": "The S&P 500 has regained about 7% in a week, led by technology. It is still more than 5% below its October 6 record."
+      "fr": "Le président a changé d'avis dimanche et juge le texte « malavisé ». Il n'y met pas son veto, donc la loi entrera en vigueur sans sa signature.",
+      "en": "The president changed his mind on Sunday and calls the bill \"misguided\". He is not vetoing it, so it will become law without his signature."
      },
      "d": {
-      "fr": "Les Bourses rouvrent lundi pour quatre séances à New York. Les chiffres clés sont ceux du 24 décembre : 7 431 points pour le S&P 500 et 8 382 pour le CAC 40.\n\nLe quatrième trimestre a été difficile. Les doutes sur les dépenses liées à l'intelligence artificielle ont fait chuter les valeurs technologiques, avant le rebond récent. Sur l'année, le S&P 500 gagne tout de même environ 8,6 %.\n\nSelon Reuters, les avis sont partagés :\n• Chuck Carlson, de Horizon Investment Services, se demande surtout si la hausse peut durer.\n• Art Hogan, de B. Riley Wealth, pense que les mauvaises nouvelles sont peut-être déjà dans les prix.\n\nTrois sujets peuvent faire bouger les cours : le compte rendu de la Fed mercredi, la signature de la loi sur les puces et le Moyen-Orient. Les volumes sont faibles à cette période, donc les écarts peuvent être plus forts que d'habitude.\n\nPour 2027, Allianz Research prévoit un rendement total de 10 % pour le S&P 500 et de 11 % pour l'Euro Stoxx 50. C'est un scénario, pas une promesse.\n\nPour vous : rien ici ne justifie de changer un plan de versements sur un ETF MSCI World. Si vous versez en décembre, vérifiez le délai d'exécution de votre courtier autour du 1er janvier.",
-      "en": "Stock markets reopen on Monday for four sessions in New York. The key figures are those of December 24: 7,431 points for the S&P 500 and 8,382 for the CAC 40.\n\nThe fourth quarter was difficult. Doubts about spending on artificial intelligence brought technology shares down, before the recent rebound. Over the year, the S&P 500 is still up about 8.6%.\n\nAccording to Reuters, opinions differ:\n• Chuck Carlson, of Horizon Investment Services, mainly wonders whether the rally can last.\n• Art Hogan, of B. Riley Wealth, thinks the bad news may already be priced in.\n\nThree topics could move prices: the Fed minutes on Wednesday, the signing of the chip law and the Middle East. Volumes are low at this time of year, so moves can be larger than usual.\n\nFor 2027, Allianz Research forecasts a total return of 10% for the S&P 500 and 11% for the Euro Stoxx 50. This is a scenario, not a promise.\n\nFor you: nothing here justifies changing a savings plan in an MSCI World ETF. If you invest in December, check your broker's execution times around January 1."
+      "fr": "Jeudi, Donald Trump disait qu'il signerait. Dimanche, il a écrit le contraire : le texte « n'est pas nécessaire » et « fait de sérieux dégâts » dans la relation avec la Chine. Il rend le Congrès responsable des conséquences.\n\nLe résultat est le même. Aux États-Unis, un texte devient une loi si le président ne le signe pas et ne le rejette pas dans les dix jours. La date exacte n'est pas donnée par les sources que nous avons lues.\n\nCe que prévoit la loi :\n• Aucune licence pour vendre à la Chine les puces les plus puissantes, comme la gamme Blackwell de Nvidia.\n• Les puces plus anciennes, comme la H200, restent possibles avec un préavis de 15 jours au Congrès.\n• L'accès des entreprises chinoises à ces puces par le cloud est limité.\n\nLe ministère chinois du Commerce menace de riposter. Le risque principal porte sur les terres rares : la Chine assurait 91 % du raffinage mondial en 2024. Mais la trêve commerciale entre les deux pays vient d'être prolongée jusqu'au 10 juillet 2027, ce qui donne à chacun une raison de rester mesuré.\n\nPour vous : la question « la loi sera-t-elle adoptée ? » est réglée. Pour un client concerné, demandez maintenant la part des ventes liée à la Chine et les stocks de produits qui ne pourront plus y être vendus.",
+      "en": "On Thursday, Donald Trump said he would sign. On Sunday he wrote the opposite: the bill is \"not necessary\" and \"does serious damage\" to the relationship with China. He blames Congress for the consequences.\n\nThe outcome is the same. In the United States, a bill becomes law if the president neither signs nor vetoes it within ten days. The sources we read do not give the exact date.\n\nWhat the law provides:\n• No licences to sell China the most powerful chips, such as Nvidia's Blackwell range.\n• Older chips, such as the H200, remain possible with 15 days' notice to Congress.\n• Chinese companies' access to these chips through the cloud is limited.\n\nChina's Ministry of Commerce is threatening to retaliate. The main risk concerns rare earths: China carried out 91% of the world's refining in 2024. But the trade truce between the two countries has just been extended to July 10, 2027, which gives both sides a reason to stay measured.\n\nFor you: whether the law will pass is no longer in question. For a client affected, now ask what share of sales is linked to China, and what inventory can no longer be sold there."
      },
      "src": [
       {
-       "n": "Reuters via Regional Media News",
-       "u": "https://www.regionalmedianews.com/news/national/business/wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/"
+       "n": "ABC News, 27 décembre",
+       "u": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
       },
       {
-       "n": "The Daily Letter",
-       "u": "https://dailyletter.us/story/fed-minutes-land-december-30-markets-price-least-two-more-rate-hikes-2027"
+       "n": "Yahoo News, règle des dix jours",
+       "u": "https://www.yahoo.com/news/politics/articles/trump-allow-export-control-bill-004244528.html"
       },
       {
-       "n": "Rio Times, clôture du CAC 40",
-       "u": "https://riotimesonline.com/europe-intelligence-brief-saturday-december-26-2026"
-      },
-      {
-       "n": "Allianz Research, 16 décembre",
-       "u": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+       "n": "Investing.com via Yahoo Finance, terres rares",
+       "u": "https://finance.yahoo.com/markets/stocks/articles/chinese-rare-earth-stocks-rally-045449513.html"
       }
      ]
     },
     {
      "h": {
-      "fr": "Puces : la loi américaine attend toujours la signature de Donald Trump",
-      "en": "Chips: the US law is still waiting for Donald Trump's signature"
+      "fr": "Bourses : l'Asie recule ce matin, Paris rouvre après six hausses",
+      "en": "Stock markets: Asia falls this morning, Paris reopens after six gains"
      },
      "s": {
-      "fr": "Aucune signature n'était confirmée samedi matin. Le président a dit jeudi qu'il signerait, et il a jusqu'au 1er janvier environ.",
-      "en": "No signature had been confirmed by Saturday morning. The president said on Thursday he would sign, and he has until about January 1."
+      "fr": "Séoul perd 1,6 % et Hong Kong 1 %, à cause de la loi sur les puces. Les contrats sur le S&P 500 reculent de 0,3 %.",
+      "en": "Seoul loses 1.6% and Hong Kong 1% because of the chip law. S&P 500 futures are down 0.3%."
      },
      "d": {
-      "fr": "Donald Trump reste réservé. Il dit que la loi « peut causer beaucoup de problèmes » et craint une baisse des actions du secteur. Mais il a exclu un veto. Il a aussi rappelé que « beaucoup de détails dépendent du président », ce qui laisse penser qu'il compte garder une marge dans l'application.\n\nLe texte crée deux catégories :\n• Puces interdites : les plus puissantes, comme la gamme Blackwell de Nvidia. Aucune licence ne serait possible pour des entreprises situées en Chine.\n• Puces contrôlées : les plus anciennes, comme la H200. Une licence resterait possible, avec un préavis de 15 jours au Congrès.\n\nLa loi vise aussi la location de puces américaines par des entreprises chinoises à travers le cloud, et impose un suivi des puces d'IA expédiées à l'étranger.\n\nMardi, après le vote de la Chambre, un indice des semi-conducteurs a perdu près de 5 %. Pékin promet des « contre-mesures résolues » et étudierait des limites sur les terres rares. Aucune décision n'est confirmée.\n\nPour vous : pour un client qui vend des composants ou des services de cloud, la question à poser est simple : quelle part du chiffre d'affaires dépend de la Chine ? Si la loi est signée avant le 31 décembre, son effet doit être pris en compte dans les prévisions utilisées pour la clôture.",
-      "en": "Donald Trump still has reservations. He says the law \"can cause lots of problems\" and fears a fall in the sector's shares. But he has ruled out a veto. He also noted that \"a lot of the details are up to the president\", which suggests he wants to keep some room in how it is applied.\n\nThe text creates two categories:\n• Restricted chips: the most powerful, such as Nvidia's Blackwell range. No licence would be possible for companies located in China.\n• Covered chips: older ones, such as the H200. A licence would remain possible, with 15 days' notice to Congress.\n\nThe law also targets Chinese companies renting US chips through the cloud, and requires tracking of AI chips shipped abroad.\n\nOn Tuesday, after the House vote, a semiconductor index lost nearly 5%. Beijing promises \"resolute countermeasures\" and is reportedly considering limits on rare earths. No decision has been confirmed.\n\nFor you: for a client selling components or cloud services, the question is simple: what share of revenue depends on China? If the law is signed before December 31, its effect must be reflected in the forecasts used for year-end."
+      "fr": "Les chiffres de ce matin en Asie, selon l'agence AP :\n• Tokyo : -0,4 %, à 60 031 points.\n• Séoul : -1,6 %, à 5 160 points.\n• Hong Kong : -1 %, à 22 462 points.\n\nLes valeurs liées à l'intelligence artificielle sont les plus touchées. Les échanges sont peu nombreux en fin d'année, ce qui amplifie les mouvements.\n\nAux États-Unis, le S&P 500 a gagné 0,7 % jeudi. Il est à moins de 5 % de son record, selon AP, après une chute de près de 12 % plus tôt dans le mois.\n\nÀ Paris, le CAC 40 a fini jeudi à 8 382 points, en hausse de 0,3 %. Il avance de 2,9 % en 2026, bien moins que l'Euro Stoxx 50 (+8 %). Deux secteurs expliquent une bonne partie de ce retard :\n• Le luxe : Hermès et LVMH ont perdu plus de 40 % depuis janvier, Kering près de la moitié.\n• L'automobile : Stellantis a perdu 68 %.\n\nPour vous : c'est un bon exemple de ce qu'apporte un indice mondial. Un ETF MSCI World dépend très peu du luxe français. Il dépend en revanche beaucoup de la technologie américaine, qui réagit directement à la loi sur les puces.",
+      "en": "This morning's figures in Asia, according to AP:\n• Tokyo: -0.4%, at 60,031 points.\n• Seoul: -1.6%, at 5,160 points.\n• Hong Kong: -1%, at 22,462 points.\n\nShares linked to artificial intelligence are the hardest hit. Trading is thin at year-end, which amplifies moves.\n\nIn the United States, the S&P 500 gained 0.7% on Thursday. It is within 5% of its record, according to AP, after falling almost 12% earlier in the month.\n\nIn Paris, the CAC 40 ended Thursday at 8,382 points, up 0.3%. It is up 2.9% in 2026, far less than the Euro Stoxx 50 (+8%). Two sectors explain much of the gap:\n• Luxury: Hermès and LVMH have lost more than 40% since January, and Kering almost half.\n• Carmakers: Stellantis has lost 68%.\n\nFor you: this is a good example of what a global index brings. An MSCI World ETF depends very little on French luxury. It does depend heavily on US technology, which reacts directly to the chip law."
      },
      "src": [
       {
-       "n": "ABC News",
-       "u": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+       "n": "AP via ClickOrlando, 28 décembre",
+       "u": "https://www.clickorlando.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
       },
       {
-       "n": "HNGN, 26 décembre",
-       "u": "https://www.hngn.com/articles/274234/20261226/trump-weighs-chip-bill-veto-warns-china-trade-war.htm"
+       "n": "HDFC Sky, 28 décembre",
+       "u": "https://hdfcsky.com/news/global-markets-today-december-28-2026-stocks-cautious-as-china-chip-curbs-weigh-on-sentiment-india-could-open-higher"
+      },
+      {
+       "n": "Boursorama, 24 décembre",
+       "u": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec"
+      }
+     ]
+    },
+    {
+     "h": {
+      "fr": "PEA : les ETF monde restent autorisés en 2027",
+      "en": "PEA: world ETFs remain allowed in 2027"
+     },
+     "s": {
+      "fr": "Le gouvernement a renoncé à exclure les ETF dits synthétiques, dont font partie de nombreux ETF MSCI World du PEA. La réponse officielle date du 1er décembre.",
+      "en": "The government has dropped the idea of excluding so-called synthetic ETFs, which include many MSCI World ETFs held in a PEA. The official answer dates from December 1."
+     },
+     "d": {
+      "fr": "Ce n'est pas une nouvelle du jour, mais un point utile avant le changement d'année, car des articles de l'été circulent encore.\n\nUn PEA doit contenir surtout des actions européennes. Pour suivre un indice mondial, beaucoup d'ETF détiennent donc des actions européennes et échangent leur performance avec une banque. C'est ce qu'on appelle la réplication synthétique.\n\nCe qui s'est passé :\n• 24 juillet : une note professionnelle rapporte que le Trésor veut exclure ces fonds du PEA.\n• 26 août : le ministre des Comptes publics, David Amiel, annonce que le gouvernement ne le proposera pas.\n• 1er décembre : une réponse au Journal officiel confirme que le gouvernement « n'envisage pas de remettre en cause » leur éligibilité.\n\nUne cinquantaine de produits étaient visés, pour environ 26,5 milliards d'euros. Le PEA compte 7,3 millions de plans.\n\nIl y a une limite : une réponse ministérielle n'a pas la valeur d'une loi. Un prochain gouvernement pourrait rouvrir le dossier après la présidentielle.\n\nPour vous : vous pouvez garder vos parts et continuer vos versements. Si vous voulez savoir si votre ETF est concerné par ce débat, cherchez la mention « swap » ou « réplication synthétique » dans son document d'informations clés.",
+      "en": "This is not today's news, but it is useful before the year changes, because articles from the summer are still circulating.\n\nA PEA, the French equity savings plan, must hold mostly European shares. To track a global index, many ETFs therefore hold European shares and swap their performance with a bank. This is called synthetic replication.\n\nWhat happened:\n• July 24: an industry note reports that the French Treasury wants to exclude these funds from the PEA.\n• August 26: the budget minister, David Amiel, says the government will not propose it.\n• December 1: an answer in the official journal confirms that the government \"does not plan to call into question\" their eligibility.\n\nAbout fifty products were targeted, worth around €26.5 billion. There are 7.3 million PEA accounts.\n\nThere is one limit: a ministerial answer does not have the force of law. A future government could reopen the matter after the presidential election.\n\nFor you: you can keep your units and continue your contributions. To find out whether your ETF is affected by this debate, look for \"swap\" or \"synthetic replication\" in its key information document."
+     },
+     "src": [
+      {
+       "n": "Le Frugalisme, mis à jour le 21 décembre",
+       "u": "https://www.lefrugalisme.com/etf-synthetiques-pea-2027/"
+      },
+      {
+       "n": "Auguste Patrimoine",
+       "u": "https://www.auguste-patrimoine.fr/blog/etf-hors-europe-exclusion-2027"
+      },
+      {
+       "n": "XTB",
+       "u": "https://www.xtb.com/fr/analyses-marches/etf-synthetique-pea-le-gouvernement-fait-marche-arriere"
       }
      ]
     }
@@ -266,81 +303,77 @@
    "items": [
     {
      "h": {
-      "fr": "Liban : Israël tue le chef militaire du Hezbollah près de Beyrouth",
-      "en": "Lebanon: Israel kills Hezbollah's military chief near Beirut"
+      "fr": "Iran : Washington propose des discussions directes, Téhéran n'a pas répondu",
+      "en": "Iran: Washington offers direct talks, Tehran has not replied"
      },
      "s": {
-      "fr": "Le Hezbollah a confirmé la mort de son chef d'état-major dans la nuit de samedi à dimanche. C'est la première frappe israélienne près de Beyrouth depuis juin.",
-      "en": "Hezbollah confirmed the death of its chief of staff overnight from Saturday to Sunday. It is the first Israeli strike near Beirut since June."
+      "fr": "Le vice-président JD Vance a écrit à l'Iran il y a trois semaines pour éviter une reprise des combats. Donald Trump dit qu'il décidera de la suite début 2027.",
+      "en": "Vice President JD Vance wrote to Iran three weeks ago to avoid renewed fighting. Donald Trump says he will decide what comes next in early 2027."
      },
      "d": {
-      "fr": "La frappe a touché samedi un appartement à Dohat al-Hoss, au sud de la capitale. Le Hezbollah parle d'une attaque « traîtresse ». Il appelle le défunt Mohammad Ali Sharaf, dit « Hajj Abou Issa », alors que les médias israéliens le nomment Bilal Abou Issa. Il occupait ce poste depuis environ un an, après la mort de son prédécesseur dans une autre frappe israélienne.\n\nIsraël dit avoir voulu écarter « une menace immédiate » et avoir prévenu Washington. C'est aussi la première opération de ce niveau depuis l'arrivée du Premier ministre Gadi Eisenkot, le 10 décembre.\n\nLe moment est délicat. L'accord-cadre de juin lie le retrait israélien au désarmement du Hezbollah, mais le mouvement le juge nul. Il bloque des routes depuis le début du mois contre la saisie de ses armes. Les Casques bleus doivent aussi partir par étapes. Le gouvernement libanais compte plus de 4 300 morts depuis mars.\n\nLa question du jour est celle de la réponse. L'armée israélienne se dit en alerte.\n\nPour vous : un nouveau front ajouterait de l'incertitude dans une région déjà en guerre. Pour un client présent au Liban, la reprise des frappes près de Beyrouth est un indice à examiner pour la valeur des actifs et la continuité d'exploitation.",
-      "en": "The strike hit an apartment in Dohat al-Hoss, south of the capital, on Saturday. Hezbollah calls it a \"treacherous\" attack. It names the dead man as Mohammad Ali Sharaf, known as \"Hajj Abu Issa\", while Israeli media call him Bilal Abu Issa. He had held the post for about a year, after his predecessor was killed in another Israeli strike.\n\nIsrael says it wanted to remove \"an immediate threat\" and reportedly informed Washington. It is also the first operation of this level since Prime Minister Gadi Eisenkot took office on December 10.\n\nThe timing is sensitive. The June framework deal links Israeli withdrawal to Hezbollah's disarmament, but the movement considers it void. It has been blocking roads this month against the seizure of its weapons. UN peacekeepers are also due to leave in stages. The Lebanese government counts more than 4,300 dead since March.\n\nToday's question is how Hezbollah will respond. The Israeli army says it is on alert.\n\nFor you: a new front would add uncertainty in a region already at war. For a client operating in Lebanon, renewed strikes near Beirut are an indicator to consider for asset values and going concern."
+      "fr": "L'information vient d'un haut responsable iranien cité par Reuters dimanche. Selon le site Axios, le message était aussi signé par le secrétaire au Trésor, Scott Bessent. Washington y dit avoir un plan pour avancer et vouloir le présenter sans intermédiaire.\n\nLes positions restent éloignées. Dimanche, le chef du nucléaire iranien, Mohammad Eslami, a dit que l'envoi de l'uranium à l'étranger n'était « absolument pas sur la table ». L'Iran prévoit aussi de consacrer 12,9 % de son budget public à l'armée.\n\nEn mer, le danger continue :\n• Un pétrolier a été touché samedi soir au large de Jubail, en Arabie saoudite. L'équipage est sain et sauf.\n• L'Iran affirme que quatre pétroliers ont heurté des mines dimanche. Aucune source indépendante ne le confirme.\n• Environ 35 navires par jour traversent le détroit d'Ormuz, contre 138 en 2025.\n\nEn Irak, l'armée est en alerte maximale depuis samedi. La délégation envoyée à Téhéran est revenue avec peu de résultats.\n\nPour vous : une reprise des combats et un accord sont tous deux possibles au début de 2027. Pour un client sensible au prix de l'énergie ou au transport maritime, une seule hypothèse ne suffit pas. Demandez au moins deux scénarios dans les prévisions et les tests de dépréciation.",
+      "en": "The information comes from a senior Iranian official quoted by Reuters on Sunday. According to Axios, the message was also signed by Treasury Secretary Scott Bessent. In it, Washington says it has a plan to make progress and wants to present it without intermediaries.\n\nPositions remain far apart. On Sunday, Iran's nuclear chief, Mohammad Eslami, said sending uranium abroad was \"absolutely not on the table\". Iran also plans to spend 12.9% of its public budget on the military.\n\nAt sea, the danger continues:\n• A tanker was hit on Saturday night off Jubail, Saudi Arabia. The crew is safe.\n• Iran says four tankers hit mines on Sunday. No independent source confirms it.\n• About 35 ships a day pass through the Strait of Hormuz, against 138 in 2025.\n\nIn Iraq, the army has been on maximum alert since Saturday. The delegation sent to Tehran came back with little progress.\n\nFor you: renewed fighting and a deal are both possible in early 2027. For a client sensitive to energy prices or shipping, a single assumption is not enough. Ask for at least two scenarios in forecasts and impairment tests."
      },
      "src": [
       {
-       "n": "Arab News",
-       "u": "https://www.arabnews.com/middle-east/hezbollah-confirms-death-of-senior-commander-in-israeli-strike-3017873"
+       "n": "Reuters via BOE Report, 27 décembre",
+       "u": "https://boereport.com/2026/12/27/us-asked-iran-for-direct-talks-says-senior-iranian-official/"
       },
       {
-       "n": "Middle East Eye, 27 décembre",
-       "u": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike"
+       "n": "Gulf News, direct",
+       "u": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100"
       },
       {
-       "n": "Yahoo News et agences",
-       "u": "https://www.yahoo.com/news/world/articles/israel-says-hezbollah-chief-staff-031159441.html"
+       "n": "Global Oil Shock, 27 décembre",
+       "u": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
       }
      ]
     },
     {
      "h": {
-      "fr": "Golfe : l'Irak va chercher des réponses à Téhéran sur les pétroliers attaqués",
-      "en": "Gulf: Iraq goes to Tehran for answers on the attacked tankers"
+      "fr": "Liban : Israël frappe la Bekaa, des explosions inexpliquées à Beyrouth",
+      "en": "Lebanon: Israel strikes the Bekaa, unexplained blasts in Beirut"
      },
      "s": {
-      "fr": "Bagdad estime ses pertes à 700 millions de dollars et a envoyé une délégation en Iran samedi. L'Iran affirme que trois nouveaux pétroliers ont heurté des mines, sans preuve indépendante.",
-      "en": "Baghdad puts its losses at $700 million and sent a delegation to Iran on Saturday. Iran claims three more tankers hit mines, without independent evidence."
+      "fr": "Israël a mené une série de frappes dans l'est du Liban dimanche. Trois explosions ont secoué la banlieue sud de Beyrouth cette nuit, mais l'armée israélienne dément toute attaque.",
+      "en": "Israel carried out a series of strikes in eastern Lebanon on Sunday. Three blasts shook Beirut's southern suburbs overnight, but the Israeli army denies any attack."
      },
      "d": {
-      "fr": "La délégation est menée par Hadi al-Amiri, une figure proche de l'Iran. L'Irak dit que dix pétroliers ont été visés dans ses eaux depuis le 15 décembre. Des chercheurs américains soupçonnent l'Iran ou des milices alliées de vouloir faire pression sur Bagdad, qui cherche à désarmer ces groupes.\n\nL'enjeu est vital pour le pays : le pétrole a fourni 78 % des recettes de l'État sur les dix premiers mois de 2026. Le ministère du Pétrole assure que les exportations continuent.\n\nPrès du détroit d'Ormuz, l'Iran dit que deux pétroliers ont explosé à l'ouest et qu'un troisième a brûlé à l'est. Une analyse de l'AFP, le 19 décembre, n'avait trouvé aucune trace de mine dans environ 200 attaques de navires : les dégâts venaient de missiles et de drones.\n\nAutres faits utiles :\n• Au moins 32 attaques contre des navires marchands ont été signalées en décembre.\n• Le Qatar a saisi le Conseil de sécurité de l'ONU après l'attaque du méthanier Al Shamal.\n• Les discussions entre Washington et Téhéran sont bloquées.\n\nPour vous : pour un client qui achète ou transporte du pétrole irakien, demandez l'état des livraisons de décembre. Une cargaison en mer au 31 décembre pose une question précise : à qui appartient-elle, selon le contrat, et est-elle assurée ?",
-      "en": "The delegation is led by Hadi al-Amiri, a figure close to Iran. Iraq says ten tankers have been targeted in its waters since December 15. US researchers suspect Iran or allied militias of trying to pressure Baghdad, which wants to disarm these groups.\n\nThe stakes are vital for the country: oil provided 78% of government revenue in the first ten months of 2026. The Oil Ministry says exports are continuing.\n\nNear the Strait of Hormuz, Iran says two tankers exploded to the west and a third burned to the east. An AFP analysis on December 19 had found no trace of mines in about 200 attacks on ships: the damage came from missiles and drones.\n\nOther useful facts:\n• At least 32 attacks on merchant ships were reported in December.\n• Qatar has complained to the UN Security Council after the attack on the gas carrier Al Shamal.\n• Talks between Washington and Tehran are deadlocked.\n\nFor you: for a client buying or shipping Iraqi oil, ask about the status of December deliveries. A cargo at sea on December 31 raises a precise question: who owns it under the contract, and is it insured?"
+      "fr": "Il faut bien séparer les deux événements.\n\nDimanche, dans la Bekaa : Israël dit avoir visé un dépôt d'armes et un site qui avait servi à fabriquer des missiles. L'armée libanaise répond que les bâtiments touchés à Nabi Chit étaient des maisons civiles. Deux secouristes ont été blessés. C'est la première fois depuis début septembre qu'Israël demandait à des habitants d'évacuer. Le président libanais, Joseph Aoun, parle d'une « escalade dangereuse ».\n\nCette nuit, à Beyrouth : trois explosions ont eu lieu vers 1 h 20 dans un quartier tenu par le Hezbollah.\n• Des sources libanaises ont d'abord parlé de frappes israéliennes.\n• L'armée israélienne a démenti.\n• Le Hezbollah lui-même évoque un incendie dans une usine de chaussures qui stockait des produits inflammables, et dit qu'il n'y a pas de blessé. D'autres sources parlent de blessés transportés à l'hôpital.\nLa cause n'est pas établie de façon indépendante.\n\nLe Hezbollah garde « toutes les options sur la table » après la mort de son chef militaire samedi. Aucune riposte n'était signalée ce matin dans nos sources.\n\nPour vous : pour un client présent au Liban, ne retenez pas la version d'une seule partie dans vos dossiers. Demandez l'état réel des sites et des équipes à la date de clôture.",
+      "en": "The two events should be kept separate.\n\nOn Sunday, in the Bekaa: Israel says it targeted an arms depot and a site once used to make missiles. The Lebanese army replies that the buildings hit in Nabi Chit were civilian homes. Two rescue workers were wounded. It was the first time since early September that Israel had told residents to evacuate. Lebanon's president, Joseph Aoun, speaks of a \"dangerous escalation\".\n\nOvernight, in Beirut: three blasts occurred at about 1:20 am local time in a Hezbollah-held district.\n• Lebanese sources first spoke of Israeli strikes.\n• The Israeli army denied it.\n• Hezbollah itself points to a fire in a shoe factory that stored flammable products, and says nobody was hurt. Other sources mention wounded people taken to hospital.\nThe cause has not been independently established.\n\nHezbollah says \"all options are on the table\" after the death of its military chief on Saturday. Our sources reported no retaliation as of this morning.\n\nFor you: for a client present in Lebanon, do not rely on one side's version in your files. Ask for the actual condition of sites and teams at the closing date."
      },
      "src": [
       {
-       "n": "Iran International, 26 décembre",
-       "u": "https://www.iranintl.com/en/liveblog/202612267802"
+       "n": "Reuters via Spokesman-Review",
+       "u": "https://www.spokesman.com/stories/2026/dec/27/israel-launches-wave-of-strikes-on-eastern-lebanon/"
       },
       {
-       "n": "Iran International, pétroliers irakiens",
-       "u": "https://www.iranintl.com/en/202612253646"
+       "n": "Arab News, 28 décembre",
+       "u": "https://www.arabnews.com/middle-east/explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says-3017996"
       },
       {
-       "n": "AVDD, point sur Ormuz",
-       "u": "https://avddemocracy.substack.com/p/avdd-strait-of-hormuz-sitrep-f3c"
+       "n": "The National, 28 décembre",
+       "u": "https://www.thenationalnews.com/news/mena/2026/12/28/explosions-in-beirut-caused-by-fire-at-shoe-factory/"
       }
      ]
     },
     {
      "h": {
-      "fr": "Cuba : Washington se donne quelques semaines pour décider d'une action militaire",
-      "en": "Cuba: Washington gives itself a few weeks to decide on military action"
+      "fr": "Cuba : des élus des deux partis mettent en garde Donald Trump",
+      "en": "Cuba: lawmakers from both parties warn Donald Trump"
      },
      "s": {
-      "fr": "Donald Trump dit vouloir trancher dans les prochaines semaines. Des forces américaines sont envoyées vers Guantánamo, mais aucune décision n'est prise.",
-      "en": "Donald Trump says he wants to decide in the coming weeks. US forces are being sent to Guantánamo, but no decision has been made."
+      "fr": "Des démocrates et des républicains contestent l'idée d'une attaque sans vote du Congrès. L'armée américaine a envoyé au moins 22 avions ravitailleurs en Floride.",
+      "en": "Democrats and Republicans oppose the idea of an attack without a vote in Congress. The US military has sent at least 22 tanker aircraft to Florida."
      },
      "d": {
-      "fr": "Selon la presse américaine, citée par Quartz, plusieurs options ont été préparées. Elles vont d'un embargo plus dur à des opérations contre des dirigeants cubains, en passant par des frappes sur des armes comme les drones de l'île.\n\nDes centaines de Marines et de membres des forces spéciales sont déployés à Guantánamo et dans les environs. Un responsable américain, cité par l'agence AP, relie ces exercices à la lutte contre le trafic de drogue. Il précise que le président et le secrétaire d'État Marco Rubio préféreraient une solution diplomatique.\n\nLa Havane se prépare. Le 18 décembre, le président Miguel Díaz-Canel a promis « l'enfer sur terre » à tout envahisseur. La Chine demande aux États-Unis de cesser leurs menaces.\n\nCe qui est sûr : des moyens sont en place et une décision est annoncée pour bientôt. Ce qui ne l'est pas : son contenu et sa date.\n\nPour vous : peu d'entreprises françaises sont très exposées à Cuba, mais certaines le sont dans l'hôtellerie, les boissons ou le bâtiment. Pour elles, un embargo plus dur toucherait vite les paiements en dollars. Vérifiez la trésorerie bloquée sur place et le recouvrement des créances.",
-      "en": "According to US media cited by Quartz, several options have been prepared. They range from a tougher embargo to operations against Cuban leaders, as well as strikes on weapons such as the island's drones.\n\nHundreds of Marines and special forces are being deployed at and around Guantánamo. A US official quoted by AP links these exercises to the fight against drug trafficking. The official adds that the president and Secretary of State Marco Rubio would prefer a diplomatic solution.\n\nHavana is preparing. On December 18, President Miguel Díaz-Canel promised \"hell on earth\" to any invader. China is asking the United States to stop its threats.\n\nWhat is certain: forces are in place and a decision is promised soon. What is not: its content and its date.\n\nFor you: few French companies are heavily exposed to Cuba, but some are, in hotels, drinks or construction. For them, a tougher embargo would quickly affect dollar payments. Check cash held locally and the recovery of receivables."
+      "fr": "Les avions sont arrivés en 24 heures sur des bases situées à environ 145 km de Cuba, selon des médias cités par Al Jazeera. Donald Trump répète qu'il décidera dans les prochaines semaines.\n\nL'opposition vient des deux camps :\n• Hakeem Jeffries, futur président démocrate de la Chambre, refuse une « guerre d'agression ».\n• Le sénateur républicain Bill Cassidy estime que rien n'a été fait pour montrer que Cuba est un vrai danger pour la sécurité des États-Unis.\n• Gregory Meeks, futur président de la commission des Affaires étrangères, promet un texte dès le 3 janvier pour bloquer le financement d'une telle guerre.\n\nCette date compte : c'est à partir de là que les démocrates prennent la tête de la Chambre.\n\nSur place, la situation est déjà très dure. Un responsable de l'ONU signale une pénurie d'environ 76 % des médicaments essentiels et de longues coupures de courant. Le président cubain, Miguel Díaz-Canel, dit que le pays ne se rendra pas. La Chine demande à Washington d'arrêter ses menaces.\n\nPour vous : vendredi, Washington a encore sanctionné deux entreprises cubaines qui importent des panneaux solaires chinois. Pour un client qui travaille avec l'île, refaites le contrôle des partenaires avec la liste de sanctions à jour.",
+      "en": "The aircraft arrived within 24 hours at bases about 145 km from Cuba, according to media quoted by Al Jazeera. Donald Trump repeats that he will decide in the coming weeks.\n\nOpposition comes from both sides:\n• Hakeem Jeffries, the incoming Democratic Speaker of the House, rejects a \"war of aggression\".\n• Republican Senator Bill Cassidy says nothing has been done to show that Cuba is a real danger to US security.\n• Gregory Meeks, incoming chair of the Foreign Affairs Committee, promises a bill from January 3 to block funding for such a war.\n\nThat date matters: it is when Democrats take control of the House.\n\nOn the island, conditions are already very hard. A UN official reports a shortage of about 76% of essential medicines and long power cuts. Cuba's president, Miguel Díaz-Canel, says the country will not surrender. China is asking Washington to stop its threats.\n\nFor you: on Friday, Washington sanctioned two more Cuban companies, which import Chinese solar panels. For a client doing business with the island, rerun partner checks against the updated sanctions list."
      },
      "src": [
       {
-       "n": "Quartz, 25 décembre",
-       "u": "https://qz.com/trump-cuba-military-action-decision-weeks-122426"
-      },
-      {
-       "n": "Daily Geopolitical Brief, 26 décembre",
-       "u": "https://dailygeopoliticalbrief.substack.com/p/daily-geopolitical-brief-26-december"
+       "n": "Al Jazeera, 27 décembre",
+       "u": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba"
       }
      ]
     }
@@ -355,61 +388,77 @@
    "items": [
     {
      "h": {
-      "fr": "Présidentielle : les 11 et 25 avril, et une campagne qui pèse sur les taux",
-      "en": "Presidential election: April 11 and 25, and a campaign that weighs on rates"
+      "fr": "Commerce : un dernier samedi avant Noël à -40 %, avant les soldes du 6 janvier",
+      "en": "Retail: sales down 40% on the last Saturday before Christmas, ahead of the January 6 sales"
      },
      "s": {
-      "fr": "L'Élysée a avancé le scrutin d'une semaine. Il reste un peu plus de trois mois avant le premier tour, et les marchés suivent déjà les sondages.",
-      "en": "The Élysée has brought the vote forward by a week. The first round is a little over three months away, and markets are already following the polls."
+      "fr": "Les manifestations contre la vie chère ont vidé une partie des centres-villes le 19 décembre. Les commerçants demandent de décaler les soldes de trois semaines.",
+      "en": "Protests against the cost of living emptied part of France's city centres on December 19. Shopkeepers want the winter sales pushed back by three weeks."
      },
      "d": {
-      "fr": "L'annonce date du 23 décembre. Le second tour devait avoir lieu le 2 mai, au lendemain du 1er mai. Il aura lieu le 25 avril.\n\nLe calendrier utile :\n• 31 janvier : date limite pour publier le décret de convocation des électeurs.\n• 5 mars : fin des inscriptions sur les listes électorales et des parrainages.\n• 9 mars, ou 19 mars au plus tard : liste officielle des candidats.\n\nLa moyenne des sondages calculée par le site Votons, au 26 décembre, donne au premier tour :\n• Marine Le Pen : 30,7 %.\n• Jean-Luc Mélenchon : 17,7 %.\n• David Lisnard : 14,7 %.\n• Raphaël Glucksmann : 10,7 %.\n• Édouard Philippe : 7,1 %.\nCes chiffres montrent une tendance avec une marge d'erreur, pas un résultat. La liste des candidats n'est pas fixée.\n\nLes marchés réagissent. Le 3 décembre, l'OAT est passée sous 4,6 % après un sondage. L'écart avec l'Allemagne a ensuite remonté, de 1,28 point le 2 décembre à 1,42 le 23. Il avait touché environ 1,75 en octobre.\n\nPour vous : ce risque politique se lit dans les taux français, donc dans les taux d'actualisation. Côté épargne, un ETF monde dépend très peu de la France.",
-      "en": "The announcement dates from December 23. The second round was due on May 2, the day after May Day. It will take place on April 25.\n\nUseful dates:\n• January 31: deadline to publish the decree calling voters to the polls.\n• March 5: end of voter registration and of candidate sponsorships.\n• March 9, or March 19 at the latest: official list of candidates.\n\nThe polling average calculated by the site Votons, as of December 26, gives for the first round:\n• Marine Le Pen: 30.7%.\n• Jean-Luc Mélenchon: 17.7%.\n• David Lisnard: 14.7%.\n• Raphaël Glucksmann: 10.7%.\n• Édouard Philippe: 7.1%.\nThese figures show a trend with a margin of error, not a result. The list of candidates is not final.\n\nMarkets are reacting. On December 3, the French 10-year yield fell below 4.6% after a poll. The gap with Germany then widened again, from 1.28 points on December 2 to 1.42 on December 23. It had reached about 1.75 in October.\n\nFor you: this political risk shows up in French rates, and so in discount rates. For your savings, a world ETF depends very little on France."
+      "fr": "Le ministère de l'Intérieur a compté 73 000 manifestants ce jour-là. CCI France estime que le chiffre d'affaires des commerçants a baissé de 40 % par rapport au même samedi de 2025. Les cafés, hôtels et restaurants des grandes villes auraient perdu de 40 à 80 %, selon l'Umih, leur organisation professionnelle.\n\nCe sont des estimations des professionnels sur une seule journée, pas un bilan de toute la saison. Mais novembre et décembre pèsent environ 40 % des ventes annuelles des commerces de proximité.\n\nUne donnée plus solide va dans le même sens : le climat des affaires dans le commerce, mesuré par l'Insee, était de 91 en décembre. Il était de 101 un an plus tôt, pour une moyenne de 100.\n\nLes soldes commencent toujours le 6 janvier dans le calendrier officiel et durent jusqu'au 9 février. Aucun report n'est annoncé dans les sources que nous avons lues.\n\nPour vous : chez un client commerçant, deux points sont à surveiller au 31 décembre.\n• Les stocks : s'ils sont plus élevés que prévu et vendus en soldes sous leur coût, il faut une dépréciation dès 2026.\n• La trésorerie : comparez les échéances de janvier avec les ventes réelles de décembre, et pas avec le budget. C'est un point clé pour la continuité d'exploitation.",
+      "en": "France's Interior Ministry counted 73,000 protesters that day. The chambers of commerce, CCI France, estimate that shopkeepers' revenue fell 40% compared with the same Saturday in 2025. Cafés, hotels and restaurants in big cities may have lost 40 to 80%, according to their trade body, Umih.\n\nThese are industry estimates for a single day, not a review of the whole season. But November and December make up about 40% of annual sales for local shops.\n\nFirmer data point the same way: the retail business climate measured by Insee was 91 in December. It was 101 a year earlier, for an average of 100.\n\nIn the official calendar, the sales still start on January 6 and run until February 9. The sources we read announce no postponement.\n\nFor you: at a retail client, two points need attention at December 31.\n• Inventory: if it is higher than planned and sold below cost in the sales, a write-down is needed in 2026.\n• Cash: compare January's payments with actual December sales, not with the budget. This is a key point for going concern."
      },
      "src": [
       {
-       "n": "LCP, 23 décembre",
-       "u": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
+       "n": "Économie Matin, 21 décembre",
+       "u": "https://www.economiematin.fr/noel-commercants-chiffre-affaires-manifestations-decembre"
       },
       {
-       "n": "Landot Avocats, calendrier",
-       "u": "https://blog.landot-avocats.net/2026/12/23/presidentielle-avancee-dune-semaine-aux-11-et-25-avril-2027-information-de-lelysee-ce-que-cela-change-pour-les-inscriptions-electorales-les-parrainages-les-procurations-et-devent/"
-      },
-      {
-       "n": "Votons, moyenne au 26 décembre",
-       "u": "https://votons-2027.fr/sondages"
-      },
-      {
-       "n": "France Épargne, OAT",
-       "u": "https://www.france-epargne.fr/news/percee-de-david-lisnard-dans-les-sondages-le-taux-demprunt-francais-au-plus-bas-depuis-septembre"
-      },
-      {
-       "n": "CrossVol Research, écart de taux",
-       "u": "https://crossvolresearch.com/notes/the-oat-bund-spread-explained-france/"
+       "n": "TPE Actu, 24 décembre",
+       "u": "https://tpeactu.fr/2026/12/24/noel-2026-commercants-tresorerie-janvier-2027/"
       }
      ]
     },
     {
      "h": {
-      "fr": "Budget 2027 : toujours pas de décision, à quatre jours de la fin de l'année",
-      "en": "2027 budget: still no ruling, four days from year-end"
+      "fr": "Budget 2027 : 13,2 milliards demandés aux entreprises, sans feu vert du Conseil constitutionnel",
+      "en": "2027 budget: companies asked for €13.2 billion, with no Constitutional Council approval yet"
      },
      "s": {
-      "fr": "Nous n'avons trouvé aucune décision du Conseil constitutionnel ce matin. Le délai légal court jusqu'au 21 janvier, mais une réponse est espérée avant le 31 décembre.",
-      "en": "We found no Constitutional Council ruling this morning. The legal deadline is January 21, but an answer is hoped for before December 31."
+      "fr": "Aucune décision n'était publiée ce matin. Le budget doit paraître avant le 31 décembre pour s'appliquer dès vendredi.",
+      "en": "No ruling had been published this morning. The budget must be published before December 31 to apply from Friday."
      },
      "d": {
-      "fr": "Les deux textes, budget de l'État et budget de la Sécurité sociale, ont été transmis le 21 décembre. Tant que le Conseil n'a pas répondu, ils ne peuvent pas être publiés. Le Premier ministre n'avait pas demandé la procédure d'urgence, qui réduit le délai à huit jours.\n\nLes mesures les plus discutées touchent directement les ménages :\n• Indemnités de rupture : la part au-dessus de 48 060 € deviendrait imposable, y compris pour les sommes versées en 2026. Tous les recours contre le budget de l'État visent ce point.\n• Retraités : l'abattement de 10 % serait remplacé par un montant fixe de 1 000 € par pension.\n• Arrêts pour longue maladie : la moitié des indemnités deviendrait imposable.\n• Contrats solaires anciens : l'État pourrait les résilier plus tôt.\n\nLe Conseil peut valider, censurer une partie ou poser des conditions. Une censure partielle n'empêche pas la publication du reste.\n\nPour vous : préparez deux versions pour les clients concernés, avec et sans la mesure contestée. C'est utile pour l'impôt à payer, et pour les provisions quand un plan de départs prévoit de compenser l'impôt des salariés. Mettez à jour le dossier dès la décision, même si elle arrive après le 31 décembre.",
-      "en": "The two texts, the State budget and the Social Security budget, were referred on December 21. Until the Council answers, they cannot be published. The Prime Minister had not asked for the urgent procedure, which cuts the time limit to eight days.\n\nThe most debated measures directly affect households:\n• Severance pay: the part above €48,060 would become taxable, including amounts paid in 2026. All the challenges to the State budget target this point.\n• Pensioners: the 10% allowance would be replaced by a fixed €1,000 per pension.\n• Long-term sick leave: half of the benefits would become taxable.\n• Old solar contracts: the State could end them earlier.\n\nThe Council can approve the texts, strike down part of them or set conditions. A partial strike-down does not prevent the rest from being published.\n\nFor you: prepare two versions for the clients concerned, with and without the disputed measure. This is useful for the tax charge, and for provisions when a redundancy plan compensates employees for tax. Update the file as soon as the ruling is out, even if it comes after December 31."
+      "fr": "Le Conseil a jusqu'au 21 janvier, mais le calendrier fiscal pousse à une réponse cette semaine. Six recours visent le budget de l'État. Tous contestent l'impôt sur les indemnités de rupture au-dessus de 48 060 €, appliqué aux sommes déjà versées en 2026.\n\nLes principales mesures pour les entreprises, si le texte est validé :\n• La surtaxe d'impôt sur les sociétés est reconduite une troisième année. Le taux est de 17,9 % entre 1,5 et 3 milliards d'euros de chiffre d'affaires, et de 35,8 % au-dessus. Le gouvernement en attend 5,7 milliards.\n• Les baisses de cotisations sur les bas salaires sont réduites, pour 3,7 milliards attendus. L'épargne salariale entre maintenant dans le calcul.\n• Le total de 13,2 milliards est une estimation du gouvernement, citée par Public Sénat.\n\nIndépendamment de ce vote, le plafond de la Sécurité sociale passe à 48 900 € par an au 1er janvier, soit 4 075 € par mois.\n\nPour vous : la date de publication compte. En IFRS, l'impôt différé se calcule avec les taux adoptés ou quasi adoptés à la clôture. Si la décision tombe après le 31 décembre, discutez du traitement avec le client et prévoyez une information en annexe si l'effet est important.",
+      "en": "The Council has until January 21, but the tax calendar argues for an answer this week. Six challenges target the state budget. All contest the tax on severance pay above €48,060, applied to sums already paid in 2026.\n\nThe main measures for companies, if the text is approved:\n• The corporate income tax surcharge is renewed for a third year. The rate is 17.9% for turnover between €1.5 and €3 billion, and 35.8% above that. The government expects €5.7 billion.\n• Cuts in employer contributions on low wages are reduced, for an expected €3.7 billion. Employee savings now enter the calculation.\n• The €13.2 billion total is a government estimate quoted by Public Sénat.\n\nRegardless of this vote, the French social security ceiling rises to €48,900 a year on January 1, or €4,075 a month.\n\nFor you: the publication date matters. Under IFRS, deferred tax uses rates enacted or substantively enacted at the closing date. If the ruling comes after December 31, discuss the treatment with the client and plan a disclosure if the effect is significant."
      },
      "src": [
       {
-       "n": "NosParlementaires",
-       "u": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+       "n": "Stéphane Larue, 21 décembre",
+       "u": "https://stephanelarue.com/budget-2027-13-2-milliards-demandes-aux-entreprises-les-echeances-de-janvier/"
       },
       {
-       "n": "Kohen Avocats, 24 décembre",
-       "u": "https://kohenavocats.com/budget-2027-decision-du-conseil-constitutionnel-d-ici-jeudi-31-decembre-2026-licenciement-retraite-arret-maladie-droits/"
+       "n": "NosParlementaires, 27 décembre",
+       "u": "https://nosparlementaires.fr/actualites/budget-2027-conseil-constitutionnel-impot-retroactif-indemnites"
+      }
+     ]
+    },
+    {
+     "h": {
+      "fr": "Présidentielle : le centre et la gauche attendent les désistements de janvier",
+      "en": "Presidential election: the centre and the left await January withdrawals"
+     },
+     "s": {
+      "fr": "La ministre Éléonore Caroit pense que plusieurs candidats du centre devraient se retirer en janvier ou février. À gauche, François Hollande ne dit pas encore qui il soutient.",
+      "en": "Minister Éléonore Caroit thinks several centrist candidates should step aside in January or February. On the left, François Hollande has not yet said whom he supports."
+     },
+     "d": {
+      "fr": "Les interviews politiques de dimanche ont surtout parlé d'alliances. Le premier tour a lieu le 11 avril.\n\n• Au centre : Éléonore Caroit ne donne aucun nom. Elle laisse Gabriel Attal choisir son propre calendrier.\n• À droite : Hervé Morin, président de la région Normandie, a parlé de la place que Sarah Knafo pourrait avoir dans un gouvernement de David Lisnard. Il a exprimé des réserves sur ses positions européennes.\n• À gauche : Jérôme Guedj pense que François Hollande attendra le moment où son soutien aura le plus de poids. L'ancien président n'était pas au meeting de Raphaël Glucksmann.\n\nCes propos sont résumés par le site PolitiqueMatin. Aucun retrait n'a été annoncé dimanche.\n\nPour vous : le nombre de candidats au centre et à droite peut changer les sondages de second tour, donc l'écart de taux avec l'Allemagne. Cet écart était tombé à 1,27 point le 2 décembre, en partie après un sondage. Attendez-vous à des taux français plus nerveux en janvier et février.",
+      "en": "Sunday's political interviews were mostly about alliances. The first round is on April 11.\n\n• In the centre: Éléonore Caroit names nobody. She leaves Gabriel Attal to choose his own timing.\n• On the right: Hervé Morin, president of the Normandy region, spoke about the place Sarah Knafo could have in a David Lisnard government. He expressed reservations about her positions on Europe.\n• On the left: Jérôme Guedj thinks François Hollande will wait until his support carries the most weight. The former president did not attend Raphaël Glucksmann's rally.\n\nThese remarks are summarised by the PolitiqueMatin website. No withdrawal was announced on Sunday.\n\nFor you: the number of candidates in the centre and on the right can change second-round polls, and therefore the rate gap with Germany. That gap had fallen to 1.27 points on December 2, partly after a poll. Expect French rates to be more nervous in January and February."
+     },
+     "src": [
+      {
+       "n": "PolitiqueMatin, 27 décembre",
+       "u": "https://www.politiquematin.fr/invites-politiques-27-decembre-2026"
+      },
+      {
+       "n": "Dette de la France, écart de taux",
+       "u": "https://dettedelafrance.fr/actualites/spread-france-allemagne-sous-140-points-ce-que-la-baisse-mesure"
+      },
+      {
+       "n": "LCP, dates du scrutin",
+       "u": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
       }
      ]
     }
@@ -424,65 +473,49 @@
    "items": [
     {
      "h": {
-      "fr": "Ukraine : Volodymyr Zelensky craint une frappe massive avant le Nouvel An",
-      "en": "Ukraine: Volodymyr Zelensky fears a massive strike before New Year"
+      "fr": "Ukraine : douze morts, et un premier tir de missiles balistiques ukrainiens sur la Russie",
+      "en": "Ukraine: twelve dead, and a first Ukrainian ballistic missile strike on Russia"
      },
      "s": {
-      "fr": "Les attaques russes de samedi ont fait au moins trois morts. À Kiev, 3 000 immeubles étaient sans chauffage. La prochaine trêve commence le 30 décembre.",
-      "en": "Russian attacks on Saturday killed at least three people. In Kyiv, 3,000 buildings were without heating. The next truce starts on December 30."
+      "fr": "Les attaques russes ont tué au moins douze personnes, selon les autorités locales. Kiev dit avoir touché une usine à Briansk avec ses propres missiles balistiques.",
+      "en": "Russian attacks killed at least twelve people, according to local officials. Kyiv says it hit a factory in Bryansk with its own ballistic missiles."
      },
      "d": {
-      "fr": "Le bilan s'est alourdi depuis hier. Selon Kiev, la Russie a tiré onze missiles balistiques sur la capitale, dont certains fabriqués en Corée du Nord, ainsi que des dizaines de drones. Moscou dit avoir visé une centrale de chauffage et d'électricité qui servait à l'armée ukrainienne.\n\nL'eau a été coupée dans une partie de Kiev. Odessa, Ternopil et Zaporijia ont aussi été touchées. À Sloviansk, le maire annonce deux morts. De son côté, la Russie dit avoir abattu 172 drones ukrainiens en douze heures.\n\nSelon le renseignement ukrainien, Moscou garde des missiles pour les derniers jours de l'année. Deux pauses de 48 heures restent prévues : à partir du 30 décembre à 22 h 01, heure de Paris, puis le 5 janvier. Les dirigeants européens avaient demandé en vain de prolonger la première.\n\nEn Finlande, la tension continue aussi. Un avion de transport militaire russe An-124 aurait violé l'espace aérien vendredi soir pendant deux minutes, au large de Porvoo. C'était deux jours après la destruction d'un probable missile russe.\n\nPour vous : l'énergie est la cible principale. Pour un client qui a une usine en Ukraine, interrogez la direction sur l'électricité et le chauffage du site, et pas seulement sur les dégâts directs. Un arrêt long est un indice de perte de valeur.",
-      "en": "The toll has risen since yesterday. According to Kyiv, Russia fired eleven ballistic missiles at the capital, some of them made in North Korea, as well as dozens of drones. Moscow says it hit a heat and power plant that supplied the Ukrainian army.\n\nWater was cut in part of Kyiv. Odesa, Ternopil and Zaporizhzhia were also hit. In Sloviansk, the mayor reports two dead. Russia says it shot down 172 Ukrainian drones in twelve hours.\n\nAccording to Ukrainian intelligence, Moscow is keeping missiles for the last days of the year. Two 48-hour pauses are still planned: from December 30 at 10:01 pm Paris time, then on January 5. European leaders had asked in vain for the first one to be extended.\n\nIn Finland, tension continues too. A Russian An-124 military transport plane is suspected of violating Finnish airspace for two minutes on Friday evening, off Porvoo. That was two days after a probable Russian missile was shot down.\n\nFor you: energy is the main target. For a client with a factory in Ukraine, ask management about the site's electricity and heating, not only direct damage. A long shutdown is an impairment indicator."
+      "fr": "Les régions de Donetsk et de Kharkiv sont les plus touchées, avec quatre morts chacune. Une femme enceinte a été tuée à Mykolaïv. Un dépôt de la Croix-Rouge a été en partie détruit près d'Odessa.\n\nEn une semaine, la Russie a lancé plus de 1 750 drones, près de 1 000 bombes guidées et 87 missiles, selon Volodymyr Zelensky. Cette période comprend pourtant la trêve de 48 heures de Noël.\n\nDe son côté, l'Ukraine dit avoir visé l'usine Elektrodetal, qui fabriquerait des composants pour les missiles Iskander et Kinjal. Selon Volodymyr Zelensky, c'est la première frappe en Russie menée avec des missiles balistiques ukrainiens. « C'était notre objectif pour 2026 », a-t-il écrit. Le gouverneur russe parle de quatre blessés et de logements endommagés.\n\nLa suite :\n• Deux nouvelles trêves sont prévues, du 31 décembre au 2 janvier puis du 6 au 8 janvier.\n• Donald Trump dit que l'Ukraine recevra des missiles Patriot, payés par l'Otan.\n• Des drones sont aussi tombés en Moldavie et en Pologne.\n\nPour vous : pour un client qui a des actifs en Ukraine ou près de la frontière, une trêve de deux jours ne réduit pas le risque. Vérifiez les assurances de guerre et leurs exclusions pour 2027, car elles se renouvellent souvent au 1er janvier.",
+      "en": "The Donetsk and Kharkiv regions are the hardest hit, with four dead each. A pregnant woman was killed in Mykolaiv. A Red Cross warehouse was partly destroyed near Odesa.\n\nIn one week, Russia launched more than 1,750 drones, almost 1,000 guided bombs and 87 missiles, according to Volodymyr Zelensky. Yet that period includes the 48-hour Christmas truce.\n\nFor its part, Ukraine says it targeted the Elektrodetal plant, which it says makes components for Iskander and Kinzhal missiles. According to Volodymyr Zelensky, it is the first strike in Russia carried out with Ukrainian ballistic missiles. \"This was our task for 2026\", he wrote. The Russian governor reports four wounded and damaged homes.\n\nWhat comes next:\n• Two more truces are planned, from December 31 to January 2 and from January 6 to 8.\n• Donald Trump says Ukraine will receive Patriot missiles, paid for by NATO.\n• Drones also came down in Moldova and Poland.\n\nFor you: for a client with assets in Ukraine or near the border, a two-day truce does not reduce the risk. Check war insurance and its exclusions for 2027, as policies often renew on January 1."
      },
      "src": [
       {
-       "n": "AFP via Malay Mail, 27 décembre",
-       "u": "https://www.malaymail.com/news/world/2026/12/27/zelensky-warns-of-massive-new-year-attacks-as-russia-renews-assault-on-ukraine/248604"
+       "n": "AAP via The New Daily, 28 décembre",
+       "u": "https://www.thenewdaily.com.au/news/world/europe-news/2026/12/28/russia-ukraine-ceasefire-ends"
       },
       {
-       "n": "Al Jazeera, 26 décembre",
-       "u": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant"
-      },
-      {
-       "n": "Kyiv Independent",
-       "u": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
-      },
-      {
-       "n": "The Defense Post, Finlande",
-       "u": "https://thedefensepost.com/2026/12/26/finland-probes-suspected-russian-military-aircraft-airspace-violation-off-porvoo/"
+       "n": "The Independent via Yahoo News",
+       "u": "https://uk.news.yahoo.com/ukraine-russia-war-latest-kyiv-042954088.html"
       }
      ]
     },
     {
      "h": {
-      "fr": "Gaz russe : l'Europe ferme la porte au GNL le 1er janvier",
-      "en": "Russian gas: Europe closes the door to LNG on January 1"
+      "fr": "Arabie saoudite : les Houthis disent avoir frappé Riyad et le port de Djeddah",
+      "en": "Saudi Arabia: the Houthis say they struck Riyadh and Jeddah port"
      },
      "s": {
-      "fr": "Les importations de gaz naturel liquéfié russe sous contrat long seront interdites vendredi. L'Union en a encore acheté pour 10,2 milliards d'euros au site de Yamal en onze mois.",
-      "en": "Imports of Russian liquefied natural gas under long-term contracts will be banned from Friday. The EU still bought €10.2 billion worth from the Yamal site in eleven months."
+      "fr": "Le mouvement yéménite revendique quatre attaques. Seul un dégât sur un transformateur électrique à Djeddah est confirmé.",
+      "en": "The Yemeni movement claims four attacks. Only damage to a power transformer in Jeddah is confirmed."
      },
      "d": {
-      "fr": "C'est l'étape la plus concrète de la sortie du gaz russe. Les contrats courts sont interdits depuis le 25 avril 2026. Les contrats longs de GNL s'arrêtent maintenant. Le gaz livré par gazoduc suivra le 30 septembre 2027, ou le 1er novembre au plus tard.\n\nLa France est directement concernée. En 2025, la Russie fournissait 17 % de ses importations de gaz, uniquement sous forme liquide. Dunkerque est l'un des principaux ports d'arrivée, avec Zeebrugge en Belgique.\n\nLes achats ont augmenté juste avant l'échéance : 17 cargaisons de Yamal en novembre, contre 10 en octobre.\n\nIl existe des exceptions :\n• Certains contrats longs peuvent encore servir à livrer des pays hors d'Europe, jusqu'au 25 juillet 2027 et sous conditions.\n• La Commission peut suspendre l'interdiction pendant quatre semaines au plus en cas de grave problème d'approvisionnement.\n\nL'échéance arrive alors que les stocks européens sont bas, à moins de 55 %.\n\nPour vous : pour un client énergéticien, trois points à regarder avant la clôture. Le contrat long est-il devenu déficitaire ? Existe-t-il une clause de force majeure ? L'annexe explique-t-elle les volumes à remplacer ? Pour un gros consommateur de gaz, vérifiez l'origine prévue et le prix du contrat 2027.",
-      "en": "This is the most concrete step in the exit from Russian gas. Short-term contracts have been banned since April 25, 2026. Long-term LNG contracts now end. Pipeline gas will follow on September 30, 2027, or November 1 at the latest.\n\nFrance is directly concerned. In 2025, Russia supplied 17% of its gas imports, only in liquid form. Dunkirk is one of the main arrival ports, along with Zeebrugge in Belgium.\n\nPurchases rose just before the deadline: 17 cargoes from Yamal in November, against 10 in October.\n\nThere are exceptions:\n• Some long-term contracts can still be used to supply countries outside Europe, until July 25, 2027 and under conditions.\n• The Commission can suspend the ban for up to four weeks in the event of a serious supply problem.\n\nThe deadline comes when European stocks are low, at under 55%.\n\nFor you: for an energy client, three points to look at before year-end. Has the long-term contract become onerous? Is there a force majeure clause? Do the notes explain the volumes to be replaced? For a heavy gas user, check the planned origin and price of the 2027 contract."
+      "fr": "Dimanche, les Houthis ont dit avoir visé une centrale électrique à Riyad, quatre cibles dans le port de Djeddah et une base militaire à Jizan. Ils parlent de « dégâts importants ».\n\nLa coalition menée par l'Arabie saoudite ne confirme qu'un point : une attaque contre un transformateur dans un poste électrique de Djeddah. Elle ne précise pas les dégâts. Elle dit aussi avoir détruit des ressources vitales du mouvement au Yémen, sans donner de détail vérifiable.\n\nPourquoi c'est important : Djeddah est le grand port saoudien de la mer Rouge. Quand le détroit d'Ormuz est dangereux, cette côte devient une route de secours pour les marchandises et une partie du pétrole. Si les deux côtés de la péninsule sont menacés en même temps, il reste peu d'options.\n\nLes marchés locaux ont réagi avec calme : la Bourse saoudienne a perdu 0,7 % dimanche et Aramco 0,8 %.\n\nPour vous : pour un client qui passe par la mer Rouge, trois éléments peuvent changer très vite : la prime d'assurance, le délai de livraison et la date à laquelle le risque passe à l'acheteur. Le dernier point décide de la bonne période pour enregistrer une vente de fin décembre.",
+      "en": "On Sunday, the Houthis said they had targeted a power plant in Riyadh, four targets in Jeddah port and a military base in Jizan. They speak of \"significant damage\".\n\nThe Saudi-led coalition confirms only one point: an attack on a transformer at a power station in Jeddah. It does not specify the damage. It also says it destroyed vital resources of the movement in Yemen, without verifiable detail.\n\nWhy it matters: Jeddah is the main Saudi port on the Red Sea. When the Strait of Hormuz is dangerous, this coast becomes a back-up route for goods and some of the oil. If both sides of the peninsula are threatened at once, few options remain.\n\nLocal markets reacted calmly: the Saudi stock market lost 0.7% on Sunday and Aramco 0.8%.\n\nFor you: for a client shipping through the Red Sea, three things can change quickly: the insurance premium, the delivery time and the date when risk passes to the buyer. The last one decides the right period for recording a late-December sale."
      },
      "src": [
       {
-       "n": "Juriguide, règles et exceptions",
-       "u": "https://www.juriguide.com/2026/11/12/gnl-russe-interdiction-europeenne-2027-exemptions-transferts/"
+       "n": "TAFS, 28 décembre",
+       "u": "https://tafs.uz/en/2026/12/28/houthis-claim-four-attacks-on-sites-in-riyadh-jeddah-and-jizan"
       },
       {
-       "n": "Yahoo Actualités, 2 décembre",
-       "u": "https://fr.news.yahoo.com/gnl-russe-facture-europ%C3%A9enne-d%C3%A9passe-064602581.html"
-      },
-      {
-       "n": "Selectra, part de la France",
-       "u": "https://selectra.info/energie/actualites/marche/gaz-russe-interdit-janvier-2027-facture"
-      },
-      {
-       "n": "Morgan Downey, stocks de gaz",
-       "u": "https://commoditynews.morgandowney.com/news"
+       "n": "Global Oil Shock, 27 décembre",
+       "u": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
       }
      ]
     }
@@ -497,57 +530,49 @@
    "items": [
     {
      "h": {
-      "fr": "Chine : les profits industriels ralentissent nettement en novembre",
-      "en": "China: industrial profits slow sharply in November"
+      "fr": "Japon : l'industrie et la consommation déçoivent en novembre",
+      "en": "Japan: industry and consumption disappoint in November"
      },
      "s": {
-      "fr": "Ils progressent de 4,9 % sur un an, après 20,1 % en octobre. L'électronique double ses profits, l'automobile perd 28,5 %.",
-      "en": "They rose 4.9% year on year, after 20.1% in October. Electronics doubled its profits, while carmakers fell 28.5%."
+      "fr": "La production progresse de 0,2 %, bien moins que prévu. Les entreprises annoncent pourtant un fort rebond en janvier.",
+      "en": "Output rises 0.2%, far less than expected. Companies nevertheless predict a strong rebound in January."
      },
      "d": {
-      "fr": "Les chiffres ont été publiés ce dimanche par le Bureau national des statistiques. Sur onze mois, la hausse reste forte : 14,8 %, à 7 450 milliards de yuans, soit environ 1 120 milliards de dollars.\n\nMais la moyenne cache de grands écarts :\n• Électronique et informatique : +103,1 %. À elle seule, elle apporte 10 points de la hausse totale de 14,8 %.\n• Mines : +38,3 %.\n• Automobile : -28,5 %.\n• Meubles : -41,7 %.\n• Électricité, gaz et eau : -17,6 %.\n\nSans l'électronique, la progression serait donc inférieure à 5 points. La demande intérieure reste faible, et l'immobilier pèse toujours. L'industrie chinoise dépend beaucoup de la vague de l'intelligence artificielle, au moment où Washington veut limiter l'accès de la Chine aux puces avancées.\n\nPékin vise une croissance de 4,5 à 5 % en 2026.\n\nPour vous : pour un client français qui vend des voitures, des pièces ou du mobilier en Chine, ces chiffres annoncent une pression sur les prix. Demandez comment la direction en tient compte dans la valeur des filiales chinoises. Côté PEA, un ETF MSCI World classique ne contient pas d'actions chinoises, mais ses entreprises y vendent beaucoup.",
-      "en": "The figures were published this Sunday by the National Bureau of Statistics. Over eleven months, the increase is still strong: 14.8%, to 7.45 trillion yuan, or about $1.12 trillion.\n\nBut the average hides large gaps:\n• Electronics and computing: +103.1%. On its own, it contributes 10 points of the total 14.8% rise.\n• Mining: +38.3%.\n• Cars: -28.5%.\n• Furniture: -41.7%.\n• Electricity, gas and water: -17.6%.\n\nWithout electronics, the increase would therefore be under 5 points. Domestic demand remains weak, and real estate is still a drag. Chinese industry depends heavily on the artificial intelligence wave, just as Washington wants to limit China's access to advanced chips.\n\nBeijing is targeting growth of 4.5 to 5% in 2026.\n\nFor you: for a French client selling cars, parts or furniture in China, these figures point to pressure on prices. Ask how management reflects this in the value of Chinese subsidiaries. For your PEA, a standard MSCI World ETF holds no mainland Chinese shares, but its companies sell a lot there."
+      "fr": "C'est la principale statistique de la nuit. Après une baisse de 1,4 % en octobre, les économistes attendaient une hausse de 1,2 %.\n\nLes ventes au détail ralentissent aussi : +2,2 % sur un an, après +3,7 % en octobre. Le gouvernement japonais parle d'une pause dans la reprise de la consommation. Au troisième trimestre, l'économie avait déjà reculé de 0,8 % en rythme annuel.\n\nLes industriels restent optimistes. Ils prévoient +2,4 % en décembre et +13,6 % en janvier. Il s'agit de leurs propres projections, donc à prendre avec prudence.\n\nAvec les profits chinois publiés dimanche, le tableau de l'Asie est assez clair : l'électronique tire l'activité, le reste avance peu. Cela rend la région plus sensible à la loi américaine sur les puces.\n\nLa semaine sera calme en Europe. La zone euro publie mercredi sa masse monétaire, et rien d'important n'est prévu le 1er janvier.\n\nPour vous : pour un client exportateur vers l'Asie, une hausse globale des ventes peut cacher un seul moteur. Demandez le détail par secteur avant d'accepter une prévision de croissance.",
+      "en": "This is the main data release of the night. After a 1.4% fall in October, economists expected a 1.2% rise.\n\nRetail sales are also slowing: +2.2% year on year, after +3.7% in October. The Japanese government speaks of a pause in the consumption recovery. In the third quarter, the economy had already shrunk at an annual rate of 0.8%.\n\nManufacturers remain optimistic. They forecast +2.4% in December and +13.6% in January. These are their own projections, so treat them with caution.\n\nTogether with the Chinese profits published on Sunday, the picture in Asia is fairly clear: electronics drives activity, the rest is barely moving. That makes the region more sensitive to the US chip law.\n\nThe week will be quiet in Europe. The euro area publishes its money supply on Wednesday, and nothing major is due on January 1.\n\nFor you: for a client exporting to Asia, an overall rise in sales can hide a single driver. Ask for the breakdown by sector before accepting a growth forecast."
      },
      "src": [
       {
-       "n": "Reuters via Yahoo Finance, 27 décembre",
-       "u": "https://finance.yahoo.com/economy/articles/chinas-industrial-profit-growth-slows-024207349.html"
+       "n": "Yahoo Finance, 27 décembre",
+       "u": "https://finance.yahoo.com/economy/articles/japan-factory-output-retail-sales-005701687.html"
       },
       {
-       "n": "Xinhua, 27 décembre",
-       "u": "https://english.news.cn/20261227/62c8170e9b4a40c2ab32bc020177f72f/c.html"
+       "n": "Reuters via KELO",
+       "u": "https://kelo.com/2026/12/27/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/"
+      },
+      {
+       "n": "ABC Bourse, agenda",
+       "u": "https://www.abcbourse.com/marches/stats_eco"
       }
      ]
     },
     {
      "h": {
-      "fr": "France : les défaillances d'entreprises restent proches du record",
-      "en": "France: business failures stay close to the record"
+      "fr": "1er janvier : ce qui change pour le budget des ménages français",
+      "en": "January 1: what changes for French household budgets"
      },
      "s": {
-      "fr": "La Banque de France en compte 71 153 sur un an à fin octobre, soit 4,5 % de plus. Il n'y a pas de nouvelle statistique ce week-end.",
-      "en": "The Banque de France counts 71,153 over the year to the end of October, up 4.5%. There is no new statistic this weekend."
+      "fr": "Timbres, gaz et assurances augmentent vendredi. Les règles du cumul emploi-retraite et des loyers impayés changent aussi.",
+      "en": "Stamps, gas and insurance go up on Friday. Rules on working in retirement and unpaid rent also change."
      },
      "d": {
-      "fr": "Ces chiffres ont été publiés le 4 décembre. Ils sont utiles juste avant la clôture, car ils montrent où se trouve le risque de ne pas être payé.\n\nLe total ne bouge presque plus d'un mois à l'autre : il était de 71 139 à fin septembre. Mais les plus grandes structures sont de plus en plus touchées :\n• Petites entreprises : +14,9 %.\n• Moyennes entreprises : +5,5 %, soit 500 cas.\n• Entreprises de taille intermédiaire et grandes entreprises : 60 cas, contre 48 un an plus tôt.\n\nPar secteur, l'hébergement et la restauration augmentent de 9,8 %, les services aux entreprises de 8,1 % et le commerce de 4,6 %. La construction recule de 3,5 %, tout en restant le secteur le plus touché en nombre, avec 14 261 cas.\n\nL'année 2027 ne s'annonce pas facile. Allianz Research prévoit 0,4 % de croissance en France, après 0,2 % en 2026.\n\nPour vous : regardez les créances clients par taille et par secteur, et pas seulement par ancienneté. Un taux de perte calculé sur 2024 ou 2025 peut être trop bas. Si un client fait faillite en janvier, cela confirme le plus souvent une difficulté déjà présente au 31 décembre. Il faut alors ajuster la dépréciation dans les comptes 2026.",
-      "en": "These figures were published on December 4. They are useful just before year-end, because they show where the risk of not being paid lies.\n\nThe total has almost stopped moving from month to month: it was 71,139 at the end of September. But larger businesses are increasingly affected:\n• Small companies: +14.9%.\n• Medium-sized companies: +5.5%, or 500 cases.\n• Mid-caps and large companies: 60 cases, against 48 a year earlier.\n\nBy sector, hotels and restaurants are up 9.8%, business services 8.1% and trade 4.6%. Construction is down 3.5%, while remaining the most affected sector in number, with 14,261 cases.\n\n2027 does not look easy. Allianz Research forecasts 0.4% growth in France, after 0.2% in 2026.\n\nFor you: look at trade receivables by size and sector, not only by age. A loss rate calculated on 2024 or 2025 may be too low. If a customer goes bankrupt in January, this usually confirms a difficulty that already existed at December 31. The impairment must then be adjusted in the 2026 accounts."
+      "fr": "Les principaux changements, selon Ouest-France :\n• La Poste : +6,73 % en moyenne. La lettre verte passe de 1,52 € à 1,67 €, et le recommandé de 6,11 € à 6,47 €.\n• Gaz : environ 12 € de plus par facture en moyenne, seulement pour les contrats dont le prix suit le prix repère. Les offres à prix fixe ne bougent pas.\n• Assurances : la contribution au fonds d'aide aux victimes du terrorisme passe de 6,50 € à 8,50 € par an.\n• Loyers : un impayé est reconnu dès 450 € de dette ou trois mois de retard, contre deux fois le loyer auparavant.\n• Retraite : pour les nouvelles pensions, la moitié des revenus d'activité au-delà de 7 000 € bruts par an est déduite de la pension. Le cumul complet reste possible après 67 ans.\n• Médaille du travail : la prime versée par l'employeur n'est plus exonérée d'impôt.\n\nCes mesures ne dépendent pas toutes du budget 2027. Celles qui en font partie attendent encore le Conseil constitutionnel.\n\nPour vous : deux points touchent la paie de vos clients. La prime liée à la médaille du travail devient imposable, et les salariés retraités embauchés en 2027 peuvent travailler moins à cause de la nouvelle règle. Vérifiez que le logiciel de paie est à jour en janvier.",
+      "en": "The main changes, according to Ouest-France:\n• Post: +6.73% on average. The standard letter goes from €1.52 to €1.67, and registered mail from €6.11 to €6.47.\n• Gas: about €12 more per bill on average, only for contracts linked to the reference price. Fixed-price offers do not change.\n• Insurance: the contribution to the fund for victims of terrorism goes from €6.50 to €8.50 a year.\n• Rent: arrears are recognised from €450 of debt or three months late, against twice the rent before.\n• Pensions: for new pensions, half of earnings above €7,000 gross a year is deducted from the pension. Full combination remains possible after age 67.\n• Long-service medal: the bonus paid by the employer is no longer exempt from tax.\n\nThese measures do not all depend on the 2027 budget. Those that do are still waiting for the Constitutional Council.\n\nFor you: two points affect your clients' payroll. The long-service bonus becomes taxable, and retirees hired in 2027 may work less because of the new rule. Check that payroll software is up to date in January."
      },
      "src": [
       {
-       "n": "Le Journal des Entreprises, 9 décembre",
-       "u": "https://www.lejournaldesentreprises.com/article/la-banque-de-france-recense-71153-defaillances-dentreprises-sur-douze-mois-2148959"
-      },
-      {
-       "n": "France Épargne, détail par taille",
-       "u": "https://www.france-epargne.fr/news/defaillances-dentreprises-palier-a-71-153-fin-octobre-les-eti-en-hausse-de-25-sur-un-an"
-      },
-      {
-       "n": "Banque de France, fin septembre",
-       "u": "https://www.banque-france.fr/en/statistics/compagnies/business-failures-france-2026-09"
-      },
-      {
-       "n": "Allianz Research, 16 décembre",
-       "u": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+       "n": "Ouest-France, 23 décembre",
+       "u": "https://www.ouest-france.fr/economie/consommation/prix-du-gaz-loyers-impayes-prix-du-timbre-et-des-colis-carte-dinvalidite-ce-qui-change-a-partir-du-1er-janvier-2027-2667d1de-fde4-11f1-83ca-55352d6cd7ec"
       }
      ]
     }
@@ -562,53 +587,65 @@
    "items": [
     {
      "h": {
-      "fr": "Gaz : le prix baisse pour la sixième semaine, malgré des stocks faibles",
-      "en": "Gas: price falls for a sixth week, despite low stocks"
+      "fr": "Pétrole : le Brent reste près de 91 $ malgré les attaques du week-end",
+      "en": "Oil: Brent stays near $91 despite the weekend's attacks"
      },
      "s": {
-      "fr": "Le gaz européen a fini jeudi à 63,87 € le mégawattheure, en baisse de 11 % sur la semaine. Les réserves sont pleines à 54,7 %, contre 73 % en moyenne à cette date.",
-      "en": "European gas ended Thursday at €63.87 per megawatt-hour, down 11% on the week. Storage is 54.7% full, against a 73% average for this date."
+      "fr": "Le baril valait environ 90,64 $ ce matin, presque sans changement. L'espoir de discussions avec l'Iran compense la peur d'une coupure.",
+      "en": "A barrel was worth about $90.64 this morning, almost unchanged. Hopes of talks with Iran offset fears of a disruption."
      },
      "d": {
-      "fr": "La situation peut surprendre : le prix baisse alors que les réserves sont basses. En Allemagne, elles ne sont pleines qu'à 44,1 %, contre 60,6 % il y a un an.\n\nDeux forces s'opposent pour les prochaines semaines.\n\nCe qui peut faire remonter les prix :\n• L'interdiction du GNL russe sous contrat long, le 1er janvier.\n• Les exportations du Qatar, réduites à environ la moitié de leur niveau d'avant-guerre.\n• Une vague de froid.\n\nCe qui peut les contenir :\n• L'offre américaine. Les stocks de gaz des États-Unis dépassent de 6,6 % leur moyenne sur cinq ans.\n• Une demande industrielle faible en Europe, ce qui est notre lecture au vu de la conjoncture.\n\nLe Qatar a aussi accepté d'acheter sept millions de tonnes par an de GNL américain, mais les livraisons ne commenceront qu'en 2030 ou 2031.\n\nPour vous : l'été prochain, l'Europe devra acheter beaucoup de gaz pour remplir ses réserves. Pour un client industriel, comparez le prix du contrat 2027 avec celui du budget, et vérifiez la part couverte. Les couvertures doivent être évaluées avec les prix du 31 décembre, pas avec ceux d'un arrêté fait plus tôt dans le mois.",
-      "en": "The situation may seem surprising: prices are falling while stocks are low. In Germany, storage is only 44.1% full, against 60.6% a year ago.\n\nTwo forces will pull in opposite directions in the coming weeks.\n\nWhat could push prices up:\n• The ban on Russian LNG under long-term contracts, on January 1.\n• Qatar's exports, cut to about half of their pre-war level.\n• A cold spell.\n\nWhat could contain them:\n• US supply. US gas stocks are 6.6% above their five-year average.\n• Weak industrial demand in Europe, which is our reading of the economic situation.\n\nQatar has also agreed to buy seven million tonnes a year of US LNG, but deliveries will only start in 2030 or 2031.\n\nFor you: next summer, Europe will have to buy a lot of gas to refill its storage. For an industrial client, compare the 2027 contract price with the one in the budget, and check the hedged share. Hedges must be valued at December 31 prices, not those of an earlier cut-off in the month."
+      "fr": "Il s'agit de la première cotation depuis jeudi, où le Brent avait fini à 90,80 $. Dans la nuit, il est monté jusqu'à environ 91,10 $ avant de redescendre.\n\nCe qui soutient les prix : les pétroliers touchés près de l'Arabie saoudite et d'Ormuz, et les attaques revendiquées par les Houthis. Ce qui les freine : la proposition américaine de discussions directes, une hausse surprise des stocks américains et la perspective d'une offre trop abondante en 2027.\n\nSur un an, le Brent gagne environ 47 %.\n\nAttention au calendrier cette semaine :\n• Le contrat de février expire mercredi 30 décembre.\n• Le 31, ce sera donc le contrat de mars qui servira de référence. Il est moins cher : AP le donnait à 88,24 $ ce matin.\n\nL'or baisse : autour de 3 610 $ l'once, soit -0,8 %. Il perd environ 16 % cette année. La hausse attendue des taux américains pèse sur lui, car l'or ne rapporte pas d'intérêts.\n\nPour vous : c'est le piège classique de la clôture. Si un client utilise 90 $ parce qu'il a gardé le contrat de février, son prix au 31 décembre est faux d'environ 2,50 $. Demandez la capture du cours, avec la date et l'échéance.",
+      "en": "This is the first trading since Thursday, when Brent ended at $90.80. Overnight it rose to about $91.10 before easing back.\n\nWhat supports prices: the tankers hit near Saudi Arabia and Hormuz, and the attacks claimed by the Houthis. What holds them back: the US offer of direct talks, a surprise rise in US stocks and the prospect of too much supply in 2027.\n\nOver a year, Brent is up about 47%.\n\nWatch the calendar this week:\n• The February contract expires on Wednesday December 30.\n• On the 31st, the March contract will therefore be the reference. It is cheaper: AP gave it at $88.24 this morning.\n\nGold is falling: around $3,610 an ounce, down 0.8%. It has lost about 16% this year. The expected rise in US rates weighs on it, because gold pays no interest.\n\nFor you: this is a classic closing trap. If a client uses $90 because it kept the February contract, its December 31 price is wrong by about $2.50. Ask for a record of the price, with the date and the contract month."
      },
      "src": [
       {
-       "n": "Morgan Downey, 26 décembre",
-       "u": "https://commoditynews.morgandowney.com/news"
+       "n": "Trading Economics, Brent",
+       "u": "https://tradingeconomics.com/commodity/brent-crude-oil"
       },
       {
-       "n": "Global Oil Shock, stocks allemands",
-       "u": "https://globaloilshock.com/en/news/oil-price-week-52-2026/"
+       "n": "HDFC Sky, 28 décembre",
+       "u": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push"
       },
       {
-       "n": "Iran International, Qatar",
-       "u": "https://www.iranintl.com/en/liveblog/202612267802"
+       "n": "Global Oil Shock, calendrier",
+       "u": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+      },
+      {
+       "n": "AP via ClickOrlando",
+       "u": "https://www.clickorlando.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+      },
+      {
+       "n": "Trading Economics, or",
+       "u": "https://tradingeconomics.com/commodity/gold"
       }
      ]
     },
     {
      "h": {
-      "fr": "Pétrole : 11 dollars de hausse en une semaine, puis un reflux",
-      "en": "Oil: an $11 rise in a week, then a pullback"
+      "fr": "Gaz : la France aborde janvier avec des stocks à moitié pleins",
+      "en": "Gas: France enters January with storage half full"
      },
      "s": {
-      "fr": "Le Brent est passé de 83,17 $ le 15 décembre à 93,90 $ le 22, avant de finir à 90,80 $ jeudi. La cotation reprend lundi.",
-      "en": "Brent went from $83.17 on December 15 to $93.90 on December 22, before ending at $90.80 on Thursday. Trading resumes on Monday."
+      "fr": "Les réserves françaises étaient à 51 % le 22 décembre, sous la moyenne européenne. Le prix baisse quand même depuis six semaines.",
+      "en": "French storage was at 51% on December 22, below the European average. The price has still been falling for six weeks."
      },
      "d": {
-      "fr": "Les attaques contre les navires ont fait monter les prix. Le 22 décembre, Donald Trump a dit qu'il n'avait pas de projet militaire immédiat contre l'Iran, et le Brent a perdu plus de 3 $ le lendemain. Le pétrole américain a fini jeudi à 80,93 $.\n\nPendant le week-end, des cotations indicatives donnaient le Brent autour de 91 $, donc sans grand mouvement. Elles datent de samedi et ne tiennent pas compte de la mort du chef militaire du Hezbollah, confirmée dans la nuit.\n\nIl faut faire attention à un piège : le contrat change de mois. Certains sites affichent 88,22 $ pour le 24 décembre, car ils sont passés au contrat de mars. Le contrat de février a bien fini à 90,80 $.\n\nPar ailleurs, le canal de Panama réduit à partir d'aujourd'hui la profondeur autorisée pour les plus gros navires, de 50 à 49 pieds. Ils devront donc parfois charger moins.\n\nCôté métaux, l'or était affiché à 3 648,70 $ l'once vendredi, selon le site Morgan Downey. À Shanghai, le cuivre a gagné 1,5 % sur la semaine.\n\nPour vous : dans un dossier de clôture, notez toujours l'échéance du contrat à côté du prix. L'écart entre février et mars est ici de 2,58 $, soit près de 3 %. Sur un stock important, cela peut dépasser le seuil de signification.",
-      "en": "Attacks on ships pushed prices up. On December 22, Donald Trump said he had no immediate military plans against Iran, and Brent lost more than $3 the next day. US crude ended Thursday at $80.93.\n\nOver the weekend, indicative quotes put Brent around $91, so with little change. They date from Saturday and do not reflect the death of Hezbollah's military chief, confirmed overnight.\n\nBeware of one trap: the contract is changing month. Some sites show $88.22 for December 24, because they have moved to the March contract. The February contract did end at $90.80.\n\nSeparately, the Panama Canal is cutting the depth allowed for the largest ships from today, from 50 to 49 feet. They will sometimes have to carry less.\n\nIn metals, gold was quoted at $3,648.70 an ounce on Friday, according to the Morgan Downey site. In Shanghai, copper gained 1.5% on the week.\n\nFor you: in a year-end file, always note the contract month next to the price. The gap between February and March is $2.58 here, or nearly 3%. On a large inventory, that can exceed materiality."
+      "fr": "Les niveaux de remplissage au 22 décembre :\n• Union européenne : 54,95 %, contre 64,46 % en moyenne sur dix ans.\n• Italie : 71,27 %.\n• Autriche : 51,64 %.\n• France : 51,07 %.\n• Allemagne : 44,26 %.\n\nJeudi, le gaz européen a fini à 63,87 € le mégawattheure, en baisse d'environ 11 % sur la semaine. Le temps est doux et les arrivées de gaz américain par bateau sont proches de leur record. Le prix reste pourtant plus du double de celui d'il y a un an.\n\nL'échéance de la semaine est vendredi : l'Union interdit le gaz liquéfié russe acheté sous contrat long. Certaines livraisons russes ont été avancées avant cette date, donc l'offre actuelle paraît peut-être meilleure qu'elle ne le sera en janvier.\n\nBruxelles a aussi assoupli l'objectif de stockage. Le niveau de 90 % peut être atteint à tout moment entre le 1er octobre et le 1er décembre.\n\nPour vous : un client industriel qui a signé en novembre a sans doute payé plus cher qu'aujourd'hui. Regardez si son contrat 2027 est devenu défavorable par rapport au prix du 31 décembre, et si une provision ou une information en annexe est nécessaire.",
+      "en": "Storage levels on December 22:\n• European Union: 54.95%, against a ten-year average of 64.46%.\n• Italy: 71.27%.\n• Austria: 51.64%.\n• France: 51.07%.\n• Germany: 44.26%.\n\nOn Thursday, European gas ended at €63.87 per megawatt-hour, down about 11% on the week. The weather is mild and arrivals of US gas by ship are close to a record. The price is still more than double that of a year ago.\n\nThis week's deadline is Friday: the Union bans Russian liquefied gas bought under long-term contracts. Some Russian deliveries were brought forward before that date, so current supply may look better than it will in January.\n\nBrussels has also eased the storage target. The 90% level can be reached at any time between October 1 and December 1.\n\nFor you: an industrial client that signed in November probably paid more than today's price. Check whether its 2027 contract has become unfavourable against the December 31 price, and whether a provision or a disclosure is needed."
      },
      "src": [
       {
-       "n": "Global Oil Shock, semaine 52",
-       "u": "https://globaloilshock.com/en/news/oil-price-week-52-2026/"
+       "n": "The Private Banker, 26 décembre",
+       "u": "https://leprivatebanker.com/2026/12/26/eu-gas-storage-slips-to-54-95-a-record-low-for-late-december-even-as-dutch-ttf-falls-to-e64-75-on-a-sixth-weekly-loss/"
       },
       {
        "n": "Morgan Downey, 26 décembre",
        "u": "https://commoditynews.morgandowney.com/news"
+      },
+      {
+       "n": "Financial Markets, livraisons avancées",
+       "u": "https://www.financialmarkets.com/article/european-gas-fell-7-monday-as-storage-keeps-draining-the-ban-on-long-term-russia"
       }
      ]
     }
@@ -623,33 +660,57 @@
    "items": [
     {
      "h": {
-      "fr": "Crédit immobilier : le taux maximum légal monte à 5,53 % au 1er janvier",
-      "en": "Mortgages: the legal maximum rate rises to 5.53% on January 1"
+      "fr": "DPE : environ 300 000 logements vont sortir des passoires thermiques vendredi",
+      "en": "Energy ratings: about 300,000 homes will leave France's worst classes on Friday"
      },
      "s": {
-      "fr": "Les nouveaux taux d'usure sont parus au Journal officiel ce dimanche. Pour 20 ans et plus, le plafond passe de 5,40 % à 5,53 %.",
-      "en": "France's new maximum lending rates were published in the Official Journal this Sunday. For 20 years and more, the cap goes from 5.40% to 5.53%."
+      "fr": "Le calcul devient plus favorable aux logements chauffés à l'électricité. La nouvelle étiquette s'obtient en ligne, gratuitement et sans nouvelle visite.",
+      "en": "The calculation becomes more favourable to homes heated with electricity. The new label is available online, free and without a new visit."
      },
      "d": {
-      "fr": "Le taux d'usure est le taux maximum qu'une banque peut appliquer, tout compris : intérêts, assurance et frais. Il est revu chaque trimestre. Notre brief d'hier ne l'avait pas encore.\n\nLes plafonds au 1er janvier, avec l'ancien niveau entre parenthèses :\n• Moins de 10 ans : 4,13 % (4,09 %).\n• De 10 à moins de 20 ans : 4,73 % (4,68 %).\n• 20 ans et plus : 5,53 % (5,40 %).\n• Taux variable : 5,76 % (5,52 %).\n• Prêt relais : 6,64 % (6,49 %).\n\nLe taux moyen sur 20 ans est de 3,80 % hors assurance, selon Meilleurtaux. La marge est donc confortable pour la plupart des dossiers. Elle peut manquer pour un emprunteur âgé, dont l'assurance coûte cher.\n\nLes taux devraient continuer à monter. L'observatoire du groupe BPCE prévoit un taux moyen de 4,25 % au troisième trimestre 2027, contre 3,55 % fin 2026, toutes durées confondues. Pretto voit environ 4 % sur 20 ans dès le premier trimestre. Ce sont des prévisions de professionnels du crédit.\n\nPour vous : si un projet est déjà bien avancé, attendre une baisse début 2027 paraît risqué au vu de ces prévisions. Comparez l'assurance de la banque avec une offre extérieure : c'est souvent le moyen le plus simple de réduire le coût total.",
-      "en": "The usury rate is the maximum a bank can charge, all included: interest, insurance and fees. It is reviewed every quarter. Yesterday's brief did not have it yet.\n\nThe caps on January 1, with the previous level in brackets:\n• Under 10 years: 4.13% (4.09%).\n• 10 to under 20 years: 4.73% (4.68%).\n• 20 years and more: 5.53% (5.40%).\n• Variable rate: 5.76% (5.52%).\n• Bridge loan: 6.64% (6.49%).\n\nThe average 20-year rate is 3.80% before insurance, according to Meilleurtaux. The margin is therefore comfortable for most applications. It can be too thin for an older borrower whose insurance is expensive.\n\nRates should keep rising. BPCE group's observatory forecasts an average rate of 4.25% in the third quarter of 2027, against 3.55% at the end of 2026, all durations combined. Pretto sees about 4% over 20 years from the first quarter. These are forecasts by lending professionals.\n\nFor you: if a project is already well advanced, waiting for a fall in early 2027 looks risky given these forecasts. Compare the bank's insurance with an outside offer: it is often the simplest way to cut the total cost."
+      "fr": "Au 1er janvier, le coefficient appliqué à l'électricité passe de 1,9 à 1,7 dans le diagnostic de performance énergétique. La consommation calculée baisse donc sur le papier. Aucun logement ne sera moins bien classé, et la plupart gardent leur étiquette.\n\nLe gain concerne surtout les logements classés F ou G qui se chauffent à l'électricité. On comptait 3,2 millions de passoires parmi les résidences principales au 1er janvier 2025.\n\nLa démarche est simple : il faut entrer le numéro du diagnostic sur le site de l'Ademe et télécharger une attestation. Elle vaut pour une vente comme pour une location.\n\nLe calendrier des interdictions de louer ne change pas :\n• Classe G : depuis le 1er janvier 2025.\n• Classe F : au 1er janvier 2028.\n• Classe E : au 1er janvier 2034.\nLe loyer d'un logement F ou G reste aussi gelé.\n\nGagner une classe donne du temps, mais ne rend pas le logement moins cher à chauffer.\n\nPour vous : si vous visitez un bien chauffé à l'électricité, demandez l'attestation à partir de vendredi. Elle peut servir au vendeur pour défendre son prix. Pour un client propriétaire d'immeubles, le changement de classe peut modifier la valeur estimée et le montant des travaux prévus.",
+      "en": "On January 1, the factor applied to electricity in the French energy rating goes from 1.9 to 1.7. Calculated consumption therefore falls on paper. No home will be rated lower, and most keep their label.\n\nThe gain mainly concerns homes rated F or G that are heated with electricity. There were 3.2 million homes in these worst classes among main residences on January 1, 2025.\n\nThe process is simple: enter the rating number on the website of Ademe, the energy agency, and download a certificate. It is valid for a sale or a rental.\n\nThe calendar of rental bans does not change:\n• Class G: since January 1, 2025.\n• Class F: from January 1, 2028.\n• Class E: from January 1, 2034.\nThe rent of an F or G home also remains frozen.\n\nMoving up a class buys time, but does not make the home cheaper to heat.\n\nFor you: if you visit a home heated with electricity, ask for the certificate from Friday. The seller may use it to defend the price. For a client that owns buildings, a change of class can alter the estimated value and the planned works."
      },
      "src": [
       {
-       "n": "Stéphane Larue, 27 décembre",
-       "u": "https://stephanelarue.com/taux-dusure-2027-le-plafond-sur-20-ans-et-plus-monte-a-553-des-janvier/"
+       "n": "MoneyVox, 27 décembre",
+       "u": "https://www.moneyvox.fr/immobilier/actualites/110281/dpe-ce-qui-change-pour-le-calcul-du-diagnostic-de-performance-energetique-a-partir-du-1er-janvier-2027"
       },
       {
-       "n": "Creditnews, 24 décembre",
-       "u": "https://www.creditnews.fr/taux-dusure-au-1er-janvier-2027-pourquoi-cette-hausse-pourrait-faciliter-certains-credits-immobiliers-et-rachats-de-credits/"
+       "n": "Ouest-France, 23 décembre",
+       "u": "https://www.ouest-france.fr/economie/consommation/prix-du-gaz-loyers-impayes-prix-du-timbre-et-des-colis-carte-dinvalidite-ce-qui-change-a-partir-du-1er-janvier-2027-2667d1de-fde4-11f1-83ca-55352d6cd7ec"
       },
       {
-       "n": "MySweetImmo, taux et prévisions",
+       "n": "Logio, calendrier",
+       "u": "https://www.logio.fr/blog/dpe-2027-coefficient-electricite-1-7-bailleur/"
+      }
+     ]
+    },
+    {
+     "h": {
+      "fr": "Acheter maintenant ou attendre : la baisse des prix ne compenserait pas la hausse des taux",
+      "en": "Buy now or wait: falling prices would not offset rising rates"
+     },
+     "s": {
+      "fr": "BPCE prévoit des prix en baisse de 2,5 % fin 2027, mais un taux moyen à 4,25 %. Pour 250 000 €, attendre coûterait 62 € de plus par mois.",
+      "en": "BPCE expects prices to fall 2.5% by the end of 2027, but an average rate of 4.25%. For €250,000, waiting would cost €62 more a month."
+     },
+     "d": {
+      "fr": "Ces prévisions datent du 1er décembre. Le site Jechange en a tiré un calcul pour un achat de 250 000 € financé en totalité sur 25 ans, hors assurance :\n• Achat fin 2026 à 3,55 % : 1 258 € par mois.\n• Achat à l'été 2027, prix en baisse de 2,5 %, taux à 4,25 % : 1 320 € par mois.\n• Il faudrait une baisse des prix de 7,1 % pour garder la même mensualité.\n\nLes notaires voient aussi des prix en légère baisse. Fin janvier 2027, ils seraient inférieurs de 1,4 % sur un an pour les appartements et de 1,6 % pour les maisons. Le neuf va plus mal : 52 900 appartements vendus en un an, soit 15 % de moins.\n\nAujourd'hui, le taux moyen sur 20 ans est de 3,80 % selon Meilleurtaux, contre 3,70 % en novembre.\n\nCe calcul a ses limites. Il suppose que les prévisions se réalisent, et il ne tient pas compte d'une négociation sur le prix.\n\nPour vous : attendre une baisse des prix n'a de sens que si vous pensez que les taux ne monteront pas autant. Si vous avez un projet, négocier 5 % sur le prix maintenant rapporterait davantage que la baisse moyenne attendue sur un an.",
+      "en": "These forecasts date from December 1. The Jechange website used them for a €250,000 purchase, fully financed over 25 years, excluding insurance:\n• Buying at the end of 2026 at 3.55%: €1,258 a month.\n• Buying in summer 2027, price down 2.5%, rate at 4.25%: €1,320 a month.\n• Prices would have to fall 7.1% to keep the same monthly payment.\n\nNotaries also expect slightly lower prices. At the end of January 2027, they would be down 1.4% year on year for flats and 1.6% for houses. New homes are doing worse: 52,900 flats sold in a year, down 15%.\n\nToday, the average 20-year rate is 3.80% according to Meilleurtaux, against 3.70% in November.\n\nThis calculation has limits. It assumes the forecasts come true, and it ignores any negotiation on price.\n\nFor you: waiting for lower prices only makes sense if you think rates will not rise that much. If you have a project, negotiating 5% off now would bring more than the average fall expected over a year."
+     },
+     "src": [
+      {
+       "n": "Jechange, calcul BPCE",
+       "u": "https://www.jechange.fr/credit/news/acheter-2027-prix-baisse-2-5-pourcent-credit-immobilier-4-25-pourcent-calcul-bpce"
+      },
+      {
+       "n": "MySweetImmo, notaires, 16 décembre",
+       "u": "https://www.mysweetimmo.com/2026/12/16/marche-immobilier-2027-previsions-notaires/"
+      },
+      {
+       "n": "MySweetImmo, taux",
        "u": "https://www.mysweetimmo.com/taux-immobilier/"
-      },
-      {
-       "n": "Pretto, prévisions 2027",
-       "u": "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2027/"
       }
      ]
     }
@@ -664,29 +725,45 @@
    "items": [
     {
      "h": {
-      "fr": "IASB : la réforme des provisions est bouclée, pour application en 2029",
-      "en": "IASB: the provisions reform is settled, to apply from 2029"
+      "fr": "Clôture 2026 : les points que l'AMF va regarder",
+      "en": "2026 closing: what the AMF will look at"
      },
      "s": {
-      "fr": "Lors de sa réunion de décembre, l'IASB a décidé de finaliser ses changements sur IAS 37. Le texte est attendu au deuxième trimestre 2027.",
-      "en": "At its December meeting, the IASB decided to finalise its changes to IAS 37. The text is expected in the second quarter of 2027."
+      "fr": "Il n'y a pas de nouveau texte ce week-end. À trois jours de la clôture, voici un rappel des recommandations publiées en octobre.",
+      "en": "There is no new text this weekend. Three days before the closing date, here is a reminder of the recommendations published in October."
      },
      "d": {
-      "fr": "Il n'y a pas de nouveau texte ce week-end. Ce point revient sur la réunion des 7 au 9 décembre, dont les décisions préparent les prochaines années.\n\n• Provisions (IAS 37) : les 13 membres ont voté pour finaliser le projet sans nouvelle consultation. Il s'appliquerait aux exercices ouverts à partir du 1er janvier 2029, avec une application anticipée possible.\n• Impôts proches de l'impôt sur les bénéfices (IFRS 18) : un projet publié le 10 décembre propose de classer dans la ligne « impôts » les taxes qui remplacent directement l'impôt sur les bénéfices. Elles auraient leur propre ligne et une explication en annexe. Les commentaires sont ouverts jusqu'au 9 avril 2027.\n• Tableau de flux (IAS 7) : l'IASB propose de supprimer la règle qui permet de classer certains impôts en investissement ou en financement. Ce n'est encore qu'une décision provisoire.\n• Coût amorti (IFRS 9) : quand les flux d'un prêt changent, on ajusterait d'abord sa valeur brute, puis on calculerait les pertes attendues.\n\nLe rappel le plus urgent reste IFRS 18, qui s'applique dès vendredi, avec un exercice 2026 à retraiter pour comparaison.\n\nPour vous : rien ne change pour les comptes 2026. Demandez en revanche aux clients en IFRS où en est leur compte de résultat 2026 au nouveau format. Ceux qui publient un résultat trimestriel ou semestriel en auront besoin en premier.",
-      "en": "There is no new text this weekend. This item looks back at the meeting of December 7 to 9, whose decisions prepare the coming years.\n\n• Provisions (IAS 37): all 13 members voted to finalise the project without a new consultation. It would apply to financial years starting on or after January 1, 2029, with early application allowed.\n• Taxes close to income tax (IFRS 18): a draft published on December 10 proposes to classify taxes that directly replace income tax in the \"income taxes\" category. They would have their own line and an explanation in the notes. Comments are open until April 9, 2027.\n• Cash flow statement (IAS 7): the IASB proposes to remove the rule that allows some taxes to be classified as investing or financing. This is only a tentative decision so far.\n• Amortised cost (IFRS 9): when the cash flows of a loan change, its gross value would be adjusted first, then expected losses calculated.\n\nThe most urgent reminder is still IFRS 18, which applies from Friday, with 2026 to be restated for comparison.\n\nFor you: nothing changes for the 2026 accounts. But ask IFRS clients how far they have got with their 2026 income statement in the new format. Those publishing quarterly or half-year results will need it first."
+      "fr": "Le document de l'AMF, le gendarme boursier français, date du 13 octobre. Nous nous appuyons sur le résumé du cabinet Alarys, car le texte officiel n'était pas accessible ce matin.\n\nTrois priorités : les risques géopolitiques, les restructurations et le balisage électronique des capitaux propres.\n\nLes points les plus concrets :\n• Taxe carbone aux frontières : une provision est à prévoir dès la clôture 2026 pour les importations de 2026 (acier, ciment, aluminium, engrais, hydrogène, électricité). Les certificats ne s'achètent qu'à partir du 1er février 2027, mais la dette existe déjà. Cela vaut en IFRS et dans les comptes sociaux.\n• IFRS 18 : une phrase générale ne suffit plus. Il faut expliquer les effets, et les chiffrer si les données sont fiables.\n• Clauses bancaires : décrire celles de chaque emprunt important. Une clause non respectée à la clôture fait passer la dette à court terme, même si la banque donne son accord après.\n• Trésorerie bloquée : indiquer les pays concernés et la durée prévue.\n• Restructurations : donner la nature et le montant des coûts importants.\n\nPour vous : la taxe carbone est le point le plus facile à oublier. Demandez la liste des importations hors Union européenne de 2026, puis rapprochez-la des déclarations en douane.",
+      "en": "The document from the AMF, the French market regulator, dates from October 13. We rely on the summary by the firm Alarys, because the official text was not accessible this morning.\n\nThree priorities: geopolitical risks, restructurings and the electronic tagging of equity.\n\nThe most concrete points:\n• Carbon border tax: a provision is needed at the 2026 closing for 2026 imports (steel, cement, aluminium, fertiliser, hydrogen, electricity). Certificates can only be bought from February 1, 2027, but the liability already exists. This applies under IFRS and in statutory accounts.\n• IFRS 18: a general sentence is no longer enough. The effects must be explained, and quantified if the data are reliable.\n• Bank covenants: describe those of each significant loan. A covenant breached at the closing date makes the debt current, even if the bank agrees to a waiver later.\n• Trapped cash: state the countries concerned and the expected duration.\n• Restructurings: give the nature and amount of significant costs.\n\nFor you: the carbon tax is the easiest point to miss. Ask for the list of 2026 imports from outside the European Union, then reconcile it with customs declarations."
      },
      "src": [
       {
-       "n": "IFRS, IASB Update de décembre",
-       "u": "https://www.ifrs.org/news-and-events/updates/iasb/2026/iasb-update-december-2026/"
+       "n": "Alarys, synthèse",
+       "u": "https://alarys.fr/cloture-ifrs-2026-les-recommandations-de-lamf"
       },
       {
-       "n": "IFRS, projet sur IFRS 18, 10 décembre",
-       "u": "https://www.ifrs.org/news-and-events/news/2026/12/iasb-proposes-amendments-ifrs-18-presentation-tax-charges/"
-      },
+       "n": "AMF, DOC-2026-06 (texte officiel)",
+       "u": "https://www.amf-france.org/sites/institutionnel/files/private/2026-10/AMF%20DOC-2026-06.pdf"
+      }
+     ]
+    },
+    {
+     "h": {
+      "fr": "TVA : le régime simplifié disparaît vendredi pour les petites entreprises",
+      "en": "VAT: France's simplified regime ends on Friday for small companies"
+     },
+     "s": {
+      "fr": "Les entreprises concernées passent automatiquement à une déclaration trimestrielle ou mensuelle. Le seuil est d'un million d'euros de chiffre d'affaires.",
+      "en": "The companies concerned move automatically to quarterly or monthly returns. The threshold is one million euros of turnover."
+     },
+     "d": {
+      "fr": "La mesure vient de la loi de finances pour 2025, donc elle ne dépend pas du budget 2027. Il n'y a aucune démarche à faire.\n\nLes règles à partir du 1er janvier 2027 :\n• Déclaration trimestrielle (CA3) : jusqu'à 1 million d'euros de chiffre d'affaires l'année précédente, et 1,1 million en cours d'année.\n• Déclaration mensuelle : au-dessus de l'un de ces seuils, ou sur demande.\n• En cas de dépassement, la première déclaration mensuelle reprend tout depuis le début du trimestre.\n\nPour une entreprise qui clôture au 31 décembre, la dernière déclaration annuelle (CA12) porte sur 2026 et doit être déposée au plus tard le 4 mai 2027. Pour les exercices décalés, l'ancien régime continue jusqu'à la clôture de 2027.\n\nLe régime simplifié pour l'impôt sur les bénéfices, lui, ne change pas.\n\nPour vous : le premier effet se verra en trésorerie. La TVA sera payée plus souvent, au lieu de deux acomptes et d'un solde. Pour un petit client déjà fragile, ajoutez ces paiements au plan de trésorerie 2027. Au bilan 2026, vérifiez aussi que la dette de TVA correspond bien à la dernière CA12 attendue.",
+      "en": "The measure comes from the 2025 finance law, so it does not depend on the 2027 budget. No action is required.\n\nThe rules from January 1, 2027:\n• Quarterly return (CA3): up to €1 million of turnover in the previous year, and €1.1 million in the current year.\n• Monthly return: above either threshold, or on request.\n• If the threshold is crossed, the first monthly return covers everything since the start of the quarter.\n\nFor a company closing on December 31, the last annual return (CA12) covers 2026 and must be filed by May 4, 2027. For other year-ends, the old regime continues until the 2027 closing.\n\nThe simplified regime for income tax on profits does not change.\n\nFor you: the first effect will be on cash. VAT will be paid more often, instead of two instalments and a balance. For a small client that is already fragile, add these payments to the 2027 cash plan. In the 2026 balance sheet, also check that the VAT liability matches the last CA12 return expected."
+     },
+     "src": [
       {
-       "n": "Veridian Consultancy",
-       "u": "https://www.veridianconsultancy.com/knowledge-bank/iasb-december-2026-provisions-final-cash-flows-amortised-cost"
+       "n": "ComptaSek, d'après la DGFiP",
+       "u": "https://comptasek.fr/actualites/fin-regime-simplifie-tva-1er-janvier-2027"
       }
      ]
     }
@@ -701,33 +778,33 @@
    "items": [
     {
      "h": {
-      "fr": "Synthèse du 27 décembre",
-      "en": "Summary for December 27"
+      "fr": "Synthèse du 28 décembre",
+      "en": "Summary for December 28"
      },
      "s": {
-      "fr": "Porteurs : électronique, mines, services aux collectivités. En difficulté : automobile en Chine, hôtellerie-restauration en France. Sous surveillance : semi-conducteurs et immobilier.",
-      "en": "Strong: electronics, mining, utilities. Struggling: carmakers in China, hotels and restaurants in France. To watch: semiconductors and real estate."
+      "fr": "Porteurs en 2026 : énergie, santé, consommation de base. En difficulté : luxe, automobile et commerce de centre-ville en France. Sous surveillance : semi-conducteurs.",
+      "en": "Strong in 2026: energy, health care, consumer staples. Struggling: luxury, carmakers and city-centre retail in France. To watch: semiconductors."
      },
      "d": {
-      "fr": "Porteurs\n• Électronique : les profits doublent en Chine sur onze mois (+103,1 %), grâce à la demande liée à l'IA.\n• Mines : +38,3 % de profits en Chine sur la même période.\n• Services aux collectivités (électricité, eau, gaz) : le seul secteur dont l'activité devrait accélérer en 2027, selon Allianz Research.\n\nÀ surveiller\n• Semi-conducteurs, logiciels et matériel informatique : Allianz y voit le plus grand risque si l'enthousiasme pour l'IA retombe. La croissance de la technologie passerait d'environ 21 % à 12 %. La loi américaine sur les puces s'ajoute à ce risque.\n• Aéronautique : la croissance passerait d'environ 21 % à moins de 5 %.\n• Immobilier et chimie de base en Europe : parmi les plus fragiles face à la hausse des taux.\n\nEn difficulté\n• Automobile en Chine : profits en baisse de 28,5 %.\n• Hôtellerie et restauration en France : 9 995 défaillances en un an, soit 9,8 % de plus.\n• Services aux entreprises en France : 9 092 défaillances, soit 8,1 % de plus.\n\nLes prévisions d'Allianz datent du 16 décembre et portent sur l'activité, pas sur les cours de Bourse.\n\nPour vous : la technologie apparaît dans les deux colonnes, comme moteur et comme risque. C'est aussi le premier secteur du MSCI World. Votre ETF est diversifié, mais il dépend de ce thème.\n\nCette rubrique est une synthèse de sources publiques, pas une recommandation d'investissement.",
-      "en": "Strong\n• Electronics: profits doubled in China over eleven months (+103.1%), thanks to AI-related demand.\n• Mining: profits up 38.3% in China over the same period.\n• Utilities (electricity, water, gas): the only sector whose activity should speed up in 2027, according to Allianz Research.\n\nTo watch\n• Semiconductors, software and hardware: Allianz sees the greatest risk here if enthusiasm for AI fades. Growth in technology would go from about 21% to 12%. The US chip law adds to this risk.\n• Aerospace: growth would go from about 21% to under 5%.\n• Real estate and basic chemicals in Europe: among the most fragile when rates rise.\n\nStruggling\n• Carmakers in China: profits down 28.5%.\n• Hotels and restaurants in France: 9,995 failures in a year, up 9.8%.\n• Business services in France: 9,092 failures, up 8.1%.\n\nAllianz's forecasts date from December 16 and cover activity, not share prices.\n\nFor you: technology appears in both columns, as a driver and as a risk. It is also the largest sector in the MSCI World. Your ETF is diversified, but it depends on this theme.\n\nThis section is a summary of public sources, not an investment recommendation."
+      "fr": "Porteurs\n• Énergie : +42,9 % en Bourse aux États-Unis en 2026, au 9 décembre, à cause de la guerre au Moyen-Orient.\n• Santé : +21,1 %, et +11,5 % sur trois mois.\n• Consommation de base (alimentation, hygiène) : +20,7 %. Ce secteur résiste bien quand les marchés sont nerveux.\n\nÀ surveiller\n• Semi-conducteurs : la loi américaine va s'appliquer, et la Chine menace de répondre. Le secteur technologique américain avait déjà perdu 15 % en trois mois au 9 décembre, avant le rebond récent.\n• Services aux collectivités : plusieurs maisons les apprécient pour 2027, mais la hausse des taux joue contre eux.\n\nEn difficulté\n• Luxe : Hermès et LVMH perdent plus de 40 % depuis janvier, Kering près de la moitié.\n• Automobile : Stellantis perd 68 % depuis janvier.\n• Commerce de centre-ville en France : le climat des affaires est à 91, contre 101 un an plus tôt.\n\nLes avis divergent pour 2027. JPMorgan prévoit des bénéfices du S&P 500 en hausse, de 350 à 390 $ par action. BCA Research craint au contraire un retournement de l'intelligence artificielle et préfère la santé et la consommation de base.\n\nPour vous : les gagnants de 2026 sont surtout des secteurs dits défensifs, plus l'énergie. Un ETF monde les contient déjà, sans avoir à choisir.\n\nCette rubrique est une synthèse de sources publiques, pas une recommandation d'investissement.",
+      "en": "Strong\n• Energy: +42.9% on the US stock market in 2026, as of December 9, because of the war in the Middle East.\n• Health care: +21.1%, and +11.5% over three months.\n• Consumer staples (food, hygiene): +20.7%. This sector holds up well when markets are nervous.\n\nTo watch\n• Semiconductors: the US law will apply, and China is threatening to respond. The US technology sector had already lost 15% in three months as of December 9, before the recent rebound.\n• Utilities: several firms like them for 2027, but rising rates work against them.\n\nStruggling\n• Luxury: Hermès and LVMH are down more than 40% since January, and Kering almost half.\n• Carmakers: Stellantis is down 68% since January.\n• City-centre retail in France: the business climate is at 91, against 101 a year earlier.\n\nOpinions differ for 2027. JPMorgan expects S&P 500 earnings to rise from $350 to $390 a share. BCA Research instead fears a reversal in artificial intelligence and prefers health care and consumer staples.\n\nFor you: the winners of 2026 are mostly so-called defensive sectors, plus energy. A world ETF already holds them, without having to choose.\n\nThis section is a summary of public sources, not an investment recommendation."
      },
      "src": [
       {
-       "n": "Reuters via Yahoo Finance, Chine",
-       "u": "https://finance.yahoo.com/economy/articles/chinas-industrial-profit-growth-slows-024207349.html"
+       "n": "Investing.com via Yahoo Finance, 9 décembre",
+       "u": "https://finance.yahoo.com/markets/stocks/articles/equity-sectors-look-best-positioned-144042994.html"
       },
       {
-       "n": "Xinhua",
-       "u": "https://english.news.cn/20261227/62c8170e9b4a40c2ab32bc020177f72f/c.html"
+       "n": "Boursorama, 24 décembre",
+       "u": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-termine-en-hausse-avant-de-prendre-conge-pour-noel-6ca0f8b90848085204289f673e94b0ec"
       },
       {
-       "n": "Allianz Research, 16 décembre",
-       "u": "https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/economic-research/publications/specials/en/2026/december/Economic-outlook-Q4-2026-Allianz.pdf"
+       "n": "TPE Actu, climat Insee",
+       "u": "https://tpeactu.fr/2026/12/24/noel-2026-commercants-tresorerie-janvier-2027/"
       },
       {
-       "n": "France Épargne, défaillances",
-       "u": "https://www.france-epargne.fr/news/defaillances-dentreprises-palier-a-71-153-fin-octobre-les-eti-en-hausse-de-25-sur-un-an"
+       "n": "ABC News, puces",
+       "u": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
       }
      ]
     }
