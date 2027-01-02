@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "updated": "01/01/2027 06:40",
+ "date": "2027-01-02",
+ "updated": "02/01/2027 06:40",
  "figures": [
   {
    "k": {
@@ -77,49 +77,49 @@
  ],
  "essentials": [
   {
-   "fr": "Iran : Donald Trump dit que rien n'est imminent. Des explosions sont signalées dans le sud, Washington dément toute frappe.",
-   "en": "Iran: Donald Trump says nothing is imminent. Explosions are reported in the south, Washington denies any strike.",
+   "fr": "Iran : les États-Unis et Israël ont repris les frappes vendredi soir. Le guide suprême était visé, son sort n'est pas confirmé.",
+   "en": "Iran: the United States and Israel resumed strikes on Friday evening. The supreme leader was targeted, his fate is not confirmed.",
    "s": "geo"
   },
   {
-   "fr": "Pétrole : le Brent a bondi de 7 % jeudi, à 90,33 $. Il gagne environ 48 % en 2026.",
-   "en": "Oil: Brent jumped 7% on Thursday, to $90.33. It gained about 48% in 2026.",
-   "s": "mp"
-  },
-  {
-   "fr": "Taux : le dix ans américain finit l'année à 5,2 %, le français à 4,73 %.",
-   "en": "Rates: the US 10-year ends the year at 5.2%, the French one at 4.73%.",
-   "s": "taux"
-  },
-  {
-   "fr": "Bourses : le S&P 500 gagne 6,1 % en 2026 et le CAC 40 2,8 %. Réouverture lundi.",
-   "en": "Stock markets: the S&P 500 gained 6.1% in 2026 and the CAC 40 2.8%. They reopen on Monday.",
-   "s": "marches"
-  },
-  {
-   "fr": "France : Emmanuel Macron a présenté ses derniers vœux. Le budget 2027 est publié et s'applique.",
-   "en": "France: Emmanuel Macron gave his last New Year's address. The 2027 budget is published and in force.",
-   "s": "france"
-  },
-  {
-   "fr": "Paie : le plafond de la Sécurité sociale passe à 48 900 €. Le Smic ne change pas en janvier.",
-   "en": "Payroll: the Social Security ceiling rises to €48,900. The minimum wage does not change in January.",
-   "s": "eco"
-  },
-  {
-   "fr": "Ukraine : 700 prisonniers échangés jeudi. La trêve se termine ce soir à 22 h 01.",
-   "en": "Ukraine: 700 prisoners exchanged on Thursday. The truce ends tonight at 10:01 pm Paris time.",
+   "fr": "Golfe : l'Iran a riposté par des missiles sur plusieurs pays. Aucune attaque sur un site pétrolier n'était vérifiée cette nuit.",
+   "en": "Gulf: Iran hit back with missiles on several countries. No attack on an oil site had been verified overnight.",
    "s": "sanctions"
   },
   {
-   "fr": "Immobilier : le taux maximum légal d'un crédit long passe à 5,53 %, et le calcul du DPE change.",
-   "en": "Real estate: the legal maximum rate on a long mortgage rises to 5.53%, and the energy rating calculation changes.",
-   "s": "immo"
+   "fr": "Pétrole : le Brent avait fini 2026 à 90,33 $. Une forte hausse est attendue dimanche soir.",
+   "en": "Oil: Brent ended 2026 at $90.33. A sharp rise is expected on Sunday evening.",
+   "s": "mp"
   },
   {
-   "fr": "IFRS 18 commence aujourd'hui. Les comptes 2026 doivent déjà en expliquer les effets.",
-   "en": "IFRS 18 starts today. The 2026 accounts must already explain its effects.",
+   "fr": "Bourses : tout est fermé jusqu'à lundi. Le bitcoin, qui cote le week-end, perd environ 4 %.",
+   "en": "Stock markets: everything is closed until Monday. Bitcoin, which trades all weekend, is down about 4%.",
+   "s": "marches"
+  },
+  {
+   "fr": "Comptes 2026 : les frappes sont postérieures à la clôture. L'annexe doit en parler si l'effet est important.",
+   "en": "2026 accounts: the strikes came after year-end. The notes must cover them if the effect is significant.",
    "s": "compta"
+  },
+  {
+   "fr": "Ukraine : la trêve est finie, avec six civils tués selon Kiev. Des drones ont approché la capitale cette nuit.",
+   "en": "Ukraine: the truce is over, with six civilians killed according to Kyiv. Drones approached the capital overnight.",
+   "s": "sanctions"
+  },
+  {
+   "fr": "Canada : la taxe américaine sur les voitures canadiennes passera de 25 à 35 %.",
+   "en": "Canada: the US tax on Canadian cars will rise from 25% to 35%.",
+   "s": "eco"
+  },
+  {
+   "fr": "France : 1,74 million de voitures neuves vendues en 2026, soit +6,55 %. Un tiers sont électriques.",
+   "en": "France: 1.74 million new cars sold in 2026, up 6.55%. A third are electric.",
+   "s": "france"
+  },
+  {
+   "fr": "Taux : l'inflation de la zone euro sort mercredi. Le dix ans américain est à 5,2 %, le français à 4,73 %.",
+   "en": "Rates: euro zone inflation is due on Wednesday. The US 10-year yield is at 5.2%, the French at 4.73%.",
+   "s": "taux"
   }
  ],
  "sections": [
@@ -132,48 +132,44 @@
    "items": [
     {
      "h": {
-      "fr": "États-Unis : le taux à dix ans finit l'année à 5,2 %, au plus haut depuis 1999 pour un 31 décembre",
-      "en": "United States: the 10-year yield ends the year at 5.2%, the highest year-end level since 1999"
+      "fr": "Fed : la guerre en Iran reprend alors que le taux à dix ans est déjà à 5,2 %",
+      "en": "Fed: war in Iran resumes with the 10-year yield already at 5.2%"
      },
      "s": {
-      "fr": "Il a pris environ 0,14 point jeudi, avec la hausse du pétrole et le ton ferme de la Fed. Les marchés voient une nouvelle hausse le 27 janvier comme très probable.",
-      "en": "It rose about 0.14 points on Thursday, driven by higher oil and the Fed's firm tone. Markets see another hike on January 27 as very likely."
+      "fr": "Les marchés sont fermés ce week-end. Un pétrole plus cher pousserait les prix vers le haut, à trois semaines et demie de la décision de la Fed.",
+      "en": "Markets are closed this weekend. More expensive oil would push prices up, three and a half weeks before the Fed's decision."
      },
      "d": {
-      "fr": "Fin 2025, ce taux était proche de 4,2 %. Il a donc gagné environ un point en un an. C'est un changement important, car il sert de référence au crédit dans le monde entier.\n\nLe compte rendu de la Fed, publié mercredi, a pesé :\n• Presque tous ses membres jugent que d'autres hausses seront nécessaires.\n• La plupart estiment que la baisse de l'inflation est bloquée.\n• Certains voyaient un intérêt à une hausse d'un demi-point dès décembre.\n• La prévision médiane place le taux à 4,6 % fin 2027, contre 4–4,25 % aujourd'hui.\n\nAprès cette publication, les marchés donnaient 85 % de chances à une hausse d'un quart de point le 27 janvier. Ce chiffre change tous les jours. Le prochain grand rendez-vous est le rapport sur l'emploi américain, vendredi 8 janvier.\n\nPour vous : pour un client qui a des engagements en dollars, le taux du 30 décembre ne convient pas. L'écart d'une seule séance est assez grand pour modifier une provision longue ou la valeur d'un emprunt. Demandez la date exacte de la courbe de taux utilisée, et pas seulement le mois.",
-      "en": "At the end of 2025, this yield was close to 4.2%. It has therefore gained about one point in a year. That is a major change, because it is a reference for credit around the world.\n\nThe Fed minutes, published on Wednesday, weighed on the market:\n• Almost all members think more hikes will be needed.\n• Most believe progress on inflation has stalled.\n• Some saw merit in a half-point hike as early as December.\n• The median forecast puts the rate at 4.6% at the end of 2027, against 4–4.25% today.\n\nAfter the release, markets gave an 85% chance of a quarter-point hike on January 27. This figure changes every day. The next big event is the US jobs report on Friday, January 8.\n\nFor you: for a client with dollar commitments, the December 30 rate will not do. The move in a single session is large enough to change a long-term provision or the value of a loan. Ask for the exact date of the yield curve used, not just the month."
+      "fr": "Le taux américain à dix ans a fini 2026 autour de 5,2 %. Il a pris environ 0,15 point le seul 31 décembre. C'est la plus forte hausse pour un dernier jour de l'année depuis le début des relevés, en 1962. Le taux à deux ans est proche de 5 %.\n\nCe que les marchés attendaient avant les frappes :\n• 85 % de chances d'une hausse d'un quart de point le 27 janvier. Le taux passerait à 4,25–4,50 %.\n• Au moins deux hausses sur l'ensemble de 2027.\n\nLes frappes sur l'Iran compliquent la lecture, car deux effets s'opposent :\n• Un pétrole plus cher nourrit l'inflation, ce qui pousse les taux vers le haut.\n• La peur amène souvent les investisseurs à acheter des obligations d'État, ce qui fait baisser les taux.\n\nPersonne ne sait encore lequel l'emportera. Les premières réponses viendront dans la nuit de dimanche à lundi. Le rapport américain sur l'emploi suivra vendredi 8 janvier. On attend 70 000 créations de postes, après une perte de 6 000 en novembre.\n\nPour vous : les taux de lundi appartiennent à 2027. Pour les comptes clos le 31 décembre, gardez la courbe de taux de ce jour-là, même si les marchés bougent fortement. Un client qui proposerait une courbe plus récente parce qu'elle l'arrange doit être repris.",
+      "en": "The US 10-year yield ended 2026 at around 5.2%. It rose about 0.15 points on December 31 alone. That is the biggest final-day rise since records began in 1962. The 2-year yield is close to 5%.\n\nWhat markets expected before the strikes:\n• An 85% chance of a quarter-point hike on January 27. The rate would move to 4.25–4.50%.\n• At least two hikes over 2027 as a whole.\n\nThe strikes on Iran make this harder to read, because two effects pull in opposite directions:\n• More expensive oil feeds inflation, which pushes yields up.\n• Fear often leads investors to buy government bonds, which pushes yields down.\n\nNobody knows yet which will win. The first answers will come overnight from Sunday to Monday. The US jobs report follows on Friday, January 8. Forecasts point to 70,000 new jobs, after a loss of 6,000 in November.\n\nFor you: Monday's rates belong to 2027. For accounts closed on December 31, keep that day's yield curve, even if markets move sharply. A client who proposes a later curve because it suits them should be challenged."
      },
      "src": [
       {
-       "n": "The Private Banker, 31 décembre",
-       "u": "https://leprivatebanker.com/2026/12/31/wall-street-ends-2026-with-a-fourth-straight-loss-as-the-sp-500-finishes-7-below-its-october-record/"
+       "n": "24/7 Wall St., 1er janvier",
+       "u": "https://247wallst.com/investing/2027/01/01/the-10-year-treasury-just-had-its-worst-new-years-eve-since-records-began-in-1962/"
       },
       {
-       "n": "Stock Titan, 31 décembre",
-       "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+       "n": "Pomegra, 1er janvier",
+       "u": "https://pomegra.io/news/10-year-treasury-yield-ends-2026-at-52-fed-hike-odds-85"
       },
       {
-       "n": "Yahoo Finance, 30 décembre",
-       "u": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html"
-      },
-      {
-       "n": "SimianX, compte rendu de la Fed",
-       "u": "https://www.simianx.ai/stories/december-fed-minutes-is-a-january-2027-rate-hike-coming"
+       "n": "Admiral Markets, semaine du 4 janvier",
+       "u": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
       }
      ]
     },
     {
      "h": {
-      "fr": "France : le taux à dix ans termine 2026 à 4,73 %, soit 1,17 point de plus en un an",
-      "en": "France: the 10-year yield ends 2026 at 4.73%, up 1.17 points in a year"
+      "fr": "Zone euro : l'inflation de décembre arrive mardi et mercredi",
+      "en": "Euro zone: December inflation is due on Tuesday and Wednesday"
      },
      "s": {
-      "fr": "Il est resté presque stable jeudi. La BCE devrait faire une pause en février, puis le marché hésite pour mars.",
-      "en": "It was almost flat on Thursday. The ECB is expected to pause in February, and the market is undecided about March."
+      "fr": "La France publie mardi, la zone euro mercredi. Le taux français à dix ans part de 4,73 %.",
+      "en": "France reports on Tuesday, the euro zone on Wednesday. The French 10-year yield starts from 4.73%."
      },
      "d": {
-      "fr": "Le taux français avait brièvement dépassé 5 % en octobre, pour la première fois en 24 ans. Trading Economics cite plusieurs raisons à la hausse de l'année : le déficit public, le blocage politique avant l'élection de 2027 et la forte hausse de l'énergie.\n\nPour la BCE, le marché attend :\n• 4 février : pas de changement, avec plus de 90 % de chances. Le taux de dépôt resterait à 2,75 %.\n• 18 mars : un peu plus d'une chance sur deux d'une hausse à 3 %.\n\nUn changement de tête approche. La réunion du 4 février sera la dernière décision de Christine Lagarde. L'Espagnol Pablo Hernández de Cos doit lui succéder le 8 février.\n\nLes prochains chiffres d'inflation : la France et l'Allemagne mardi 5 janvier, puis la zone euro mercredi 6.\n\nPour vous : 4,73 % est un bon point de repère pour contrôler les hypothèses de clôture. Un taux d'actualisation en euros qui n'a pas bougé depuis fin 2025 demande une explication écrite. Pour les engagements de retraite, c'est le taux des obligations d'entreprises de bonne qualité qui compte, pas celui de l'État, mais les deux évoluent souvent dans le même sens.",
-      "en": "The French yield briefly passed 5% in October, for the first time in 24 years. Trading Economics gives several reasons for this year's rise: the public deficit, political gridlock before the 2027 election and the sharp increase in energy prices.\n\nFor the ECB, the market expects:\n• February 4: no change, with more than a 90% chance. The deposit rate would stay at 2.75%.\n• March 18: slightly more than a one-in-two chance of a hike to 3%.\n\nA change at the top is coming. The February 4 meeting will be Christine Lagarde's last decision. Spain's Pablo Hernández de Cos is due to take over on February 8.\n\nThe next inflation figures: France and Germany on Tuesday, January 5, then the euro zone on Wednesday, January 6.\n\nFor you: 4.73% is a good benchmark for checking year-end assumptions. A euro discount rate that has not moved since the end of 2025 needs a written explanation. For pension obligations, the yield on good-quality corporate bonds is what counts, not the government yield, but the two often move in the same direction."
+      "fr": "Il n'y a pas eu d'échanges hier. Le taux français à dix ans reste donc à 4,73 %. Il a pris environ 1,17 point en un an.\n\nLes chiffres attendus, avec la valeur précédente :\n• Mardi 5 janvier, France : 3,2 %, après 3,1 %.\n• Mardi 5 janvier, Allemagne : 2,9 %, après 2,7 %.\n• Mercredi 6 janvier, zone euro : 3,7 %, comme en novembre.\n• Zone euro sans l'énergie ni l'alimentation : 2,4 %, sans changement.\n\nL'écart entre 3,7 % et 2,4 % montre le poids de l'énergie. C'est pour cela que la reprise de la guerre en Iran compte pour la Banque centrale européenne (BCE). Ces chiffres de décembre ne diront toutefois rien de l'effet des frappes, qui viennent de commencer.\n\nLa BCE a relevé son taux de dépôt à 2,75 % le 17 décembre. Avant le week-end, les marchés attendaient une pause en février, puis une hausse en mars avec environ 60 % de chances.\n\nPour vous : une inflation française au-dessus de 3 % touche les loyers indexés, les contrats longs et les hypothèses de salaires. Dans les plans d'affaires, vérifiez que le client applique la même inflation à ses prix de vente et à ses coûts. Un écart entre les deux gonfle souvent la marge future.",
+      "en": "There was no trading yesterday. The French 10-year yield therefore stays at 4.73%. It rose about 1.17 points in a year.\n\nExpected figures, with the previous reading:\n• Tuesday, January 5, France: 3.2%, after 3.1%.\n• Tuesday, January 5, Germany: 2.9%, after 2.7%.\n• Wednesday, January 6, euro zone: 3.7%, the same as in November.\n• Euro zone excluding energy and food: 2.4%, unchanged.\n\nThe gap between 3.7% and 2.4% shows how much energy weighs. That is why the return of war in Iran matters to the European Central Bank (ECB). These December figures will say nothing about the strikes, though, as they have only just begun.\n\nThe ECB raised its deposit rate to 2.75% on December 17. Before the weekend, markets expected a pause in February, then a hike in March with a probability of about 60%.\n\nFor you: French inflation above 3% affects indexed rents, long contracts and wage assumptions. In business plans, check that the client applies the same inflation to selling prices and to costs. A gap between the two often inflates future margins."
      },
      "src": [
       {
@@ -181,16 +177,8 @@
        "u": "https://tradingeconomics.com/france/government-bond-yield"
       },
       {
-       "n": "Forex.com, perspectives euro",
-       "u": "https://www.forex.com/en-uk/news-and-analysis/eur-usd-outlook-euro-closes-2026-at-fresh-lows/"
-      },
-      {
-       "n": "StoneX, euro 2027",
-       "u": "https://www.stonex.com/en-gb/news-and-analysis/euro-2027-outlook-eur-usd-near-21-month-lows-as-fed-eyes-two-more-hikes/"
-      },
-      {
-       "n": "MoneyVox, 31 décembre",
-       "u": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
+       "n": "Admiral Markets, semaine du 4 janvier",
+       "u": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
       }
      ]
     }
@@ -205,65 +193,53 @@
    "items": [
     {
      "h": {
-      "fr": "Bourses : Wall Street finit 2026 sur quatre baisses de suite, le CAC 40 ne gagne que 2,8 % sur l'année",
-      "en": "Stock markets: Wall Street ends 2026 with four straight losses, the CAC 40 gains only 2.8% for the year"
+      "fr": "Bourses : lundi s'annonce agité après les frappes sur l'Iran",
+      "en": "Stock markets: Monday looks rough after the strikes on Iran"
      },
      "s": {
-      "fr": "Le S&P 500 a perdu 0,9 % jeudi, à 7 266 points. Les marchés sont fermés aujourd'hui et rouvrent lundi 4 janvier.",
-      "en": "The S&P 500 lost 0.9% on Thursday, at 7,266 points. Markets are closed today and reopen on Monday, January 4."
+      "fr": "Tout est fermé jusqu'à dimanche soir. Les rares prix disponibles montrent un pétrole en forte hausse et un bitcoin en baisse de 4 %.",
+      "en": "Everything is closed until Sunday evening. The few prices available show oil sharply higher and bitcoin down 4%."
      },
      "d": {
-      "fr": "Les dernières clôtures de 2026 :\n• S&P 500 : 7 265,61 points, -0,9 %. Sur l'année : +6,1 %, sans les dividendes.\n• Nasdaq : 24 493 points, -1,0 %. Sur l'année : +5,4 %.\n• CAC 40 : 8 377,92 points, -0,32 %. Sur l'année : +2,80 %, ou +6,15 % avec les dividendes.\n• Stoxx 600, l'indice européen large : environ +11,9 % sur l'année.\n\nLe S&P 500 finit à 7,1 % sous son record du 6 octobre. Il a baissé quatre mois de suite, une première depuis 2011. Jeudi, seule l'énergie a monté parmi les onze secteurs. La crainte de nouvelles frappes en Iran et la hausse des taux ont pesé.\n\nParis est en retard sur ses voisins à cause du luxe et de l'automobile. Milan gagne environ 16 %, Madrid 12 % et Amsterdam près de 21 %.\n\nPour vous : ces clôtures sont les cours à utiliser pour évaluer les titres cotés au 31 décembre. Vérifiez la date pour chaque place, car certaines bourses asiatiques ont fini l'année mercredi. Une baisse lundi serait un événement de 2027 : elle ne change pas la valeur retenue dans les comptes 2026.",
-      "en": "The last closes of 2026:\n• S&P 500: 7,265.61 points, -0.9%. For the year: +6.1%, without dividends.\n• Nasdaq: 24,493 points, -1.0%. For the year: +5.4%.\n• CAC 40: 8,377.92 points, -0.32%. For the year: +2.80%, or +6.15% with dividends.\n• Stoxx 600, the broad European index: about +11.9% for the year.\n\nThe S&P 500 ends 7.1% below its October 6 record. It fell four months in a row, a first since 2011. On Thursday, energy was the only one of eleven sectors to rise. Fear of new strikes on Iran and higher yields weighed on the market.\n\nParis lags its neighbours because of luxury and cars. Milan gained about 16%, Madrid 12% and Amsterdam nearly 21%.\n\nFor you: these closes are the prices to use for listed securities at December 31. Check the date for each market, because some Asian exchanges ended the year on Wednesday. A fall on Monday would be a 2027 event: it does not change the value used in the 2026 accounts."
+      "fr": "Les frappes ont commencé vendredi soir, alors que les grandes bourses étaient fermées. Les investisseurs n'ont donc pas encore pu réagir.\n\nLes seuls signaux du week-end :\n• Pétrole américain : près de +8 % sur la plateforme du courtier IG, selon Reuters.\n• Bitcoin : environ 47 000 $, soit -4 % en 24 heures.\n\nCes marchés ont peu d'échanges. Ils donnent une direction, pas un prix fiable.\n\nLe calendrier de la reprise :\n• Dimanche à minuit, heure de Paris : reprise habituelle des contrats sur les indices américains.\n• Lundi matin : ouverture de Paris et des autres places européennes.\n• Lundi à 15 h 30 : ouverture de New York.\n\nLe point de départ était déjà fragile. Le S&P 500 a fini 2026 à 7 266 points, après quatre baisses de suite. Il est environ 7 % sous son record du 6 octobre.\n\nPour vous : une forte baisse lundi ne changerait pas la valeur des titres dans les comptes 2026. Le cours à retenir reste celui du 31 décembre. Si la perte est importante pour un client, elle peut en revanche devoir être expliquée en annexe.",
+      "en": "The strikes began on Friday evening, while the main exchanges were closed. Investors have therefore not been able to react yet.\n\nThe only weekend signals:\n• US oil: nearly +8% on broker IG's platform, according to Reuters.\n• Bitcoin: about $47,000, down 4% in 24 hours.\n\nThese markets are thinly traded. They give a direction, not a reliable price.\n\nWhen trading resumes:\n• Sunday at midnight, Paris time: usual restart of US index futures.\n• Monday morning: Paris and the other European exchanges open.\n• Monday at 3:30 pm: New York opens.\n\nThe starting point was already fragile. The S&P 500 ended 2026 at 7,266 points, after four straight losses. It is about 7% below its October 6 record.\n\nFor you: a sharp fall on Monday would not change the value of securities in the 2026 accounts. The price to use is still that of December 31. If the loss is significant for a client, however, it may need to be explained in the notes."
      },
      "src": [
       {
-       "n": "The Private Banker, 31 décembre",
-       "u": "https://leprivatebanker.com/2026/12/31/wall-street-ends-2026-with-a-fourth-straight-loss-as-the-sp-500-finishes-7-below-its-october-record/"
+       "n": "Reuters via Yahoo, 2 janvier",
+       "u": "https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html"
       },
       {
-       "n": "Portfolio Terminal, 31 décembre",
-       "u": "https://portfolio-terminal.com/markets/stock-market-close/december-31-2026"
+       "n": "Dimsum Daily, 2 janvier",
+       "u": "https://www.dimsumdaily.hk/bitcoin-sinks-to-us47000-as-us-unleashes-fresh-attacks-on-iran-following-new-years-eve-bond-rout/"
       },
       {
-       "n": "FranceTransactions, bilan 2026",
-       "u": "https://www.francetransactions.com/actus/news-bourse/marches/bilan-bourse-2026.html"
-      },
-      {
-       "n": "MoneyVox, 31 décembre",
-       "u": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
-      },
-      {
-       "n": "The Bay Area Brief, 31 décembre",
-       "u": "https://thebayareabrief.com/articles/wall-street-2026-final-close-sp500-7266-dow-49521-longest-monthly-skid-2011-dec-31-2026"
+       "n": "The Company Chronicle, 1er janvier",
+       "u": "https://thecompanychronicle.com/story/the-nightcap-january-1-2027"
       }
      ]
     },
     {
      "h": {
-      "fr": "PEA : l'euro a perdu environ 10 % en 2026, ce qui a gonflé les ETF monde",
-      "en": "PEA: the euro lost about 10% in 2026, which boosted world ETFs"
+      "fr": "PEA : que faire si votre ETF monde baisse lundi ?",
+      "en": "PEA: what to do if your world ETF falls on Monday?"
      },
      "s": {
-      "fr": "L'euro valait environ 1,0575 dollar jeudi, sa pire année depuis 2015. Cet effet peut s'inverser en 2027.",
-      "en": "The euro was worth about $1.0575 on Thursday, its worst year since 2015. This effect can reverse in 2027."
+      "fr": "Rien ne presse. Le dollar peut amortir une partie du choc, et un ETF monde contient aussi des valeurs de l'énergie.",
+      "en": "There is no rush. The dollar can cushion part of the shock, and a world ETF also holds energy stocks."
      },
      "d": {
-      "fr": "Un ETF MSCI World contient surtout des actions américaines. Quand le dollar monte, leur valeur en euros augmente, même si leur cours ne bouge pas.\n\nLe dernier chiffre complet date du 30 novembre. Depuis le 1er janvier, dividendes compris :\n• MSCI World en euros : +15,97 %.\n• MSCI World sans l'effet des monnaies : +8,77 %.\n\nPrès de la moitié du gain venait donc des monnaies. Le chiffre final de 2026 n'est pas encore publié. Il sera aussi touché par la baisse de Wall Street fin décembre.\n\nPour 2027, l'économiste d'Apollo, Torsten Slok, insiste sur un risque. Quelques entreprises liées à l'intelligence artificielle font une grande partie de la hausse du S&P 500. Selon lui, le secteur devrait gagner entre 1 500 et 2 000 milliards de dollars par an d'ici 2028 pour justifier ses dépenses. Apollo vend des placements, il faut donc le lire avec recul.\n\nPour vous : ne prenez pas le résultat de 2026 comme une habitude. Si l'euro remonte, votre ETF peut baisser en euros alors que les actions montent. Pour un placement de long terme alimenté chaque mois, cela ne justifie pas à soi seul un changement de plan.",
-      "en": "An MSCI World ETF mostly holds US shares. When the dollar rises, their value in euros goes up even if their price does not move.\n\nThe last complete figure dates from November 30. Since January 1, including dividends:\n• MSCI World in euros: +15.97%.\n• MSCI World without currency effects: +8.77%.\n\nAlmost half of the gain therefore came from currencies. The final 2026 figure is not out yet. It will also be affected by Wall Street's fall in late December.\n\nFor 2027, Apollo economist Torsten Slok stresses one risk. A few companies linked to artificial intelligence drive much of the S&P 500's rise. In his view, the sector would need to earn between $1.5 and $2 trillion a year by 2028 to justify its spending. Apollo sells investments, so read this with some distance.\n\nFor you: do not treat the 2026 result as normal. If the euro recovers, your ETF can fall in euros while shares rise. For a long-term investment funded every month, this alone does not justify a change of plan."
+      "fr": "Un ETF MSCI World en PEA suit surtout des actions américaines, cotées en dollars. Sa valeur en euros dépend donc de deux choses : le cours des actions et le cours du dollar.\n\nLe poids du dollar a été très fort en 2026. Du 1er janvier au 30 novembre :\n• MSCI World en euros : +15,97 %, dividendes compris.\n• Le même indice protégé contre les variations de change : +7,26 %.\n\nLe chiffre de l'année entière n'est pas encore disponible dans les sources consultées.\n\nEn période de tension, le dollar monte souvent. Si c'est le cas lundi, il compensera une partie d'une baisse des actions. Ce n'est pas garanti, et l'effet s'inverse quand le calme revient.\n\nDeux conseils de méthode :\n• Ne passez pas d'ordre à l'ouverture. L'écart entre le prix d'achat et le prix de vente d'un ETF est souvent plus large dans les premières minutes.\n• Évitez de changer de plan sur un week-end de nouvelles. Personne ne connaît la durée de cette campagne militaire.\n\nPour vous : si vous versez une somme fixe chaque mois, une baisse vous fait acheter moins cher. La vraie question est votre horizon. Si vous avez besoin de cet argent d'ici deux ou trois ans, c'est votre part d'actions qu'il faut revoir, pas le moment d'achat. Ceci est une information générale, pas un conseil personnalisé.",
+      "en": "An MSCI World ETF in a PEA mostly tracks US shares, priced in dollars. Its value in euros therefore depends on two things: share prices and the dollar.\n\nThe dollar weighed heavily in 2026. From January 1 to November 30:\n• MSCI World in euros: +15.97%, dividends included.\n• The same index hedged against currency moves: +7.26%.\n\nThe full-year figure is not yet available in the sources consulted.\n\nIn tense periods, the dollar often rises. If it does on Monday, it will offset part of a fall in shares. That is not guaranteed, and the effect reverses when calm returns.\n\nTwo points of method:\n• Do not place an order at the open. The gap between an ETF's buying and selling price is often wider in the first minutes.\n• Avoid changing your plan over one weekend of news. Nobody knows how long this military campaign will last.\n\nFor you: if you invest a fixed amount every month, a fall means you buy at a lower price. The real question is your time horizon. If you need this money within two or three years, it is your share of equities that needs reviewing, not the timing. This is general information, not personal advice."
      },
      "src": [
-      {
-       "n": "TMGM, 31 décembre",
-       "u": "https://www.tmgm.com/en/analysis/market-news/article/euro-heads-for-worst-year-since-2015-amid-hawkish-fed-outlook-202612311352"
-      },
       {
        "n": "Tukhe, MSCI World en euros au 30 novembre",
        "u": "https://tukhe.io/en/blog/msci-world-2026-performance-euros"
       },
       {
-       "n": "Apollo, perspectives 2027",
-       "u": "https://www.apollo.com/wealth/insights-news/insights/outlook/2027/year-in-13-sparks"
+       "n": "Reuters via Yahoo, 2 janvier",
+       "u": "https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html"
       }
      ]
     }
@@ -278,49 +254,53 @@
    "items": [
     {
      "h": {
-      "fr": "Iran : Donald Trump dit que « rien n'est imminent », des explosions sont signalées dans le sud du pays",
-      "en": "Iran: Donald Trump says “nothing imminent”, explosions are reported in the south of the country"
+      "fr": "Iran : les États-Unis et Israël reprennent la guerre, le guide suprême était visé",
+      "en": "Iran: the United States and Israel resume the war, the supreme leader was targeted"
      },
      "s": {
-      "fr": "Leur cause est inconnue et Washington dément toute frappe. Plusieurs ministres de la région doivent se rendre à Téhéran dimanche.",
-      "en": "Their cause is unknown and Washington denies any strike. Several ministers from the region are due in Tehran on Sunday."
+      "fr": "Les frappes ont commencé vendredi vers 23 h, heure de Paris. Le sort de Mojtaba Khamenei n'est pas confirmé. L'Iran a riposté contre Israël et plusieurs pays du Golfe.",
+      "en": "The strikes began on Friday at about 11 pm Paris time. The fate of Mojtaba Khamenei is not confirmed. Iran has hit back at Israel and several Gulf countries."
      },
      "d": {
-      "fr": "Cette nuit, des explosions ont été signalées à Bandar Abbas et sur l'île de Qeshm, près du détroit d'Ormuz. Les autorités locales disent que l'aéroport n'a pas été touché. Des sources militaires américaines ont nié toute frappe. Rien n'a pu être vérifié de façon indépendante.\n\nJeudi, Donald Trump a déclaré : « Rien d'imminent, mais l'Iran se comporte mal. » Il dit ne pas avoir décidé s'il reprendra la guerre. Il en avait discuté mercredi avec ses responsables de la sécurité, en Floride.\n\nCôté iranien, le ministre des Affaires étrangères, Abbas Araghchi, affirme que son pays est « prêt pour la guerre ». L'armée promet une réponse « immédiate et illimitée » à toute attaque.\n\nLa diplomatie continue :\n• L'émir du Qatar a appelé Donald Trump jeudi pour calmer la situation.\n• Selon Axios, les ministres du Qatar, de la Turquie, de l'Arabie saoudite, de l'Égypte et du Pakistan iront à Téhéran dimanche.\n• L'Iran veut organiser une réunion régionale sur la sécurité.\n\nPour vous : si les combats reprennent en janvier, ce sera un événement postérieur à la clôture. En principe, on l'explique en annexe s'il est important, sans modifier les chiffres de 2026. Le risque lui-même était connu au 31 décembre. Il doit donc déjà figurer dans les scénarios d'un client exposé à la région.",
-      "en": "Overnight, explosions were reported in Bandar Abbas and on Qeshm Island, near the Strait of Hormuz. Local authorities say the airport was not hit. US military sources denied any strike. Nothing could be independently verified.\n\nOn Thursday, Donald Trump said: “Nothing imminent, but Iran is misbehaving.” He says he has not decided whether to resume the war. He had discussed it on Wednesday with his security officials in Florida.\n\nOn the Iranian side, Foreign Minister Abbas Araghchi says his country is “ready for war”. The army promises an “immediate and unlimited” response to any attack.\n\nDiplomacy continues:\n• The Emir of Qatar called Donald Trump on Thursday to ease tensions.\n• According to Axios, ministers from Qatar, Turkey, Saudi Arabia, Egypt and Pakistan will go to Tehran on Sunday.\n• Iran wants to host a regional meeting on security.\n\nFor you: if fighting resumes in January, it will be an event after year-end. In principle, it is explained in the notes if it is significant, without changing the 2026 figures. The risk itself was known at December 31. It should therefore already appear in the scenarios of a client exposed to the region."
+      "fr": "Donald Trump a confirmé l'attaque peu après minuit, heure de Paris. L'armée américaine parle d'« opérations de combat majeures ». Jeudi encore, il disait que rien n'était imminent.\n\nCe qui a été visé, selon les deux armées et les médias iraniens :\n• Des commandants, des sites de missiles et des défenses aériennes.\n• Le site nucléaire de Fordo. L'Iran dit qu'il n'y a pas de risque de radiation.\n• Une réunion à Mashhad, où le guide suprême était attendu.\n\nLe sort de Mojtaba Khamenei est inconnu. Selon Axios, Israël pense l'avoir tué. Donald Trump parle de « 50-50, peut-être 70-30 » et attend une réponse sous 24 à 48 heures. La télévision iranienne confirme la mort de Saeed Jalili, un conseiller de premier plan. Elle annonce aussi quatre morts à Bandar Abbas.\n\nLa riposte iranienne a visé Israël, le Koweït, le Qatar, l'Arabie saoudite et les Émirats. Riyad dit avoir abattu cinq missiles et la Jordanie sept.\n\nLa suite :\n• Aujourd'hui à 15 h, heure de Paris : conférence de presse de Donald Trump. Il prévoit une campagne longue et dit ne pas chercher à négocier.\n• Dimanche : les démocrates prennent le contrôle du Congrès. Ils préparent une loi pour arrêter la guerre.\n\nAucune réaction officielle française n'a été trouvée à l'heure de ce brief.\n\nPour vous : commencez par lister les clients qui ont des salariés, des usines, des créances ou des chantiers dans le Golfe. Les effets comptables sont détaillés dans la rubrique Régulation comptable.",
+      "en": "Donald Trump confirmed the attack shortly after midnight, Paris time. The US military speaks of \"major combat operations\". Only on Thursday, he was saying nothing was imminent.\n\nWhat was targeted, according to both militaries and Iranian media:\n• Commanders, missile sites and air defences.\n• The Fordow nuclear site. Iran says there is no radiation risk.\n• A meeting in Mashhad, where the supreme leader was expected.\n\nThe fate of Mojtaba Khamenei is unknown. According to Axios, Israel believes it killed him. Donald Trump puts it at \"50-50, maybe 70-30\" and expects an answer within 24 to 48 hours. Iranian television confirms the death of Saeed Jalili, a senior adviser. It also reports four deaths in Bandar Abbas.\n\nIran's response targeted Israel, Kuwait, Qatar, Saudi Arabia and the Emirates. Riyadh says it shot down five missiles, and Jordan seven.\n\nWhat comes next:\n• Today at 3 pm Paris time: Donald Trump's press conference. He expects a long campaign and says he is not looking to negotiate.\n• Sunday: Democrats take control of Congress. They are preparing a bill to stop the war.\n\nNo official French reaction had been found when this brief was written.\n\nFor you: start by listing clients with staff, factories, receivables or building projects in the Gulf. The accounting effects are covered in the Accounting regulation section."
      },
      "src": [
       {
-       "n": "Al Jazeera, 1er janvier",
-       "u": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+       "n": "AFP via Boursorama, 2 janvier",
+       "u": "https://www.boursorama.com/actualite-economique/actualites/les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran-7eecc3fffaaef98f97d1ec8442596f23"
       },
       {
-       "n": "Iran International, direct",
-       "u": "https://www.iranintl.com/en/liveblog/202612267802"
+       "n": "ABC Australia, direct du 2 janvier",
+       "u": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
       },
       {
-       "n": "Jerusalem Post via KhanList, 1er janvier",
-       "u": "https://khanlist.com/story/explosions-reported-near-bandar-abbas-airport-in-southern-60d5b5b5"
+       "n": "CBS News, direct du 1er janvier",
+       "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+       "n": "BNO News d'après Axios, 1er janvier",
+       "u": "https://bnonews.com/index.php/2027/01/israel-tells-u-s-it-believes-irans-supreme-leader-mojtaba-khamenei-was-killed-axios/"
       }
      ]
     },
     {
      "h": {
-      "fr": "Cuba : La Havane se dit prête à rencontrer Washington, sans conditions préalables",
-      "en": "Cuba: Havana says it is ready to meet Washington, without preconditions"
+      "fr": "Cuba : La Havane parle d'un « dialogue sérieux », la France critique la frappe américaine",
+      "en": "Cuba: Havana speaks of \"serious dialogue\", France criticises the US strike"
      },
      "s": {
-      "fr": "Aucune date ni aucun lieu ne sont fixés. Donald Trump relance aussi une loi anticommuniste de 1954.",
-      "en": "No date or place has been set. Donald Trump is also reviving a 1954 anti-communist law."
+      "fr": "Cuba pose une condition : le respect de sa souveraineté. Washington n'a toujours pas montré de preuve publique de la menace.",
+      "en": "Cuba sets one condition: respect for its sovereignty. Washington has still not shown public evidence of the threat."
      },
      "d": {
-      "fr": "Le président cubain, Miguel Díaz-Canel, dit vouloir régler les désaccords « d'égal à égal », dans le respect du droit international. Cuba répète qu'aucune négociation n'est en cours. Donald Trump affirme au contraire que les discussions sont très bonnes.\n\nJeudi, il a aussi signé une note adressée à son ministre de la Justice. Elle demande d'examiner qui pourrait être poursuivi aux États-Unis au titre du Communist Control Act. Le texte ne vise personne et ne fixe pas de délai. Une association de défense des libertés juge qu'il serait contraire à la Constitution de punir de simples opinions.\n\nLes raisons de la frappe de lundi sur La Havane restent contestées :\n• Trois sources ont dit à Reuters que l'existence d'un programme de missiles n'était pas établie.\n• Selon CBS, la CIA jugeait les drones cubains incapables d'atteindre le territoire continental américain.\n• Cuba a fait état d'un blessé.\n\nLa compagnie Southwest a annulé ses vols vers La Havane jusqu'au 4 janvier.\n\nPour vous : le sujet concerne surtout les clients présents dans l'hôtellerie, le voyage ou la banque. Demandez-leur ce qu'ils détiennent encore à Cuba et s'ils peuvent en sortir l'argent. La frappe a eu lieu le 28 décembre, donc avant la clôture. Ses effets doivent être pris en compte dans les comptes 2026.",
-      "en": "Cuban President Miguel Díaz-Canel says he wants to settle disagreements “as equals”, under international law. Cuba repeats that no negotiations are under way. Donald Trump says, on the contrary, that the talks are very good.\n\nOn Thursday, he also signed a memorandum to his attorney general. It asks him to examine who could face action in the United States under the Communist Control Act. The text names no one and sets no deadline. A civil liberties group says punishing simple opinions would be unconstitutional.\n\nThe reasons for Monday's strike on Havana remain disputed:\n• Three sources told Reuters that the existence of a missile programme had not been established.\n• According to CBS, the CIA judged Cuban drones incapable of reaching the US mainland.\n• Cuba reported one person injured.\n\nSouthwest has cancelled its flights to Havana until January 4.\n\nFor you: this mainly concerns clients in hotels, travel or banking. Ask them what they still own in Cuba and whether they can get the money out. The strike took place on December 28, before year-end. Its effects must be taken into account in the 2026 accounts."
+      "fr": "Le vice-ministre cubain des Affaires étrangères, Carlos Fernández de Cossío, juge possible un « dialogue sérieux et responsable ». Il qualifie toutefois la frappe de lundi d'« acte d'agression brutal ». Elle avait visé un site militaire et un chantier naval à La Havane.\n\nCe que chacun cherche, selon Al Jazeera :\n• Cuba veut la fin du blocus pétrolier américain, en place depuis janvier 2026, et la levée des sanctions.\n• Washington aurait demandé, avant la frappe, que Cuba renonce au contrôle de grandes entreprises d'État.\n\nDonald Trump affirme que les discussions ont déjà commencé. La Havane le dément.\n\nLa France, la Russie et la Chine ont dénoncé la frappe. Le Royaume-Uni dit ne pas pouvoir la soutenir sans preuve de sa légalité. Un chercheur de l'International Crisis Group juge loin d'être certain que la pression militaire fasse céder La Havane.\n\nCe dossier risque de passer au second plan avec la reprise de la guerre en Iran. Il ne disparaît pas pour autant : Washington mène désormais deux crises militaires en même temps.\n\nPour vous : pour un client présent à Cuba, la question pratique est l'argent bloqué. Demandez la date du dernier virement reçu de l'île. Une créance sans paiement récent doit être examinée pour dépréciation dans les comptes 2026, car la frappe du 28 décembre a eu lieu avant la clôture.",
+      "en": "Cuba's deputy foreign minister, Carlos Fernández de Cossío, believes \"serious and responsible dialogue\" is possible. He still calls Monday's strike a \"brutal act of aggression\". It targeted a military site and a naval shipyard in Havana.\n\nWhat each side wants, according to Al Jazeera:\n• Cuba wants an end to the US oil blockade, in place since January 2026, and the lifting of sanctions.\n• Before the strike, Washington reportedly asked Cuba to give up control of major state companies.\n\nDonald Trump says talks have already begun. Havana denies it.\n\nFrance, Russia and China denounced the strike. The United Kingdom says it cannot support it without evidence that it was legal. An International Crisis Group researcher says it is far from certain that military pressure will make Havana give in.\n\nThis issue may fade into the background as the war in Iran resumes. It has not gone away, though: Washington is now running two military crises at once.\n\nFor you: for a client present in Cuba, the practical question is trapped cash. Ask for the date of the last transfer received from the island. A receivable with no recent payment should be reviewed for impairment in the 2026 accounts, because the December 28 strike took place before year-end."
      },
      "src": [
       {
-       "n": "Antigua News, 31 décembre",
-       "u": "https://antigua.news/2026/12/31/cuba-us-talks-trump-cold-war-law-havana"
+       "n": "Al Jazeera, 1er janvier",
+       "u": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want"
       }
      ]
     }
@@ -335,49 +315,49 @@
    "items": [
     {
      "h": {
-      "fr": "Emmanuel Macron : pour ses derniers vœux, il admet ne « pas avoir tout réussi »",
-      "en": "Emmanuel Macron: in his last New Year's address, he admits he has “not succeeded in everything”"
+      "fr": "Nouvel An : moins de voitures brûlées, mais deux fois plus de policiers et gendarmes blessés",
+      "en": "New Year's Eve: fewer cars burned, but twice as many officers injured"
      },
      "s": {
-      "fr": "Il n'a pas annoncé de nouvelle mesure. Il appelle les Français à voter en 2027 et défend dix ans de bilan.",
-      "en": "He announced no new measure. He calls on the French to vote in 2027 and defends ten years in office."
+      "fr": "Le ministère de l'Intérieur compte 821 véhicules incendiés et 552 interpellations. L'an dernier, 1 173 véhicules avaient brûlé.",
+      "en": "The Interior Ministry counts 821 burned vehicles and 552 arrests. Last year, 1,173 vehicles were burned."
      },
      "d": {
-      "fr": "Le président a parlé environ onze minutes depuis l'Élysée, jeudi soir. Il doit quitter ses fonctions le 13 mai. « Nous n'avons pas tout réussi. J'en prends ma part », a-t-il dit.\n\nSon bilan, selon ses propres chiffres :\n• Plus de 2,5 millions d'emplois créés.\n• Plus de 6 millions de contrats d'apprentissage signés.\n• Un budget des armées doublé en dix ans.\n• Des émissions de gaz à effet de serre en baisse d'un quart.\n\nIl a formulé trois vœux : l'unité, la paix et la confiance. Il a décrit le vote comme un « acte de résistance » et promis de protéger les élections contre les ingérences étrangères. Il a aussi demandé de continuer à soutenir l'Ukraine.\n\nLes réactions :\n• Jean-Luc Mélenchon rejette le message et appelle à « tout changer ».\n• Le communiste Fabien Roussel, candidat, critique des « mea-culpa ».\n• Le Premier ministre, Sébastien Lecornu, défend le président. Il prévient aussi que le prochain mandat pourrait être « le pire de la Ve République ».\n\nPour vous : le discours ne change aucune règle fiscale. Mais l'élection ouvre une période d'incertitude pour les entreprises qui dépendent de la commande publique ou des aides. Pour ces clients, regardez si le budget 2027 suppose que tout reste comme aujourd'hui.",
-      "en": "The president spoke for about eleven minutes from the Élysée on Thursday evening. He is due to leave office on May 13. “We have not succeeded in everything. I take my share of responsibility,” he said.\n\nHis record, according to his own figures:\n• More than 2.5 million jobs created.\n• More than 6 million apprenticeship contracts signed.\n• An armed forces budget doubled in ten years.\n• Greenhouse gas emissions down by a quarter.\n\nHe made three wishes: unity, peace and confidence. He described voting as an “act of resistance” and promised to protect the elections against foreign interference. He also asked for continued support for Ukraine.\n\nThe reactions:\n• Jean-Luc Mélenchon rejects the message and calls for “changing everything”.\n• Communist candidate Fabien Roussel criticises the “mea culpas”.\n• Prime Minister Sébastien Lecornu defends the president. He also warns that the next term could be “the worst of the Fifth Republic”.\n\nFor you: the speech changes no tax rule. But the election opens a period of uncertainty for companies that depend on public contracts or subsidies. For these clients, check whether the 2027 budget assumes that everything stays as it is today."
+      "fr": "Le bilan officiel a été publié vendredi. Il compare cette nuit à celle de l'an dernier :\n• Véhicules incendiés : 821, contre 1 173, soit -30 %.\n• Interpellations : 552, contre 505.\n• Gardes à vue : 408, contre 403.\n• Policiers et gendarmes blessés : 50, contre 26.\n• Tirs de mortiers d'artifice : plus de 1 100, en nette hausse selon le ministère.\n\nEnviron 93 000 policiers et gendarmes étaient mobilisés. À Montataire, dans l'Oise, la préfecture compte 36 blessés, dont six graves. Leur vie n'est pas en danger.\n\nUn point mérite de la prudence. Le ministère dit être revenu au niveau de 2022. Or il avait annoncé 690 véhicules brûlés cette année-là. Par rapport à ce chiffre, le total de cette nuit est plus élevé d'environ 19 %, comme le relève le média L'Appel.\n\nPour vous : pour un client touché, par exemple un garage, un loueur ou un transporteur, le 31 décembre à minuit change tout. Un véhicule brûlé avant minuit est une perte de 2026, un véhicule brûlé après est une perte de 2027. Demandez l'heure inscrite dans la plainte. L'indemnité d'assurance ne se compense pas avec la perte : elle se comptabilise à part, quand elle est quasi certaine.",
+      "en": "The official figures were published on Friday. They compare this year with last year:\n• Vehicles burned: 821, against 1,173, down 30%.\n• Arrests: 552, against 505.\n• People held in custody: 408, against 403.\n• Police officers and gendarmes injured: 50, against 26.\n• Firework mortars fired: more than 1,100, sharply up according to the ministry.\n\nAbout 93,000 police officers and gendarmes were deployed. In Montataire, in the Oise department, the prefecture counts 36 injured, six of them seriously. Their lives are not in danger.\n\nOne point calls for caution. The ministry says it is back to the 2022 level. Yet it had announced 690 burned vehicles that year. Against that figure, this year's total is about 19% higher, as the news site L'Appel points out.\n\nFor you: for an affected client, such as a garage, a rental company or a haulier, midnight on December 31 changes everything. A vehicle burned before midnight is a 2026 loss, one burned after is a 2027 loss. Ask for the time written in the police report. The insurance payout is not netted against the loss: it is recorded separately, when it is virtually certain."
      },
      "src": [
       {
-       "n": "Imaz Press, 1er janvier",
-       "u": "https://imazpress.com/france-monde/voeux-d-emmanuel-macron"
+       "n": "L'Appel, 1er janvier",
+       "u": "https://www.lappelfrance.fr/2027/01/01/saint-sylvestre-2027-moins-de-voitures-brulees-mais-pres-de-deux-fois-plus-dagents-blesses/"
       },
       {
-       "n": "Europe 1, 31 décembre",
-       "u": "https://www.europe1.fr/politique/en-direct-ce-quil-faut-retenir-des-derniers-voeux-demmanuel-macron-1266787"
+       "n": "Police & Réalités, 1er janvier",
+       "u": "https://policeetrealites.com/2027/01/01/nuit-du-nouvel-an-821-vehicules-brules-et-552-interpellations-selon-le-ministere-de-linterieur/"
       }
      ]
     },
     {
      "h": {
-      "fr": "Budget 2027 : les deux lois sont publiées, elles s'appliquent dès aujourd'hui",
-      "en": "2027 budget: both laws have been published and apply from today"
+      "fr": "Automobile : les ventes remontent de 6,55 % en 2026, portées par l'électrique",
+      "en": "Cars: sales up 6.55% in 2026, driven by electric models"
      },
      "s": {
-      "fr": "Le budget de l'État et celui de la Sécurité sociale ont paru au Journal officiel jeudi. Voici ce qui change pour les particuliers.",
-      "en": "The state and Social Security budgets appeared in the Official Journal on Thursday. Here is what changes for individuals."
+      "fr": "Environ 1,74 million de voitures neuves ont été immatriculées. Les constructeurs étrangers en profitent plus que Renault et Stellantis.",
+      "en": "About 1.74 million new cars were registered. Foreign carmakers are benefiting more than Renault and Stellantis."
      },
      "d": {
-      "fr": "Les lois portent les numéros 2026-1330 pour l'État et 2026-1331 pour la Sécurité sociale. Le Conseil constitutionnel en avait validé l'essentiel mercredi.\n\nImpôt sur le revenu, pour les revenus de 2026 :\n• Les tranches montent de 2,2 %. L'impôt commence à 11 855 € par part.\n• L'abattement de 10 % des retraités est limité à 1 000 € par foyer, contre 4 439 €.\n• Les indemnités de licenciement sont imposables au-delà de 48 060 €.\n\nFamille et patrimoine :\n• Les dons familiaux d'argent sont exonérés jusqu'à 70 000 €, contre 31 865 €, pour l'année 2027 seulement.\n• Les aides au logement et la prime d'activité sont gelées toute l'année.\n\nVie quotidienne :\n• Les retraites de base augmentent de 1,8 %.\n• Les soins dentaires courants sont remboursés à 50 %, au lieu de 60 %.\n• Le prix repère du gaz monte de 3,9 %.\n• Le timbre vert passe de 1,52 à 1,67 €.\n\nPour vous : la loi a été promulguée le 30 décembre, donc avant la clôture. Pour l'impôt des sociétés et l'impôt différé, c'est cette version qu'il faut utiliser, et non le projet de l'automne. Gardez les références du Journal officiel dans le dossier. Les détails ci-dessus viennent d'un site spécialisé : vérifiez le texte officiel avant de vous en servir.",
-      "en": "The laws are numbered 2026-1330 for the state and 2026-1331 for Social Security. The Constitutional Council had approved most of them on Wednesday.\n\nIncome tax, for 2026 income:\n• The brackets rise by 2.2%. Tax starts at €11,855 per share.\n• The 10% allowance for pensioners is capped at €1,000 per household, against €4,439.\n• Severance payments are taxable above €48,060.\n\nFamily and wealth:\n• Family cash gifts are exempt up to €70,000, against €31,865, for 2027 only.\n• Housing benefits and the in-work benefit are frozen all year.\n\nDaily life:\n• Basic pensions rise by 1.8%.\n• Routine dental care is reimbursed at 50% instead of 60%.\n• The benchmark gas price rises by 3.9%.\n• The green stamp goes from €1.52 to €1.67.\n\nFor you: the law was enacted on December 30, before year-end. For corporate tax and deferred tax, this is the version to use, not the autumn draft. Keep the Official Journal references in the file. The details above come from a specialist site: check the official text before relying on them."
+      "fr": "Les chiffres ont été publiés vendredi par la Plateforme automobile (PFA), qui représente le secteur.\n\nL'année 2026 :\n• 1 739 058 voitures immatriculées, contre environ 1 632 000 en 2025.\n• Électriques : 34,9 % des ventes.\n• Hybrides : 47,2 %.\n• Marques chinoises : 12 % du marché.\n\nLe mois de décembre a été très fort, avec 204 596 voitures, soit +18,31 % sur un an. Mais la hausse est inégale :\n• Renault, avec Dacia et Alpine : +12,05 %.\n• Stellantis, avec Peugeot et Citroën : +4,29 %.\n• Tesla : +608 %, après un mois de décembre 2025 très faible.\n\nRenault et Stellantis progressent donc moins vite que le marché. Ils perdent des parts. Le marché reste aussi loin de 2019, avec environ 2,2 millions de ventes à l'époque.\n\nLa reprise de la guerre en Iran peut peser dans les deux sens. Un carburant plus cher favorise l'électrique, mais il réduit aussi le budget des ménages.\n\nPour vous : chez un concessionnaire ou un équipementier, ne vous arrêtez pas à la hausse du marché. Regardez les marques vendues et la part d'électrique. Pour les loueurs, contrôlez la valeur de revente prévue des voitures à essence et diesel. Si l'électrique prend un tiers du marché, cette valeur peut baisser plus vite que prévu.",
+      "en": "The figures were published on Friday by the Plateforme automobile (PFA), which represents the industry.\n\nFull-year 2026:\n• 1,739,058 cars registered, against about 1,632,000 in 2025.\n• Electric: 34.9% of sales.\n• Hybrids: 47.2%.\n• Chinese brands: 12% of the market.\n\nDecember was very strong, with 204,596 cars, up 18.31% on the year. But the rise is uneven:\n• Renault, with Dacia and Alpine: +12.05%.\n• Stellantis, with Peugeot and Citroën: +4.29%.\n• Tesla: +608%, after a very weak December 2025.\n\nRenault and Stellantis are therefore growing more slowly than the market. They are losing share. The market is also still far from 2019, when about 2.2 million cars were sold.\n\nThe return of war in Iran can work both ways. More expensive fuel favours electric cars, but it also cuts household budgets.\n\nFor you: with a dealer or a parts supplier, do not stop at the market's rise. Look at the brands sold and the share of electric cars. For rental companies, check the expected resale value of petrol and diesel cars. If electric takes a third of the market, that value may fall faster than planned."
      },
      "src": [
       {
-       "n": "NosParlementaires, 1er janvier",
-       "u": "https://nosparlementaires.fr/actualites/ce-qui-change-1er-janvier-2027-qui-a-vote"
+       "n": "Reuters via Boursorama, 1er janvier",
+       "u": "https://www.boursorama.com/bourse/actualites/france-les-ventes-de-voitures-neuves-en-hausse-en-decembre-et-sur-l-annee-2026-pfa-d56d37d4fe04a2d0e94733e055aadfea"
       },
       {
-       "n": "LégiFiscal, décision du Conseil constitutionnel",
-       "u": "https://www.legifiscal.fr/actualites-fiscales/4817-loi-finances-2027-conseil-constitutionnel-valide-essentiel-plafond-indemnites-rupture.html"
+       "n": "Jean-Marc Morandini, chiffres PFA",
+       "u": "https://www.jeanmarcmorandini.com/article-661513-les-ventes-de-voitures-neuves-en-france-ont-rebondi-de-655-en-2026-apres-des-annees-de-recul-portees-par-l-essor-des-vehicules-electriques.html"
       }
      ]
     }
@@ -392,53 +372,69 @@
    "items": [
     {
      "h": {
-      "fr": "Ukraine : 700 prisonniers échangés jeudi, chaque camp accuse l'autre de violer la trêve",
-      "en": "Ukraine: 700 prisoners exchanged on Thursday, each side accuses the other of breaking the truce"
+      "fr": "Golfe : missiles sur plusieurs pays, mais aucune attaque confirmée sur un site pétrolier",
+      "en": "Gulf: missiles on several countries, but no confirmed attack on an oil site"
      },
      "s": {
-      "fr": "La trêve du Nouvel An se termine ce soir à 22 h 01, heure de Paris. L'Ukraine compte au moins trois morts depuis son début.",
-      "en": "The New Year truce ends tonight at 10:01 pm Paris time. Ukraine counts at least three deaths since it began."
+      "fr": "Washington déconseille tout voyage dans sept pays de la région. Les vols sont perturbés à Dubaï et le ciel iranien est fermé.",
+      "en": "Washington advises against all travel to seven countries in the region. Flights are disrupted in Dubai and Iranian airspace is closed."
      },
      "d": {
-      "fr": "Chaque camp a rendu 350 prisonniers jeudi. C'est la dernière étape d'un grand échange organisé avec l'aide des États-Unis et des Émirats arabes unis. En tout, 1 702 Ukrainiens sont rentrés depuis le 15 décembre. Un autre échange est prévu le 7 janvier, avec environ 500 retours attendus côté ukrainien.\n\nLa trêve est fragile :\n• Kiev dit avoir compté 3 940 violations russes, surtout des attaques de drones.\n• Moscou accuse l'Ukraine de 420 violations.\n• Aucun de ces chiffres n'a pu être vérifié.\n\nLe commandement américain en Europe estime que la trêve « reste en vigueur ». Il n'a pas vu de frappe à longue portée, mais signale de l'activité sur la ligne de front. Après la trêve de Noël, la Russie avait lancé des frappes massives sur plusieurs villes. La nuit prochaine est donc à surveiller.\n\nUne troisième trêve de 48 heures est prévue pour le Noël orthodoxe, à partir du 6 janvier.\n\nPour vous : un échange de prisonniers est un signe positif, mais ce n'est pas un accord de paix. Pour un client présent en Ukraine ou en Russie, gardez un scénario central où la guerre continue en 2027. Une reprise de valeur sur une usine ou une créance demanderait des preuves bien plus solides.",
-      "en": "Each side returned 350 prisoners on Thursday. It is the last stage of a large exchange arranged with help from the United States and the United Arab Emirates. In all, 1,702 Ukrainians have come home since December 15. Another exchange is planned for January 7, with about 500 returns expected on the Ukrainian side.\n\nThe truce is fragile:\n• Kyiv says it has counted 3,940 Russian violations, mostly drone attacks.\n• Moscow accuses Ukraine of 420 violations.\n• None of these figures could be verified.\n\nThe US command in Europe considers that the truce “remains in effect”. It saw no long-range strikes, but reports activity along the front line. After the Christmas truce, Russia launched massive strikes on several cities. Tonight is therefore worth watching.\n\nA third 48-hour truce is planned for Orthodox Christmas, from January 6.\n\nFor you: a prisoner exchange is a positive sign, but it is not a peace deal. For a client in Ukraine or Russia, keep a central scenario in which the war continues in 2027. Reversing a write-down on a plant or a receivable would need far stronger evidence."
+      "fr": "L'Iran dit avoir tiré une « première vague » de missiles et de drones cette nuit. Voici ce que rapportent les pays touchés :\n• Arabie saoudite : cinq missiles abattus. Ils visaient la zone d'une base aérienne.\n• Émirats : explosions entendues à Dubaï. Deux alertes ont été lancées, sans dégât signalé.\n• Koweït : la défense aérienne est entrée en action.\n• Bahreïn et Qatar : explosions signalées.\n• Irak : quatre sites touchés, dont un à Bagdad. L'auteur n'est pas connu.\n\nL'énergie reste le point sensible. À 2 h 30, heure de Paris, aucune attaque contre un site pétrolier du Golfe n'était vérifiée, selon IntelliNews. Le média rapporte que le renseignement américain s'attend pourtant à ce type de riposte. Donald Trump menace de détruire le secteur énergétique iranien si cela arrive.\n\nLe transport est déjà touché :\n• Les Émirats ont fermé une partie de leur ciel pendant un temps.\n• Emirates a suspendu l'enregistrement au départ de Dubaï.\n• Israël a arrêté tous les vols civils.\n\nPour vous : trois demandes simples à faire dès lundi aux clients concernés. Où sont leurs salariés ? Quelles livraisons passent par le Golfe en janvier ? Leur contrat d'assurance exclut-il la guerre ? La troisième réponse compte beaucoup, car une perte non assurée peut menacer la trésorerie d'une petite entreprise.",
+      "en": "Iran says it fired a \"first wave\" of missiles and drones overnight. This is what the affected countries report:\n• Saudi Arabia: five missiles shot down. They were heading for the area of an air base.\n• Emirates: explosions heard in Dubai. Two alerts were issued, with no damage reported.\n• Kuwait: air defences went into action.\n• Bahrain and Qatar: explosions reported.\n• Iraq: four sites hit, including one in Baghdad. Who did it is not known.\n\nEnergy remains the sensitive point. At 2:30 am Paris time, no attack on a Gulf oil site had been verified, according to IntelliNews. The outlet reports that US intelligence nevertheless expects this kind of response. Donald Trump threatens to destroy Iran's energy sector if it happens.\n\nTransport is already affected:\n• The Emirates closed part of their airspace for a time.\n• Emirates suspended check-in for departures from Dubai.\n• Israel stopped all civilian flights.\n\nFor you: three simple questions to put to the clients concerned on Monday. Where are their staff? Which deliveries go through the Gulf in January? Does their insurance policy exclude war? The third answer matters a great deal, because an uninsured loss can threaten a small company's cash position."
      },
      "src": [
       {
-       "n": "RFE/RL, 1er janvier",
-       "u": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+       "n": "IntelliNews via Yahoo, 2 janvier",
+       "u": "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html"
       },
       {
-       "n": "ABC Australia, 1er janvier",
-       "u": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+       "n": "Newswire, 2 janvier",
+       "u": "https://www.newswire.lk/2027/01/02/explosions-reported-in-uae-qatar-saudi-arabia-bahrain-and-kuwait/"
+      },
+      {
+       "n": "Gulf News, 2 janvier",
+       "u": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-january-2-1.500803071"
+      },
+      {
+       "n": "Boston Report, 1er janvier",
+       "u": "https://thebostonreport.com/2027/01/01/iran-war-live-updates-us-israel-strikes-january-2027"
+      },
+      {
+       "n": "ABC Australia, direct du 2 janvier",
+       "u": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
       }
      ]
     },
     {
      "h": {
-      "fr": "Mer Rouge : l'Arabie saoudite accuse les Houthis d'y poser des mines",
-      "en": "Red Sea: Saudi Arabia accuses the Houthis of laying mines there"
+      "fr": "Ukraine : la trêve est finie, des drones ont approché Kiev cette nuit",
+      "en": "Ukraine: the truce is over, drones approached Kyiv overnight"
      },
      "s": {
-      "fr": "La coalition dit en avoir retiré 26. Elle affirme aussi avoir abattu un missile qui visait la région de Riyad.",
-      "en": "The coalition says it has removed 26. It also says it shot down a missile aimed at the Riyadh area."
+      "fr": "Six civils sont morts pendant la trêve, selon l'armée ukrainienne. Une troisième pause doit commencer mardi soir.",
+      "en": "Six civilians died during the truce, according to Ukraine's army. A third pause is due to start on Tuesday evening."
      },
      "d": {
-      "fr": "L'annonce date de jeudi et vient de la coalition menée par l'Arabie saoudite au Yémen. Les mines flotteraient dans le sud de la mer Rouge, sur des routes commerciales. Aucune source indépendante ne l'a confirmé.\n\nCette route compte beaucoup en ce moment. Comme le détroit d'Ormuz reste en grande partie bloqué, la mer Rouge sert de passage de secours au pétrole du Golfe.\n\nCe que l'on sait d'autre :\n• Les Houthis, proches de l'Iran, ont appelé jeudi à évacuer une tour de 54 étages à Riyad.\n• Un missile a été intercepté peu après. Aucun dégât ni aucune victime n'ont été signalés.\n• Ils affirment aussi avoir frappé des ports et une centrale électrique. Riyad ne l'a pas confirmé.\n• Près d'Ormuz, le centre d'information maritime dirigé par les États-Unis compte 22 navires touchés depuis le 1er décembre.\n\nLa trêve entre les deux camps s'est effondrée en juillet. L'Arabie saoudite a lancé une grande opération militaire début décembre.\n\nPour vous : deux routes maritimes sont touchées à la fois. Pour un client importateur, vérifiez la date à laquelle il devient propriétaire des marchandises encore en mer au 31 décembre. Regardez aussi le coût du transport et de l'assurance : il fait en général partie de la valeur du stock, mais pas les surcoûts anormaux.",
-      "en": "The announcement was made on Thursday by the Saudi-led coalition in Yemen. The mines are said to be drifting in the southern Red Sea, on trade routes. No independent source has confirmed this.\n\nThis route matters a lot right now. As the Strait of Hormuz remains largely blocked, the Red Sea is a back-up passage for Gulf oil.\n\nWhat else is known:\n• The Houthis, who are close to Iran, called on Thursday for the evacuation of a 54-storey tower in Riyadh.\n• A missile was intercepted shortly afterwards. No damage or casualties were reported.\n• They also claim to have hit ports and a power station. Riyadh has not confirmed this.\n• Near Hormuz, the US-led maritime information centre counts 22 vessels hit since December 1.\n\nThe truce between the two sides collapsed in July. Saudi Arabia launched a major military operation in early December.\n\nFor you: two sea routes are affected at the same time. For an importing client, check the date on which it becomes the owner of goods still at sea on December 31. Also look at transport and insurance costs: they are usually part of the value of inventory, but abnormal extra costs are not."
+      "fr": "La trêve du Nouvel An s'est terminée vendredi à 22 h 01, heure de Paris. Des alertes aux missiles ont suivi en quelques minutes à Kiev et dans d'autres régions. Une nouvelle alerte aux drones a eu lieu vers 3 h 30, et des explosions ont été entendues dans la capitale. Aucun bilan de la nuit n'a été trouvé à l'heure de ce brief.\n\nLe bilan de la trêve :\n• L'Ukraine compte six civils tués et 15 blessés.\n• Elle accuse la Russie de plus de 5 700 violations. Moscou en reproche 4 007 à Kiev. Ces chiffres ne sont pas vérifiés.\n• Une frappe russe a privé d'électricité environ 420 000 foyers, selon Volodymyr Zelensky.\n• Le commandement américain en Europe n'a pas relevé de grande frappe à longue portée.\n\nLa prochaine trêve est prévue du mardi 5 janvier à 22 h 01 au jeudi 7 janvier, pour le Noël orthodoxe.\n\nLa reprise de la guerre en Iran peut aussi compter ici. Les missiles de défense aérienne sont demandés sur les deux fronts, et l'attention de Washington se déplace. C'est une analyse, pas un fait établi.\n\nPour vous : pour un client présent en Ukraine, les coupures de courant touchent directement la production. Demandez les jours d'arrêt d'usine de décembre. Les coûts fixes d'une usine à l'arrêt ne doivent pas être ajoutés à la valeur des stocks. Ils passent en charges.",
+      "en": "The New Year truce ended on Friday at 10:01 pm Paris time. Missile alerts followed within minutes in Kyiv and other regions. Another drone alert came at about 3:30 am, and explosions were heard in the capital. No casualty figures for the night had been found when this brief was written.\n\nHow the truce went:\n• Ukraine counts six civilians killed and 15 injured.\n• It accuses Russia of more than 5,700 violations. Moscow blames Kyiv for 4,007. These figures are not verified.\n• A Russian strike cut power to about 420,000 households, according to Volodymyr Zelensky.\n• The US command in Europe saw no major long-range strike.\n\nThe next truce is planned from Tuesday, January 5 at 10:01 pm to Thursday, January 7, for Orthodox Christmas.\n\nThe return of war in Iran may matter here too. Air defence missiles are in demand on both fronts, and Washington's attention is shifting. This is analysis, not an established fact.\n\nFor you: for a client present in Ukraine, power cuts directly affect production. Ask for the number of days the factory stopped in December. The fixed costs of an idle factory must not be added to the value of inventory. They are expensed."
      },
      "src": [
       {
-       "n": "The National, 31 décembre",
-       "u": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
+       "n": "Al Jazeera, 1er janvier",
+       "u": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
       },
       {
-       "n": "The Defense Post, 31 décembre",
-       "u": "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/"
+       "n": "H.ua, 2 janvier",
+       "u": "https://en.h.ua/2027/01/02/kyiv-drone-alerts-after-new-year-ceasefire"
       },
       {
-       "n": "Global Oil Shock, 31 décembre",
-       "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+       "n": "AP via KSAT, 1er janvier",
+       "u": "https://www.ksat.com/news/world/2027/01/01/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/"
+      },
+      {
+       "n": "Around Prague, 2 janvier",
+       "u": "https://aroundprague.cz/en/news/war-in-ukraine/new-year-truce-expires-as-kyiv-warns-of-a-ballistic-missile-threat"
       }
      ]
     }
@@ -453,57 +449,49 @@
    "items": [
     {
      "h": {
-      "fr": "Entreprises : paie, retraite, épargne salariale, ce qui change ce 1er janvier",
-      "en": "Companies: payroll, pensions, employee savings, what changes this January 1"
+      "fr": "Canada : Donald Trump porte à 35 % la taxe sur les voitures canadiennes",
+      "en": "Canada: Donald Trump raises the tax on Canadian cars to 35%"
      },
      "s": {
-      "fr": "Le plafond de la Sécurité sociale monte à 48 900 € par an. Le Smic ne bouge pas, car sa hausse a été avancée à décembre.",
-      "en": "The Social Security ceiling rises to €48,900 a year. The minimum wage does not move, because its rise was brought forward to December."
+      "fr": "Le taux était de 25 %. Le Premier ministre canadien, Mark Carney, juge la mesure injustifiée et prépare une réponse.",
+      "en": "The rate was 25%. Canada's prime minister, Mark Carney, calls the measure unjustified and is preparing a response."
      },
      "d": {
-      "fr": "Les principaux changements pour un employeur :\n• Plafond de la Sécurité sociale : 4 075 € par mois, soit +1,74 %.\n• Smic : 12,51 € brut de l'heure, soit 1 897,35 € par mois, comme en décembre.\n• CSG : 9,2 % au lieu de 6,2 % sur les indemnités chômage, maladie et accident du travail.\n• Titres-restaurant : la part de l'employeur est exonérée jusqu'à 7,57 €.\n• Cotisation maladie de l'employeur : 12,93 %, contre 13 %.\n\nRetraite et emploi :\n• Les nouveaux retraités qui travaillent avant 67 ans peuvent gagner jusqu'à 7 000 € brut par an. Au-delà, leur pension est réduite.\n• L'aide à l'embauche d'un apprenti est prolongée, jusqu'à 5 000 € pour les entreprises de moins de 250 salariés.\n\nÉpargne salariale : un retrait exceptionnel est possible jusqu'à 7 500 €, pendant un an.\n\nL'Insee attribue aussi de nouveaux codes d'activité, car la liste officielle des métiers des entreprises change. C'est automatique.\n\nPour vous : le 1er janvier est une bonne date pour tester la paie. Prenez un bulletin de janvier et contrôlez le plafond et le taux de CSG. Pour la clôture, attention aux indemnités de départ : les cotisations nouvelles visent les ruptures à partir d'aujourd'hui, alors que la limite d'impôt s'applique aussi aux sommes reçues en 2026.",
-      "en": "The main changes for an employer:\n• Social Security ceiling: €4,075 a month, up 1.74%.\n• Minimum wage: €12.51 gross an hour, or €1,897.35 a month, as in December.\n• CSG levy: 9.2% instead of 6.2% on unemployment, sickness and work accident benefits.\n• Meal vouchers: the employer's share is exempt up to €7.57.\n• Employer health contribution: 12.93%, against 13%.\n\nPensions and jobs:\n• New pensioners who work before age 67 can earn up to €7,000 gross a year. Above that, their pension is reduced.\n• The apprentice hiring subsidy is extended, up to €5,000 for companies with fewer than 250 employees.\n\nEmployee savings: an exceptional withdrawal of up to €7,500 is possible for one year.\n\nInsee is also assigning new activity codes, because the official list of business activities is changing. This is automatic.\n\nFor you: January 1 is a good date for testing payroll. Take a January payslip and check the ceiling and the CSG rate. For year-end, be careful with severance pay: the new contributions apply to departures from today, while the tax limit also applies to sums received in 2026."
+      "fr": "Le texte a été signé jeudi 31 décembre. Il touche les voitures et les principales pièces détachées venues du Canada.\n\nLes points clés :\n• La taxe s'applique seulement à la part non américaine des véhicules couverts par l'accord commercial nord-américain.\n• Elle entrera en vigueur dans la semaine qui suit un avis officiel. Cet avis n'était pas paru jeudi soir.\n• Donald Trump avait menacé d'aller jusqu'à 50 % en août.\n\nWashington dit répondre aux taxes canadiennes sur les voitures américaines. Mark Carney affirme que la mesure viole l'accord commercial. Il promet des « mesures appropriées » si elle s'applique.\n\nDes modèles courants sont fabriqués au Canada, comme le Toyota RAV4, le Honda CR-V et la Chrysler Pacifica. Cette dernière appartient à Stellantis, dont l'action a perdu environ 1 % après l'annonce.\n\nLe même jour, Donald Trump a signé une loi qui interdit pendant 15 ans l'importation, la fabrication et la vente de véhicules chinois aux États-Unis.\n\nPour vous : pour un équipementier français qui a une usine au Canada, la signature a eu lieu avant la clôture. Le test de dépréciation de cette usine au 31 décembre doit donc en tenir compte, même si la taxe n'est pas encore appliquée. Demandez aussi qui paie la taxe dans les contrats : le fournisseur ou le constructeur.",
+      "en": "The text was signed on Thursday, December 31. It covers cars and core parts from Canada.\n\nKey points:\n• The tax applies only to the non-US share of vehicles covered by the North American trade deal.\n• It will take effect within a week of an official notice. That notice had not appeared by Thursday evening.\n• Donald Trump had threatened to go as high as 50% in August.\n\nWashington says it is responding to Canadian taxes on US cars. Mark Carney says the measure breaches the trade deal. He promises \"appropriate actions\" if it takes effect.\n\nPopular models are built in Canada, such as the Toyota RAV4, the Honda CR-V and the Chrysler Pacifica. The last belongs to Stellantis, whose shares fell about 1% after the announcement.\n\nOn the same day, Donald Trump signed a law banning the import, manufacture and sale of Chinese vehicles in the United States for 15 years.\n\nFor you: for a French parts supplier with a factory in Canada, the signature came before year-end. The impairment test for that factory at December 31 must therefore reflect it, even though the tax does not apply yet. Also ask who pays the tax under the contracts: the supplier or the carmaker."
      },
      "src": [
       {
-       "n": "Opcodirect, 1er janvier 2027",
-       "u": "https://opcodirect.fr/blog/ce-qui-change-1er-janvier-2027"
+       "n": "Fox Business, 31 décembre",
+       "u": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
       },
       {
-       "n": "NosParlementaires, 1er janvier",
-       "u": "https://nosparlementaires.fr/actualites/ce-qui-change-1er-janvier-2027-qui-a-vote"
+       "n": "Pomegra, 1er janvier",
+       "u": "https://pomegra.io/news/10-year-treasury-yield-ends-2026-at-52-fed-hike-odds-85"
       }
      ]
     },
     {
      "h": {
-      "fr": "États-Unis : les licenciements restent rares, avec 188 000 nouvelles demandes d'allocations",
-      "en": "United States: layoffs remain rare, with 188,000 new jobless claims"
+      "fr": "Acier : l'Europe applique une nouvelle répartition de ses quotas d'importation",
+      "en": "Steel: Europe applies a new split of its import quotas"
      },
      "s": {
-      "fr": "C'est 6 000 de plus en une semaine, mais un niveau toujours très bas. Cela laisse à la Fed la possibilité de monter encore ses taux.",
-      "en": "That is 6,000 more in a week, but still a very low level. It leaves the Fed room to raise rates again."
+      "fr": "Le volume total sans taxe ne change pas, avec 18,3 millions de tonnes par an. Au-delà, la taxe reste de 50 %.",
+      "en": "The total tax-free volume does not change, at 18.3 million tonnes a year. Above that, the tax stays at 50%."
      },
      "d": {
-      "fr": "Le chiffre couvre la semaine terminée le 26 décembre. La semaine précédente a été révisée à 182 000. Les semaines de fêtes sont difficiles à lire, car les bureaux ferment et les demandes se décalent.\n\nLe nombre de personnes qui touchent déjà une allocation est de 1,637 million. Il a baissé de 1 000 en une semaine.\n\nLe marché du travail envoie donc deux signaux :\n• Les entreprises licencient peu.\n• Elles embauchent peu aussi. Le pays avait perdu 6 000 emplois en novembre.\n\nLes membres de la Fed ont d'ailleurs relativisé ce recul de novembre dans leur compte rendu. Ils jugent cette statistique irrégulière.\n\nEn Chine, l'indice officiel de l'industrie est remonté à 49,5 en décembre, après 49,4. Il reste sous 50, le seuil qui sépare la baisse de la hausse, pour le troisième mois. Les services et la construction atteignent tout juste 50.\n\nLes prochains rendez-vous :\n• Lundi 4 janvier : indices d'activité de l'industrie.\n• Vendredi 8 janvier : rapport américain sur l'emploi de décembre.\n\nPour vous : un marché du travail stable n'annonce pas forcément de fortes ventes. Pour un client qui vend aux ménages américains, regardez plutôt les commandes de janvier et le coût du crédit que le taux de chômage.",
-      "en": "The figure covers the week ended December 26. The previous week was revised to 182,000. Holiday weeks are hard to read, because offices close and claims are delayed.\n\nThe number of people already receiving benefits is 1.637 million. It fell by 1,000 in a week.\n\nThe labour market is therefore sending two signals:\n• Companies are laying off few people.\n• They are not hiring much either. The country lost 6,000 jobs in November.\n\nFed members played down that November fall in their minutes. They see this statistic as volatile.\n\nIn China, the official manufacturing index rose to 49.5 in December, from 49.4. It is still below 50, the line between decline and growth, for a third month. Services and construction are right at 50.\n\nThe next dates:\n• Monday, January 4: manufacturing activity indices.\n• Friday, January 8: US jobs report for December.\n\nFor you: a stable labour market does not necessarily mean strong sales. For a client selling to American households, look at January orders and the cost of credit rather than the unemployment rate."
+      "fr": "La nouvelle règle s'applique depuis le 1er janvier. Elle a été adoptée le 17 décembre et remplace un texte provisoire de l'été.\n\nCe qui change :\n• La moitié des quotas est réservée aux pays qui ont un accord commercial avec l'Union européenne.\n• L'autre moitié reste ouverte à tous les partenaires concernés.\n• Trois nouveaux accords de principe donnent un meilleur accès à certains pays.\n\nCe qui ne change pas :\n• Le volume sans taxe, réparti entre 26 catégories de produits.\n• La taxe de 50 % au-delà du quota.\n\nPour un acheteur, l'effet dépend donc du pays d'origine. Un fournisseur qui avait de la place dans le quota en 2026 peut en avoir moins en 2027, ou l'inverse. Comme les quotas s'épuisent au fil des semaines, la date d'arrivée en douane peut décider du prix final.\n\nAvec le cuivre, taxé à 15 % aux États-Unis depuis le 1er janvier, c'est le deuxième métal dont les règles changent cette semaine.\n\nPour vous : chez un client qui importe de l'acier, comparez les commandes en cours avec les nouveaux quotas par pays. Une taxe de 50 % non prévue peut rendre un contrat de vente déficitaire. Dans ce cas, une provision est à étudier. Vérifiez aussi que les droits de douane payés sont bien ajoutés au coût du stock.",
+      "en": "The new rule has applied since January 1. It was adopted on December 17 and replaces a temporary text from the summer.\n\nWhat changes:\n• Half of the quotas are reserved for countries that have a trade deal with the European Union.\n• The other half stays open to all the partners concerned.\n• Three new agreements in principle give some countries better access.\n\nWhat does not change:\n• The tax-free volume, split between 26 product categories.\n• The 50% tax above the quota.\n\nFor a buyer, the effect therefore depends on the country of origin. A supplier that had room in the quota in 2026 may have less in 2027, or the reverse. As quotas are used up week by week, the customs arrival date can decide the final price.\n\nWith copper, taxed at 15% in the United States since January 1, this is the second metal whose rules change this week.\n\nFor you: with a client that imports steel, compare current orders with the new country quotas. An unplanned 50% tax can make a sales contract loss-making. In that case, a provision should be considered. Also check that the customs duties paid are added to the cost of inventory."
      },
      "src": [
       {
-       "n": "Trading Economics, demandes d'allocations",
-       "u": "https://tradingeconomics.com/united-states/jobless-claims"
+       "n": "Économie Matin, 24 décembre",
+       "u": "https://www.economiematin.fr/acier-quotas-importation-ue-janvier-2027"
       },
       {
-       "n": "Stock Titan, 31 décembre",
-       "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
-      },
-      {
-       "n": "InvestingLive, Chine",
-       "u": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/"
-      },
-      {
-       "n": "MoneyVox, 31 décembre",
-       "u": "https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026"
+       "n": "Dimsum Daily, 2 janvier",
+       "u": "https://www.dimsumdaily.hk/bitcoin-sinks-to-us47000-as-us-unleashes-fresh-attacks-on-iran-following-new-years-eve-bond-rout/"
       }
      ]
     }
@@ -518,73 +506,65 @@
    "items": [
     {
      "h": {
-      "fr": "Pétrole : le Brent bondit de 7 % le dernier jour de l'année, à 90,33 $",
-      "en": "Oil: Brent jumps 7% on the last day of the year, to $90.33"
+      "fr": "Pétrole : une forte hausse est attendue à la reprise, dimanche soir",
+      "en": "Oil: a sharp rise is expected when trading resumes on Sunday evening"
      },
      "s": {
-      "fr": "La peur de nouvelles frappes en Iran a tout changé en une séance. Sur 2026, le prix gagne environ 48 %.",
-      "en": "Fear of new strikes on Iran changed everything in one session. Over 2026, the price is up about 48%."
+      "fr": "Le Brent avait fini 2026 à 90,33 $. Un analyste le voit approcher 95 $ dans les prochains jours, et plus de 100 $ si l'Iran touche les exportations du Golfe.",
+      "en": "Brent ended 2026 at $90.33. One analyst sees it nearing $95 in the coming days, and above $100 if Iran hits Gulf exports."
      },
      "d": {
-      "fr": "Les dernières clôtures de 2026 :\n• Brent, contrat de mars : 90,33 $, soit +7,1 %.\n• Pétrole américain, contrat de février : 80,87 $, soit +5,9 %. Il gagne environ 41 % sur l'année.\n\nLe contrat de février sur le Brent s'est arrêté mercredi à 87,03 $. Celui de mars valait alors 84,32 $. C'est à ce dernier qu'il faut comparer le prix de jeudi.\n\nLe mouvement vient de la presse, qui décrit un Donald Trump tenté par de nouvelles frappes. Il a ensuite déclaré que rien n'était imminent. Le prix peut donc bouger fortement à la reprise des échanges.\n\nÀ plus long terme, l'Agence internationale de l'énergie prévoit trop de pétrole en 2027, avec un excédent d'environ 2,5 millions de barils par jour. Deux forces s'opposent donc : la peur de la guerre et une offre abondante.\n\nL'or finit autour de 3 580 $ l'once. Il perd environ 17 % en 2026, sa pire année depuis 2013.\n\nPour vous : le choix du contrat et du jour change beaucoup le résultat. Entre mercredi et jeudi, le même contrat a pris 6 $. Pour une couverture ou un stock de carburant au 31 décembre, refusez un prix du 30. Exigez la source, l'heure et le mois du contrat.",
-      "en": "The last closes of 2026:\n• Brent, March contract: $90.33, up 7.1%.\n• US oil, February contract: $80.87, up 5.9%. It gained about 41% over the year.\n\nThe February Brent contract ended on Wednesday at $87.03. The March contract was then worth $84.32. That is the one to compare with Thursday's price.\n\nThe move came from press reports describing Donald Trump as tempted by new strikes. He then said nothing was imminent. The price may therefore move sharply when trading resumes.\n\nFurther ahead, the International Energy Agency expects too much oil in 2027, with a surplus of about 2.5 million barrels a day. Two forces are therefore opposed: fear of war and plentiful supply.\n\nGold ends around $3,580 an ounce. It lost about 17% in 2026, its worst year since 2013.\n\nFor you: the choice of contract and day changes the result a lot. Between Wednesday and Thursday, the same contract gained $6. For a hedge or a fuel stock at December 31, refuse a price from the 30th. Ask for the source, the time and the contract month."
+      "fr": "Le marché officiel est fermé depuis jeudi. Le dernier prix connu date donc d'avant les frappes. Il avait déjà pris 7,1 % en une séance, sur des rumeurs d'attaque.\n\nLes indications du week-end, à lire avec prudence :\n• Pétrole américain : près de +8 % chez le courtier IG.\n• Brent : environ 95 $ sur une plateforme de cryptomonnaies.\n\nCe qui peut pousser le prix plus haut :\n• Une attaque iranienne contre des sites du Golfe. Aucune n'était vérifiée cette nuit.\n• Un nouveau blocage du détroit d'Ormuz. Il y passait environ 10,9 millions de barils par jour fin décembre, contre 17,1 millions avant la guerre, selon Kpler.\n\nCe qui peut le calmer :\n• Washington dirait éviter les sites énergétiques iraniens, selon CNN.\n• L'Agence internationale de l'énergie prévoyait en décembre un excédent d'environ 2,5 millions de barils par jour en 2027. Mais ce calcul supposait une forte reprise au Moyen-Orient.\n\nAvant les frappes, des économistes interrogés par Reuters voyaient un Brent moyen à 82,33 $ en 2027.\n\nPour vous : pour un stock ou une couverture au 31 décembre, le bon prix reste 90,33 $, quoi qu'il arrive lundi. Pour les budgets 2027, demandez aux clients gros consommateurs un scénario à 100 $ et plus.",
+      "en": "The official market has been closed since Thursday. The last known price therefore predates the strikes. It had already risen 7.1% in one session, on rumours of an attack.\n\nWeekend indications, to be read with caution:\n• US oil: nearly +8% with broker IG.\n• Brent: about $95 on a cryptocurrency platform.\n\nWhat could push the price higher:\n• An Iranian attack on Gulf sites. None had been verified overnight.\n• A new blockage of the Strait of Hormuz. About 10.9 million barrels a day went through in late December, against 17.1 million before the war, according to Kpler.\n\nWhat could calm it:\n• Washington is said to be avoiding Iranian energy sites, according to CNN.\n• In December, the International Energy Agency projected a surplus of about 2.5 million barrels a day in 2027. But that assumed a strong recovery in the Middle East.\n\nBefore the strikes, economists polled by Reuters saw Brent averaging $82.33 in 2027.\n\nFor you: for inventory or a hedge at December 31, the right price is still $90.33, whatever happens on Monday. For 2027 budgets, ask clients that use a lot of energy for a scenario at $100 and above."
      },
      "src": [
       {
-       "n": "Global Oil Shock, 31 décembre",
-       "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
+       "n": "Reuters via Yahoo, 2 janvier",
+       "u": "https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html"
       },
       {
-       "n": "Stock Titan, 31 décembre",
-       "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+       "n": "The National, 2 janvier",
+       "u": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
       },
       {
-       "n": "House of Saud, changement de contrat",
-       "u": "https://houseofsaud.com/brent-crude-88-80-march-contract-saudi-oil-prices-december-31/"
+       "n": "Dimsum Daily, 2 janvier",
+       "u": "https://www.dimsumdaily.hk/bitcoin-sinks-to-us47000-as-us-unleashes-fresh-attacks-on-iran-following-new-years-eve-bond-rout/"
       },
       {
-       "n": "Longbridge, 31 décembre",
-       "u": "https://longbridge.com/en/news/310210433"
+       "n": "IntelliNews via Yahoo, 2 janvier",
+       "u": "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html"
       },
       {
-       "n": "Trading Economics, or",
-       "u": "https://tradingeconomics.com/commodity/gold"
+       "n": "Nacionale, 2 janvier",
+       "u": "https://www.nacionale.com/en/articles/will-gas-prices-go-up-after-new-iran-strikes-january-2027-oil-90-markets-reopen-sunday"
+      },
+      {
+       "n": "Boston Report, 1er janvier",
+       "u": "https://thebostonreport.com/2027/01/01/iran-war-live-updates-us-israel-strikes-january-2027"
       }
      ]
     },
     {
      "h": {
-      "fr": "Cuivre et gaz : les États-Unis taxent le cuivre à 15 %, l'Europe interdit le gaz russe par bateau",
-      "en": "Copper and gas: the United States taxes copper at 15%, Europe bans Russian gas by ship"
+      "fr": "Gaz : l'Europe aborde cette crise avec des réserves à moitié pleines",
+      "en": "Gas: Europe enters this crisis with half-full reserves"
      },
      "s": {
-      "fr": "Les deux mesures commencent aujourd'hui. Le cuivre a pris 10 % à New York jeudi.",
-      "en": "Both measures start today. Copper rose 10% in New York on Thursday."
+      "fr": "Les stocks étaient à 54,7 % le 29 décembre, contre 73 % en moyenne sur cinq ans. Le prix a plus que doublé en 2026.",
+      "en": "Storage was at 54.7% on December 29, against a five-year average of 73%. The price more than doubled in 2026."
      },
      "d": {
-      "fr": "Le cuivre d'abord. Donald Trump a signé mercredi un droit de douane de 15 % sur le cuivre raffiné importé. Il passera à 30 % en janvier 2028. Les principaux fournisseurs des États-Unis sont le Chili, la République démocratique du Congo et le Canada.\n\nLe prix à New York a fini jeudi à 6,03 $ la livre. À Londres, la hausse a atteint 9 % en séance. Le métal coûte maintenant plus cher aux États-Unis qu'ailleurs, car les acheteurs américains paieront la taxe.\n\nLe gaz ensuite. L'Union européenne interdit désormais le gaz liquéfié russe acheté avec des contrats longs. Les contrats courts étaient déjà arrêtés depuis avril 2026. Les gazoducs suivront à l'automne 2027.\n\nLa situation du gaz en Europe :\n• Prix : environ 66,76 € le mégawattheure, plus du double d'il y a un an.\n• Stocks : moins de 55 % de remplissage, et 46 % en Allemagne.\n• La Russie fournissait encore environ 7 % des besoins européens.\n\nPour vous : la taxe sur le cuivre a été signée avant la clôture, et le prix du 31 décembre en tient compte. Un stock de cuivre ne se réévalue pourtant pas à la hausse dans les comptes d'un industriel. En revanche, un contrat de vente à prix fixe peut devenir déficitaire. Pour le gaz, demandez au client si un contrat est annulé par l'interdiction et qui paie la différence.",
-      "en": "Copper first. On Wednesday, Donald Trump signed a 15% tariff on imported refined copper. It will rise to 30% in January 2028. The main suppliers to the United States are Chile, the Democratic Republic of the Congo and Canada.\n\nThe New York price ended Thursday at $6.03 a pound. In London, the rise reached 9% during the session. The metal now costs more in the United States than elsewhere, because American buyers will pay the tax.\n\nThen gas. The European Union now bans Russian liquefied gas bought under long-term contracts. Short-term contracts had already been stopped since April 2026. Pipelines will follow in autumn 2027.\n\nThe gas situation in Europe:\n• Price: about €66.76 per megawatt-hour, more than double a year ago.\n• Storage: less than 55% full, and 46% in Germany.\n• Russia was still supplying about 7% of Europe's needs.\n\nFor you: the copper tariff was signed before year-end, and the December 31 price reflects it. Even so, a copper stock is not revalued upwards in a manufacturer's accounts. On the other hand, a fixed-price sales contract can become loss-making. For gas, ask the client whether a contract is cancelled by the ban and who pays the difference."
+      "fr": "Le gaz est le point faible de l'Europe si la guerre dure. Le continent a perdu une partie du gaz du Qatar depuis 2026. Il vient aussi d'interdire le gaz liquéfié russe acheté avec des contrats longs.\n\nLa situation au début de l'année :\n• Prix de référence : environ 66,75 € le mégawattheure. Il a gagné environ 132 % en 2026, malgré une baisse de plus de 20 % en décembre.\n• Stocks : environ 45 % en Allemagne et aux Pays-Bas.\n• Qatar : les livraisons prévues pour l'italien Edison restent suspendues jusqu'à début mai. Cela représente 13 cargaisons de moins de janvier à avril.\n\nDeux scénarios de Goldman Sachs, publiés le 18 novembre, donnent une idée de l'écart possible :\n• Environ 45 € en moyenne sur 2027 dans le cas central.\n• Près de 150 € au premier trimestre, avec un hiver froid et des exportations du Golfe très réduites.\n\nCes chiffres datent d'avant les frappes de cette nuit. Le marché du gaz rouvre lundi.\n\nPour vous : demandez aux clients industriels la part de leur gaz achetée à prix fixe et la date de fin du contrat. Un client qui achète au prix du jour peut voir sa marge disparaître en quelques semaines. C'est un point à intégrer dans l'analyse de la continuité d'exploitation, avec une prévision de trésorerie sur douze mois.",
+      "en": "Gas is Europe's weak point if the war lasts. The continent has lost part of its Qatari gas since 2026. It has also just banned Russian liquefied gas bought under long-term contracts.\n\nThe situation at the start of the year:\n• Reference price: about €66.75 per megawatt-hour. It rose about 132% in 2026, despite a fall of more than 20% in December.\n• Storage: about 45% in Germany and the Netherlands.\n• Qatar: deliveries planned for Italy's Edison remain suspended until early May. That means 13 fewer cargoes from January to April.\n\nTwo Goldman Sachs scenarios, published on November 18, show how wide the range is:\n• About €45 on average over 2027 in the central case.\n• Close to €150 in the first quarter, with a cold winter and very low Gulf exports.\n\nThese figures predate last night's strikes. The gas market reopens on Monday.\n\nFor you: ask industrial clients what share of their gas is bought at a fixed price and when the contract ends. A client that buys at the daily price can see its margin disappear within weeks. This should feed into the going concern analysis, with a twelve-month cash forecast."
      },
      "src": [
       {
-       "n": "Al Jazeera, 1er janvier",
-       "u": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
+       "n": "Startup Fortune, 1er janvier",
+       "u": "https://startupfortune.com/european-gas-ends-2026-up-132-with-storage-far-below-its-normal-level/"
       },
       {
-       "n": "Edge, 31 décembre",
-       "u": "https://edgeconsultancykw.com/commodities-wrap-31-december-2026/"
-      },
-      {
-       "n": "Yahoo Finance, 31 décembre",
-       "u": "https://finance.yahoo.com/markets/commodities/articles/trump-tariff-flipped-copper-whole-123728989.html"
-      },
-      {
-       "n": "Trading Economics, gaz européen",
-       "u": "https://tradingeconomics.com/commodity/eu-natural-gas"
-      },
-      {
-       "n": "The Factum, gaz russe",
-       "u": "https://thefactum.ai/articles/d1efc005-9119-40f7-8471-e4ae8897b208"
+       "n": "Serbia Energy, 1er janvier",
+       "u": "https://serbia-energy.eu/eu-closes-yamal-lngs-last-legal-route-as-ttf-opens-2027-at-nearly-e67-mwh/"
       }
      ]
     }
@@ -599,49 +579,29 @@
    "items": [
     {
      "h": {
-      "fr": "Crédit : le taux maximum légal monte à 5,53 % sur 20 ans et plus",
-      "en": "Mortgages: the legal maximum rate rises to 5.53% for 20 years and over"
+      "fr": "Immobilier : 2026 finit à environ 935 000 ventes, 2027 s'annonce plus difficile",
+      "en": "Property: 2026 ends with about 935,000 sales, 2027 looks harder"
      },
      "s": {
-      "fr": "Il était de 5,40 % en décembre. Des dossiers refusés de peu peuvent maintenant être acceptés.",
-      "en": "It was 5.40% in December. Applications that were narrowly refused can now be accepted."
+      "fr": "Les prix baissent un peu et les crédits coûtent plus cher. La banque BPCE prévoit 11 % de ventes en moins cette année.",
+      "en": "Prices are slipping and loans cost more. The bank BPCE forecasts 11% fewer sales this year."
      },
      "d": {
-      "fr": "Ce plafond s'appelle le taux d'usure. Une banque n'a pas le droit de prêter au-dessus. Il porte sur le coût total du crédit, avec l'assurance, la garantie et les frais. Il est revu chaque trimestre.\n\nLes nouveaux plafonds depuis ce matin, pour un taux fixe :\n• 20 ans et plus : 5,53 %, contre 5,40 %.\n• De 10 à moins de 20 ans : 4,73 %, contre 4,68 %.\n• Moins de 10 ans : 4,13 %, contre 4,09 %.\n• Prêt relais : 6,64 %, contre 6,49 %.\n\nLe site MySweetImmo donne un exemple. Un prêt de 250 000 € sur 25 ans à 4,10 %, avec 3 500 € de frais et une assurance chère, coûte environ 5,47 % au total. Il était bloqué en décembre. Il passe en janvier.\n\nLe taux moyen n'a pas changé ce matin. Il est de 3,80 % sur 20 ans et de 3,90 % sur 25 ans, selon Meilleurtaux au 21 décembre. Le courtier Vousfinancer s'attend à de nouvelles hausses début 2027.\n\nPour vous : si vous préparez un achat, comparez le coût total et pas seulement le taux affiché. Changer d'assurance est souvent le moyen le plus simple de repasser sous le plafond. Un plafond plus haut aide à obtenir un prêt, mais il ne le rend pas moins cher.",
-      "en": "This ceiling is called the usury rate. A bank is not allowed to lend above it. It covers the total cost of the loan, including insurance, guarantee and fees. It is reviewed every quarter.\n\nThe new ceilings since this morning, for a fixed rate:\n• 20 years and over: 5.53%, against 5.40%.\n• From 10 to less than 20 years: 4.73%, against 4.68%.\n• Less than 10 years: 4.13%, against 4.09%.\n• Bridging loan: 6.64%, against 6.49%.\n\nThe website MySweetImmo gives an example. A €250,000 loan over 25 years at 4.10%, with €3,500 in fees and expensive insurance, costs about 5.47% in total. It was blocked in December. It goes through in January.\n\nThe average rate has not changed this morning. It is 3.80% over 20 years and 3.90% over 25 years, according to Meilleurtaux on December 21. The broker Vousfinancer expects further rises in early 2027.\n\nFor you: if you are planning to buy, compare the total cost and not just the advertised rate. Changing insurance is often the easiest way to get back under the ceiling. A higher ceiling helps you get a loan, but it does not make it cheaper."
+      "fr": "Il n'y a pas de nouvelle donnée officielle ce week-end. Plusieurs bilans permettent de faire le point.\n\nLes ventes de logements anciens :\n• 2024 : 845 000.\n• 2025 : 952 000.\n• 2026 : environ 935 000, selon l'estimation des notaires du 15 décembre.\n• 2027 : environ 840 000, selon le scénario de BPCE.\n\nLes prix, sur un an, au troisième trimestre 2026 :\n• Appartements : -1,0 %.\n• Maisons : -1,3 %.\n• Fin janvier, les notaires prévoient -1,4 % et -1,6 %.\n\nLe crédit est la principale explication. Le taux moyen sur 20 ans est de 3,80 %, contre 3,70 % en novembre, selon Meilleurtaux. BPCE envisage 4,25 % à l'été 2027. La reprise de la guerre en Iran peut renforcer cette tendance, si elle fait monter les taux d'intérêt.\n\nLes acheteurs ont en revanche plus de pouvoir. Selon Meilleurs Agents, 77 % des ventes sont négociées, avec une baisse moyenne de 4,6 %.\n\nPour vous : si vous cherchez un logement, demandez une baisse, car c'est devenu la règle. Comparez aussi la durée de mise en vente : un bien en ligne depuis longtemps se négocie mieux. Pour un client promoteur, le neuf va plus mal, avec 15 % de ventes d'appartements en moins sur un an. Vérifiez la valeur des programmes qui ne se vendent pas.",
+      "en": "There is no new official data this weekend. Several reviews help take stock.\n\nSales of existing homes:\n• 2024: 845,000.\n• 2025: 952,000.\n• 2026: about 935,000, according to the notaries' estimate of December 15.\n• 2027: about 840,000, under BPCE's scenario.\n\nPrices, year on year, in the third quarter of 2026:\n• Flats: -1.0%.\n• Houses: -1.3%.\n• For the end of January, notaries project -1.4% and -1.6%.\n\nCredit is the main explanation. The average 20-year rate is 3.80%, against 3.70% in November, according to Meilleurtaux. BPCE sees 4.25% by summer 2027. The return of war in Iran could reinforce this trend if it pushes interest rates up.\n\nBuyers, on the other hand, have more power. According to Meilleurs Agents, 77% of sales are negotiated, with an average cut of 4.6%.\n\nFor you: if you are looking for a home, ask for a discount, as it has become the norm. Also compare how long it has been for sale: a property listed for a long time is easier to negotiate. For a developer client, new homes are doing worse, with flat sales down 15% in a year. Check the value of schemes that are not selling."
      },
      "src": [
       {
-       "n": "MySweetImmo, 28 décembre",
-       "u": "https://www.mysweetimmo.com/2026/12/28/credit-immobilier-taux-usure-janvier-2027/"
+       "n": "LeSiteImmo, 1er janvier",
+       "u": "https://news.lesiteimmo.com/2027/01/01/barometre-immobilier-janvier-2027-2/"
+      },
+      {
+       "n": "MySweetImmo, 16 décembre",
+       "u": "https://www.mysweetimmo.com/2026/12/16/marche-immobilier-2027-previsions-notaires/"
       },
       {
        "n": "Meilleurtaux, 21 décembre",
        "u": "https://www.meilleurtaux.com/credit-immobilier/barometre-des-taux.html"
-      }
-     ]
-    },
-    {
-     "h": {
-      "fr": "Diagnostic énergie : environ 300 000 logements sortent des classes F et G sans travaux",
-      "en": "Energy rating: about 300,000 homes leave classes F and G without any work"
-     },
-     "s": {
-      "fr": "Le calcul change aujourd'hui pour les logements chauffés à l'électricité. L'étiquette peut être mise à jour gratuitement.",
-      "en": "The calculation changes today for homes heated by electricity. The label can be updated free of charge."
-     },
-     "d": {
-      "fr": "Le diagnostic de performance énergétique (DPE) note un logement de A à G. Pour l'électricité, la consommation est multipliée par un coefficient. Il passe de 1,9 à 1,7. Il était encore de 2,3 fin 2025.\n\nCe que cela change :\n• Certains logements électriques gagnent une classe, parfois deux.\n• Aucune note ne baisse.\n• Le diagnostic actuel reste valable.\n• Une nouvelle attestation se télécharge sur le site de l'Ademe, sans nouvelle visite.\n\nL'enjeu est important pour la location. Les logements classés G ne peuvent plus être loués avec un nouveau bail depuis 2025. Les logements classés F suivront en 2028.\n\nIl faut garder une limite en tête. Le logement ne consomme pas moins et la facture reste la même. Seule la note change.\n\nPour vous : si vous visitez un appartement chauffé à l'électricité, demandez l'attestation à jour et les vraies factures. Une meilleure note peut servir d'argument au vendeur pour demander plus cher. Pour un client qui possède des logements loués, la mise à jour peut modifier la liste des travaux obligatoires. Vérifiez alors si les dépenses prévues dans les évaluations ont été revues.",
-      "en": "The energy performance rating (DPE) grades a home from A to G. For electricity, consumption is multiplied by a coefficient. It goes from 1.9 to 1.7. It was still 2.3 at the end of 2025.\n\nWhat this changes:\n• Some electric homes gain one class, sometimes two.\n• No rating goes down.\n• The current rating remains valid.\n• A new certificate can be downloaded from the Ademe website, without another visit.\n\nThis matters for renting. Homes rated G can no longer be let under a new lease since 2025. Homes rated F will follow in 2028.\n\nOne limit should be kept in mind. The home does not use less energy and the bill stays the same. Only the grade changes.\n\nFor you: if you visit a flat heated by electricity, ask for the updated certificate and the actual bills. A better grade can be used by the seller to ask for a higher price. For a client that owns rented homes, the update can change the list of compulsory works. Check whether the spending planned in the valuations has been revised."
-     },
-     "src": [
-      {
-       "n": "MoneyVox, 27 décembre",
-       "u": "https://www.moneyvox.fr/immobilier/actualites/110281/dpe-ce-qui-change-pour-le-calcul-du-diagnostic-de-performance-energetique-a-partir-du-1er-janvier-2027"
-      },
-      {
-       "n": "Le JDF, 1er janvier 2027",
-       "u": "https://lejdf.fr/ce-qui-change-au-1er-janvier-2027/"
       }
      ]
     }
@@ -656,53 +616,49 @@
    "items": [
     {
      "h": {
-      "fr": "IFRS 18 s'applique à partir d'aujourd'hui : ce qu'il faut déjà dire dans les comptes 2026",
-      "en": "IFRS 18 applies from today: what the 2026 accounts must already say"
+      "fr": "Clôture 2026 : comment traiter la reprise de la guerre en Iran dans les comptes",
+      "en": "2026 year-end: how to treat the return of war in Iran in the accounts"
      },
      "s": {
-      "fr": "La norme change la présentation du compte de résultat, pas le bénéfice net. Une simple phrase générale en annexe ne suffit plus.",
-      "en": "The standard changes how the income statement is presented, not net profit. A simple general sentence in the notes is no longer enough."
+      "fr": "Les frappes ont commencé le 1er janvier au soir, donc après la clôture. En principe, les chiffres ne changent pas, mais l'annexe doit en parler si l'effet est important.",
+      "en": "The strikes began on the evening of January 1, so after year-end. In principle, the figures do not change, but the notes must cover it if the effect is significant."
      },
      "d": {
-      "fr": "IFRS 18 remplace IAS 1 pour les exercices ouverts à partir du 1er janvier 2027. Le résultat est désormais réparti en trois grandes catégories : exploitation, investissement et financement. Deux sous-totaux deviennent obligatoires.\n\nLes comptes 2026 restent présentés avec l'ancienne norme. Mais l'AMF attend une information plus précise, selon le cabinet Alarys :\n• Décrire la future structure du compte de résultat.\n• Lister les indicateurs choisis par la direction qui entreront dans les comptes.\n• Chiffrer les effets importants dès qu'ils sont fiables.\n• Dire clairement ce qui est encore à l'étude.\n\nLes chiffres de 2026 serviront de comparaison dans les comptes 2027. Il faudra donc les présenter à nouveau, dès les comptes semestriels pour beaucoup de groupes.\n\nIFRS 19 commence aussi aujourd'hui. Elle permet à certaines filiales de publier moins d'informations en annexe. C'est un choix.\n\nPour vous : lors des travaux de clôture, demandez au client son tableau de passage entre l'ancien et le nouveau format. S'il n'existe pas, c'est un point à remonter vite à la direction. Regardez en priorité les différences de change, les produits de trésorerie et le résultat des sociétés associées. Ce sont des lignes dont le classement peut changer.",
-      "en": "IFRS 18 replaces IAS 1 for financial years starting from January 1, 2027. Income and expenses are now split into three main categories: operating, investing and financing. Two subtotals become mandatory.\n\nThe 2026 accounts are still presented under the old standard. But the AMF expects more precise information, according to the firm Alarys:\n• Describe the future structure of the income statement.\n• List the indicators chosen by management that will enter the accounts.\n• Quantify significant effects as soon as they are reliable.\n• Say clearly what is still being studied.\n\nThe 2026 figures will be used as comparatives in the 2027 accounts. They will therefore have to be presented again, as early as the half-year accounts for many groups.\n\nIFRS 19 also starts today. It allows some subsidiaries to publish less information in the notes. It is optional.\n\nFor you: during year-end work, ask the client for its reconciliation between the old and new formats. If there isn't one, raise it quickly with management. Look first at exchange differences, income from cash and the results of associates. These are lines whose classification may change."
+      "fr": "Il existe un précédent très proche. La guerre avait commencé le 28 février 2026, après la clôture des comptes 2025. La Compagnie nationale des commissaires aux comptes (CNCC) avait alors pris position le 13 mars : c'est un événement postérieur qui ne modifie pas les comptes.\n\nSelon l'analyse publiée par Lefebvre Dalloz, trois cas se présentent pour l'annexe :\n• Effet important, certain ou probable : information détaillée, avec un chiffrage si possible.\n• Effet incertain mais peut-être important : description des risques et des incertitudes.\n• Pas d'effet important : la CNCC conseille de l'écrire clairement.\n\nUne différence compte cette année. Au 31 décembre 2026, la guerre existait déjà et la trêve était fragile. La presse évoquait de nouvelles frappes. Ce risque devait donc déjà figurer dans les hypothèses de clôture. Seules les conséquences directes des frappes du 1er janvier relèvent de 2027. Ce dernier point est une lecture de ce brief, à confirmer avec votre service technique.\n\nLa continuité d'exploitation fait exception. Si les événements de janvier menacent la survie de l'entreprise, il faut en tenir compte, même s'ils sont postérieurs.\n\nPour vous : ajoutez une question sur l'Iran à votre revue des événements postérieurs, pour tous les dossiers et pas seulement ceux du Golfe. Refaites-la à la date de signature, car la situation change vite. Demandez aussi que la lettre d'affirmation du client en parle.",
+      "en": "There is a very close precedent. The war had begun on February 28, 2026, after the 2025 accounts were closed. The French national auditors' body (CNCC) took a position on March 13: it is a subsequent event that does not change the accounts.\n\nAccording to the analysis published by Lefebvre Dalloz, there are three cases for the notes:\n• Significant effect, certain or probable: detailed information, with figures if possible.\n• Uncertain but possibly significant effect: description of the risks and uncertainties.\n• No significant effect: the CNCC advises saying so clearly.\n\nOne difference matters this year. On December 31, 2026, the war already existed and the truce was fragile. The press was reporting possible new strikes. That risk should therefore already be reflected in year-end assumptions. Only the direct consequences of the January 1 strikes belong to 2027. This last point is this brief's own reading, to be confirmed with your technical department.\n\nGoing concern is the exception. If the January events threaten the company's survival, they must be taken into account, even though they came later.\n\nFor you: add a question on Iran to your subsequent events review, for all files and not only those in the Gulf. Ask it again on the signing date, as the situation is changing fast. Also ask for the client's representation letter to cover it."
      },
      "src": [
       {
-       "n": "Alarys, recommandations AMF",
-       "u": "https://alarys.fr/cloture-ifrs-2026-les-recommandations-de-lamf"
+       "n": "Lefebvre Dalloz, annexe et guerre au Moyen-Orient",
+       "u": "https://formation.lefebvre-dalloz.fr/actualite/guerre-au-moyen-orient-quelles-informations-en-annexe-pour-les-comptes-2025"
       },
       {
-       "n": "Prima Consulting, normes 2027",
-       "u": "https://primaconsulting.org/ifrs-changes-2027-update/"
+       "n": "AFP via Boursorama, 2 janvier",
+       "u": "https://www.boursorama.com/actualite-economique/actualites/les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran-7eecc3fffaaef98f97d1ec8442596f23"
       }
      ]
     },
     {
      "h": {
-      "fr": "Clôture 2026 : les trois sujets que l'AMF demande de surveiller",
-      "en": "2026 year-end: the three topics the AMF wants watched"
+      "fr": "Audit : les normes internationales sur la fraude et la continuité changent pour 2027",
+      "en": "Audit: international standards on fraud and going concern change for 2027"
      },
      "s": {
-      "fr": "Les risques géopolitiques, les restructurations et le format numérique des rapports. Ces recommandations datent du 13 octobre.",
-      "en": "Geopolitical risks, restructurings and the digital format of reports. These recommendations date from October 13."
+      "fr": "Les normes ISA 240 et ISA 570 révisées visent les exercices ouverts depuis le 15 décembre 2026. En France, les normes actuelles restent en vigueur.",
+      "en": "The revised ISA 240 and ISA 570 cover periods starting on or after December 15, 2026. In France, the current standards still apply."
      },
      "d": {
-      "fr": "Il n'y a pas de nouveau texte comptable ce matin. Comme les travaux de clôture commencent, voici un rappel utile. L'AMF est le gendarme de la Bourse en France.\n\n1. Les risques géopolitiques\n• Les tests de dépréciation doivent en tenir compte, dans les flux attendus et dans le taux.\n• L'annexe doit expliquer les choix importants et montrer ce qui se passe si une hypothèse change.\n\n2. Les restructurations\n• Une provision exige un plan détaillé, et les personnes concernées doivent s'attendre à sa mise en œuvre.\n• La formation, le marketing et les nouveaux systèmes n'entrent pas dans cette provision.\n• Pour une dette renégociée, le calcul des 10 % ne suffit pas. Il faut aussi regarder les nouvelles conditions.\n\n3. Le format numérique (ESEF)\n• Les erreurs fréquentes portent sur les signes négatifs et le tableau des capitaux propres.\n\nPour vous : le premier point est le plus concret cette année. Le pétrole a pris 7 % et le taux américain environ 0,14 point le seul 31 décembre. Un test préparé en novembre avec les données d'octobre doit donc être revu. Demandez une analyse de sensibilité avec l'énergie et le taux, et conservez la preuve de la date des données.",
-      "en": "There is no new accounting text this morning. As year-end work is starting, here is a useful reminder. The AMF is France's stock market regulator.\n\n1. Geopolitical risks\n• Impairment tests must take them into account, in expected cash flows and in the rate.\n• The notes must explain important choices and show what happens if an assumption changes.\n\n2. Restructurings\n• A provision requires a detailed plan, and the people affected must expect it to be carried out.\n• Training, marketing and new systems are not part of this provision.\n• For a renegotiated debt, the 10% calculation is not enough. The new terms must also be examined.\n\n3. The digital format (ESEF)\n• Frequent errors concern negative signs and the statement of changes in equity.\n\nFor you: the first point is the most concrete this year. Oil rose 7% and the US yield about 0.14 points on December 31 alone. A test prepared in November with October data must therefore be reviewed. Ask for a sensitivity analysis on energy and the rate, and keep evidence of the date of the data."
+      "fr": "Pour une entreprise qui clôture au 31 décembre, le premier exercice concerné est donc 2027. Les audits des comptes 2026, en cours maintenant, ne sont pas touchés.\n\nContinuité d'exploitation (ISA 570) :\n• L'auditeur doit examiner l'analyse de la direction, même si aucun signe d'alerte n'existe.\n• La période de douze mois part de la date d'approbation des comptes.\n• Chaque mesure de redressement doit être testée : est-elle faisable, et la direction peut-elle vraiment l'appliquer ?\n\nFraude (ISA 240) :\n• L'auditeur doit s'assurer que la liste des écritures comptables testées est complète.\n• En cas de fraude soupçonnée, il évalue l'enquête menée par l'entreprise.\n• Une fraude retenue comme point clé apparaît sous un titre clair dans le rapport.\n\nEn France, les commissaires aux comptes appliquent toujours les normes NEP 240 et NEP 570. La Haute autorité de l'audit (H2A) prépare un nouveau référentiel inspiré des normes internationales. Aucun texte définitif n'a été trouvé sur ces deux sujets.\n\nPour vous : ces normes vous concernent déjà si vous travaillez pour un groupe audité selon les normes internationales. Dans ce cas, vérifiez les instructions reçues pour 2027. La durée à couvrir change aussi : la norme française compte douze mois depuis la clôture, la norme internationale depuis l'approbation des comptes. Une prévision de trésorerie jusqu'en décembre ne suffirait donc plus.",
+      "en": "For a company with a December 31 year-end, the first period concerned is therefore 2027. Audits of the 2026 accounts, now under way, are not affected.\n\nGoing concern (ISA 570):\n• The auditor must examine management's assessment, even when there is no warning sign.\n• The twelve-month period starts from the date the accounts are approved.\n• Every recovery measure must be tested: is it feasible, and can management really carry it out?\n\nFraud (ISA 240):\n• The auditor must make sure the list of journal entries tested is complete.\n• If fraud is suspected, they assess the company's own investigation.\n• A fraud treated as a key audit matter appears under a clear heading in the report.\n\nIn France, statutory auditors still apply the NEP 240 and NEP 570 standards. The French audit authority (H2A) is preparing a new framework based on the international standards. No final text was found on these two topics.\n\nFor you: these standards already concern you if you work for a group audited under international standards. In that case, check the instructions received for 2027. The period to cover also changes: the French standard counts twelve months from year-end, the international one from the approval of the accounts. A cash forecast running to December would therefore no longer be enough."
      },
      "src": [
       {
-       "n": "Barry Louison Audit, recommandations AMF",
-       "u": "https://barry-louison-audit.com/amf-recommandations-arrete-comptes-annuels-2026-points-vigilance/"
+       "n": "MF Expertise, ISA 570, 29 décembre",
+       "u": "https://www.mf-expertise.com/isa-570-revisee-cac/"
       },
       {
-       "n": "Alarys, recommandations AMF",
-       "u": "https://alarys.fr/cloture-ifrs-2026-les-recommandations-de-lamf"
-      },
-      {
-       "n": "The Private Banker, 31 décembre",
-       "u": "https://leprivatebanker.com/2026/12/31/wall-street-ends-2026-with-a-fourth-straight-loss-as-the-sp-500-finishes-7-below-its-october-record/"
+       "n": "MF Expertise, ISA 240, 23 décembre",
+       "u": "https://www.mf-expertise.com/isa-240-revisee-nep-240-ecart-cac/"
       }
      ]
     }
@@ -717,37 +673,45 @@
    "items": [
     {
      "h": {
-      "fr": "Synthèse du 1er janvier : les gagnants et les perdants de 2026",
-      "en": "January 1 summary: the winners and losers of 2026"
+      "fr": "Synthèse du 2 janvier : ce que la reprise de la guerre change pour les secteurs",
+      "en": "Summary for January 2: what the return of war changes for sectors"
      },
      "s": {
-      "fr": "Porteurs : énergie, santé et consommation de base. En difficulté : luxe, automobile et communication. À surveiller : cuivre et intelligence artificielle.",
-      "en": "Strong: energy, health care and consumer staples. Struggling: luxury, cars and communication. To watch: copper and artificial intelligence."
+      "fr": "Porteurs : énergie et voiture électrique. En difficulté : transport aérien, industrie gourmande en gaz et constructeurs exposés au Canada.",
+      "en": "Doing well: energy and electric cars. In difficulty: airlines, gas-hungry industry and carmakers exposed to Canada."
      },
      "d": {
-      "fr": "Les chiffres américains vont du 1er janvier au 30 décembre, dividendes compris. Ils sont calculés par un site spécialisé et ne sont pas officiels.\n\nPorteurs\n• Énergie : +43,5 %. À Paris, TotalEnergies gagne près de 45 %.\n• Santé : +19,3 %.\n• Consommation de base : +18,3 %.\n• Immobilier coté : +15,8 %.\n\nÀ surveiller\n• Cuivre : la taxe américaine a fait monter les mines. Freeport-McMoRan a pris 12,5 % jeudi.\n• Technologie : +11,1 % sur l'année, mais -1,4 % jeudi. Apollo y voit le grand moteur de 2027, et aussi son grand risque.\n• Transport aérien : JetBlue a perdu 13 % et United 4 % jeudi, avec la hausse du pétrole.\n\nEn difficulté\n• Luxe : Kering perd environ 50 %, Hermès près de 43 % et LVMH 42 %.\n• Automobile : Stellantis perd environ 70 % et Renault 20 %.\n• Communication aux États-Unis : -5,9 %.\n• Finance américaine : +2,8 %, moins que l'indice, à +8,3 %.\n\nLes taux élevés et l'énergie chère expliquent une bonne partie de ce classement. Il ne dit pas qui gagnera en 2027.\n\nPour vous : pour un client du luxe ou de l'automobile, une valeur en Bourse inférieure aux capitaux propres est un indice de perte de valeur à examiner. Un ETF monde répartit ces écarts entre secteurs.\n\nCette rubrique est une synthèse de sources publiques, pas une recommandation d'investissement.",
-      "en": "The US figures run from January 1 to December 30, including dividends. They are calculated by a specialist site and are not official.\n\nStrong\n• Energy: +43.5%. In Paris, TotalEnergies gained nearly 45%.\n• Health care: +19.3%.\n• Consumer staples: +18.3%.\n• Listed real estate: +15.8%.\n\nTo watch\n• Copper: the US tariff lifted mining companies. Freeport-McMoRan rose 12.5% on Thursday.\n• Technology: +11.1% for the year, but -1.4% on Thursday. Apollo sees it as the main engine of 2027, and also its main risk.\n• Airlines: JetBlue lost 13% and United 4% on Thursday, as oil rose.\n\nStruggling\n• Luxury: Kering lost about 50%, Hermès nearly 43% and LVMH 42%.\n• Cars: Stellantis lost about 70% and Renault 20%.\n• Communication in the United States: -5.9%.\n• US financials: +2.8%, less than the index, at +8.3%.\n\nHigh rates and expensive energy explain much of this ranking. It does not say who will win in 2027.\n\nFor you: for a client in luxury or cars, a market value below equity is a sign of possible impairment to examine. A world ETF spreads these gaps between sectors.\n\nThis section is a summary of public sources, not investment advice."
+      "fr": "Les marchés sont fermés. Ce classement s'appuie donc sur les faits du week-end et sur les derniers chiffres de 2026, pas sur une réaction en Bourse.\n\nPorteurs\n• Énergie : le Brent a gagné environ 48 % en 2026 et une nouvelle hausse est attendue lundi.\n• Voiture électrique : 34,9 % des ventes de voitures neuves en France en 2026, et 43 % en décembre.\n\nÀ surveiller\n• Intelligence artificielle : depuis le 1er janvier, New York et l'Illinois imposent de signaler certains incidents graves sous 72 heures.\n• Cuivre : il a fini 2026 en forte hausse à New York, après l'annonce d'une taxe de 15 %.\n• Acier européen : la nouvelle répartition des quotas peut changer les fournisseurs et les prix.\n\nEn difficulté\n• Transport aérien et tourisme : vols annulés à Dubaï, ciel fermé en Iran et en Israël, carburant plus cher.\n• Industrie gourmande en gaz, comme la chimie, le verre ou l'engrais : le prix du gaz européen a plus que doublé en 2026.\n• Automobile nord-américaine : taxe de 35 % sur les voitures canadiennes.\n• Immobilier neuf en France : 15 % de ventes d'appartements en moins sur un an, à fin septembre.\n\nPour vous : un même client peut se trouver des deux côtés. Un équipementier peut profiter de l'électrique et souffrir du prix de l'énergie. Demandez le détail par activité avant de conclure.\n\nCette rubrique est une synthèse de sources publiques, pas une recommandation d'investissement.",
+      "en": "Markets are closed. This ranking therefore relies on the weekend's events and on the last 2026 figures, not on a stock market reaction.\n\nDoing well\n• Energy: Brent rose about 48% in 2026 and a further rise is expected on Monday.\n• Electric cars: 34.9% of new car sales in France in 2026, and 43% in December.\n\nTo watch\n• Artificial intelligence: since January 1, New York and Illinois require certain serious incidents to be reported within 72 hours.\n• Copper: it ended 2026 sharply higher in New York, after a 15% tax was announced.\n• European steel: the new quota split may change suppliers and prices.\n\nIn difficulty\n• Airlines and tourism: flights cancelled in Dubai, airspace closed in Iran and Israel, more expensive fuel.\n• Gas-hungry industry, such as chemicals, glass or fertiliser: the European gas price more than doubled in 2026.\n• North American cars: a 35% tax on Canadian cars.\n• New homes in France: flat sales down 15% in a year, to the end of September.\n\nFor you: the same client can be on both sides. A parts supplier may benefit from electric cars and suffer from energy prices. Ask for a breakdown by activity before drawing conclusions.\n\nThis section is a summary of public sources, not investment advice."
      },
      "src": [
       {
-       "n": "History of Market, secteurs au 30 décembre",
-       "u": "https://historyofmarket.com/sp500/sector-performance/"
+       "n": "Reuters via Yahoo, 2 janvier",
+       "u": "https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html"
       },
       {
-       "n": "Stock Titan, 31 décembre",
-       "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+       "n": "Jean-Marc Morandini, chiffres PFA",
+       "u": "https://www.jeanmarcmorandini.com/article-661513-les-ventes-de-voitures-neuves-en-france-ont-rebondi-de-655-en-2026-apres-des-annees-de-recul-portees-par-l-essor-des-vehicules-electriques.html"
       },
       {
-       "n": "Portfolio Terminal, 31 décembre",
-       "u": "https://portfolio-terminal.com/markets/stock-market-close/december-31-2026"
+       "n": "Broadband Breakfast, lois sur l'IA",
+       "u": "https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/"
       },
       {
-       "n": "FranceTransactions, bilan 2026",
-       "u": "https://www.francetransactions.com/actus/news-bourse/marches/bilan-bourse-2026.html"
+       "n": "Dimsum Daily, 2 janvier",
+       "u": "https://www.dimsumdaily.hk/bitcoin-sinks-to-us47000-as-us-unleashes-fresh-attacks-on-iran-following-new-years-eve-bond-rout/"
       },
       {
-       "n": "Apollo, perspectives 2027",
-       "u": "https://www.apollo.com/wealth/insights-news/insights/outlook/2027/year-in-13-sparks"
+       "n": "Fox Business, 31 décembre",
+       "u": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+      },
+      {
+       "n": "Startup Fortune, gaz, 1er janvier",
+       "u": "https://startupfortune.com/european-gas-ends-2026-up-132-with-storage-far-below-its-normal-level/"
+      },
+      {
+       "n": "MySweetImmo, 16 décembre",
+       "u": "https://www.mysweetimmo.com/2026/12/16/marche-immobilier-2027-previsions-notaires/"
       }
      ]
     }
